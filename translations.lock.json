@@ -1,0 +1,1282 @@
+{
+ "src/content/doctors.ts#doctors.padmavati.focus.0": {
+  "en": "d09f38905cfd",
+  "mr": "744fa06a63b5"
+ },
+ "src/content/doctors.ts#doctors.padmavati.focus.1": {
+  "en": "c60b2805bb35",
+  "mr": "fa7149f7fbb2"
+ },
+ "src/content/doctors.ts#doctors.padmavati.focus.2": {
+  "en": "3e2b53f88228",
+  "mr": "874d4fb2ff47"
+ },
+ "src/content/doctors.ts#doctors.padmavati.name": {
+  "en": "4b3777348c95",
+  "mr": "ff4cb55e0b91"
+ },
+ "src/content/doctors.ts#doctors.padmavati.role": {
+  "en": "909ef85d9362",
+  "mr": "608509d124b8"
+ },
+ "src/content/doctors.ts#doctors.pramod.focus.0": {
+  "en": "f65c2ae300d5",
+  "mr": "7828c639059f"
+ },
+ "src/content/doctors.ts#doctors.pramod.focus.1": {
+  "en": "5b402bfe8b36",
+  "mr": "52de59a04e6d"
+ },
+ "src/content/doctors.ts#doctors.pramod.name": {
+  "en": "70e9a4eb425c",
+  "mr": "47e9e88882b5"
+ },
+ "src/content/doctors.ts#doctors.pramod.role": {
+  "en": "00ef548618ea",
+  "mr": "bd4f84178df4"
+ },
+ "src/content/faq.ts#faqs.0.a": {
+  "en": "a39c61399955",
+  "mr": "9992f2135686"
+ },
+ "src/content/faq.ts#faqs.0.q": {
+  "en": "8b5422100d8c",
+  "mr": "94a4065e726e"
+ },
+ "src/content/faq.ts#faqs.1.a": {
+  "en": "7e37ccb3d02e",
+  "mr": "a4f64c8f42bd"
+ },
+ "src/content/faq.ts#faqs.1.q": {
+  "en": "838f1b07407e",
+  "mr": "8fe0de4aab01"
+ },
+ "src/content/faq.ts#faqs.2.a": {
+  "en": "391e92b66d96",
+  "mr": "ed1e89cf6ac1"
+ },
+ "src/content/faq.ts#faqs.2.q": {
+  "en": "e563a8c475d9",
+  "mr": "e8de1d5ef047"
+ },
+ "src/content/faq.ts#faqs.3.a": {
+  "en": "9129e964181f",
+  "mr": "8bd6c444fe78"
+ },
+ "src/content/faq.ts#faqs.3.q": {
+  "en": "881c7dd07721",
+  "mr": "180ddb344c1a"
+ },
+ "src/content/faq.ts#faqs.4.a": {
+  "en": "cf29d1b62a7c",
+  "mr": "b45706780265"
+ },
+ "src/content/faq.ts#faqs.4.q": {
+  "en": "877ec3bf9d78",
+  "mr": "2ac400cf52a2"
+ },
+ "src/content/faq.ts#faqs.5.a": {
+  "en": "70d8204c262a",
+  "mr": "64ad3f7e91af"
+ },
+ "src/content/faq.ts#faqs.5.q": {
+  "en": "d038528e5cb2",
+  "mr": "667b77825187"
+ },
+ "src/content/pages.ts#aboutPage.intro": {
+  "en": "9460a6fcba00",
+  "mr": "da12291c6c6a"
+ },
+ "src/content/pages.ts#aboutPage.seo.description": {
+  "en": "46f3625e80c3",
+  "mr": "eafe8aed77fb"
+ },
+ "src/content/pages.ts#aboutPage.seo.title": {
+  "en": "decaa189a9fb",
+  "mr": "7af70759a5ce"
+ },
+ "src/content/pages.ts#aboutPage.story.0": {
+  "en": "fce82da354ba",
+  "mr": "05d91bcb49be"
+ },
+ "src/content/pages.ts#aboutPage.story.1": {
+  "en": "f14c2d325738",
+  "mr": "326db5253b07"
+ },
+ "src/content/pages.ts#aboutPage.title": {
+  "en": "45f11ef7e147",
+  "mr": "7af70759a5ce"
+ },
+ "src/content/pages.ts#aboutPage.values.0.body": {
+  "en": "e8377a678234",
+  "mr": "3e28eb60093a"
+ },
+ "src/content/pages.ts#aboutPage.values.0.title": {
+  "en": "cb1ed16c5d44",
+  "mr": "ea74f8952a20"
+ },
+ "src/content/pages.ts#aboutPage.values.1.body": {
+  "en": "d9323b083611",
+  "mr": "c6556479447a"
+ },
+ "src/content/pages.ts#aboutPage.values.1.title": {
+  "en": "fad8773b697e",
+  "mr": "be01236dec60"
+ },
+ "src/content/pages.ts#aboutPage.values.2.body": {
+  "en": "c7645e3b299e",
+  "mr": "6870cb5e7456"
+ },
+ "src/content/pages.ts#aboutPage.values.2.title": {
+  "en": "cf01481f626d",
+  "mr": "ca55b20233e9"
+ },
+ "src/content/pages.ts#aboutPage.values.3.body": {
+  "en": "d833bbea9b6c",
+  "mr": "20f3366b020f"
+ },
+ "src/content/pages.ts#aboutPage.values.3.title": {
+  "en": "db7edfef0d21",
+  "mr": "5628b86e879a"
+ },
+ "src/content/pages.ts#aboutPage.valuesTitle": {
+  "en": "fc03ef8194a3",
+  "mr": "7ca9086d3b8c"
+ },
+ "src/content/pages.ts#contactPage.form.date": {
+  "en": "921625b621c0",
+  "mr": "05fae80f5f94"
+ },
+ "src/content/pages.ts#contactPage.form.name": {
+  "en": "ab42293e29e1",
+  "mr": "54e9cdda8a4a"
+ },
+ "src/content/pages.ts#contactPage.form.notSure": {
+  "en": "1bc69fc1296f",
+  "mr": "639ae3b7612e"
+ },
+ "src/content/pages.ts#contactPage.form.note": {
+  "en": "e9376bdda50a",
+  "mr": "57e0d10edcb0"
+ },
+ "src/content/pages.ts#contactPage.form.opened": {
+  "en": "4ef14b78a437",
+  "mr": "72da9756d5a1"
+ },
+ "src/content/pages.ts#contactPage.form.phone": {
+  "en": "8e5c12debb8e",
+  "mr": "d49f2982776f"
+ },
+ "src/content/pages.ts#contactPage.form.phoneError": {
+  "en": "a2dd77f60f32",
+  "mr": "93b13b8039e1"
+ },
+ "src/content/pages.ts#contactPage.form.send": {
+  "en": "ba95b3874bdb",
+  "mr": "218dbe5ff234"
+ },
+ "src/content/pages.ts#contactPage.form.service": {
+  "en": "329cb8b6ba8c",
+  "mr": "32a7f76e2140"
+ },
+ "src/content/pages.ts#contactPage.form.subject": {
+  "en": "1c29c274e828",
+  "mr": "b60accf2d02b"
+ },
+ "src/content/pages.ts#contactPage.form.title": {
+  "en": "1c29c274e828",
+  "mr": "b60accf2d02b"
+ },
+ "src/content/pages.ts#contactPage.form.whatsapp": {
+  "en": "f1c7b5796ab4",
+  "mr": "5f379b4e47eb"
+ },
+ "src/content/pages.ts#contactPage.intro": {
+  "en": "0801e66f99ce",
+  "mr": "d3800d349390"
+ },
+ "src/content/pages.ts#contactPage.map": {
+  "en": "e4cce0bdf78a",
+  "mr": "57bbcf01c4e5"
+ },
+ "src/content/pages.ts#contactPage.seo.description": {
+  "en": "02e3781ec489",
+  "mr": "fdc891ffc93b"
+ },
+ "src/content/pages.ts#contactPage.seo.title": {
+  "en": "755b96be46d6",
+  "mr": "e8e341e372a2"
+ },
+ "src/content/pages.ts#contactPage.title": {
+  "en": "b37456c4530b",
+  "mr": "82f7110beac5"
+ },
+ "src/content/pages.ts#doctorsPage.focus": {
+  "en": "dec7c9b6e35d",
+  "mr": "2f3347ea60a8"
+ },
+ "src/content/pages.ts#doctorsPage.intro": {
+  "en": "b7782d50e3bc",
+  "mr": "2a001cd3636d"
+ },
+ "src/content/pages.ts#doctorsPage.seo.description": {
+  "en": "9c86d658f37d",
+  "mr": "5ced0f151df1"
+ },
+ "src/content/pages.ts#doctorsPage.seo.title": {
+  "en": "573207cdbeca",
+  "mr": "5957c9c40d07"
+ },
+ "src/content/pages.ts#doctorsPage.title": {
+  "en": "09dfa188c16b",
+  "mr": "534a2148709d"
+ },
+ "src/content/pages.ts#faqPage.intro": {
+  "en": "1cbe6f00377b",
+  "mr": "c5617bc6f577"
+ },
+ "src/content/pages.ts#faqPage.seo.description": {
+  "en": "75346d11dd51",
+  "mr": "738e136f66a7"
+ },
+ "src/content/pages.ts#faqPage.seo.title": {
+  "en": "05192355a4fe",
+  "mr": "3def19d20e5c"
+ },
+ "src/content/pages.ts#faqPage.title": {
+  "en": "af90cef80988",
+  "mr": "d7ae9c10939f"
+ },
+ "src/content/pages.ts#home.cta.body": {
+  "en": "a7efcbcaf9e3",
+  "mr": "cc9073e65114"
+ },
+ "src/content/pages.ts#home.cta.title": {
+  "en": "ee79c420a6ad",
+  "mr": "8e31a003765c"
+ },
+ "src/content/pages.ts#home.directory.body": {
+  "en": "12baa5b2a3f0",
+  "mr": "d4f101bcae94"
+ },
+ "src/content/pages.ts#home.directory.title": {
+  "en": "409893f54ade",
+  "mr": "8cdcd4915ee0"
+ },
+ "src/content/pages.ts#home.doctors.body": {
+  "en": "8d2ee7e8e60f",
+  "mr": "129da151515b"
+ },
+ "src/content/pages.ts#home.doctors.title": {
+  "en": "30a4c247dbb7",
+  "mr": "09c5a868b228"
+ },
+ "src/content/pages.ts#home.explorer.due": {
+  "en": "b8b8163658aa",
+  "mr": "45943a3d35da"
+ },
+ "src/content/pages.ts#home.explorer.none": {
+  "en": "e12d769a95ab",
+  "mr": "9ed26c09b22a"
+ },
+ "src/content/pages.ts#home.explorer.note": {
+  "en": "23603643632a",
+  "mr": "60ddeeed860e"
+ },
+ "src/content/pages.ts#home.explorer.procedureNote": {
+  "en": "758f43e6d1db",
+  "mr": "6a164e825928"
+ },
+ "src/content/pages.ts#home.explorer.slider": {
+  "en": "dae2179281f5",
+  "mr": "5e7d2e47c760"
+ },
+ "src/content/pages.ts#home.explorer.title": {
+  "en": "8900a40e1064",
+  "mr": "61354b6a54a2"
+ },
+ "src/content/pages.ts#home.explorer.trimester.0": {
+  "en": "51f71ff3c990",
+  "mr": "4ca5f97dd1b0"
+ },
+ "src/content/pages.ts#home.explorer.trimester.1": {
+  "en": "4a8dd4f37bb8",
+  "mr": "68950814da96"
+ },
+ "src/content/pages.ts#home.explorer.trimester.2": {
+  "en": "13a9d0246d30",
+  "mr": "6b9dcfa96c72"
+ },
+ "src/content/pages.ts#home.faqTitle": {
+  "en": "f07ac22a9e93",
+  "mr": "9418b7a9d028"
+ },
+ "src/content/pages.ts#home.focus.body": {
+  "en": "3b3a3a819ab1",
+  "mr": "248ff5bc743c"
+ },
+ "src/content/pages.ts#home.focus.items.genetics.body": {
+  "en": "2b6d771a767b",
+  "mr": "13977b28b279"
+ },
+ "src/content/pages.ts#home.focus.items.genetics.title": {
+  "en": "516da85ed02c",
+  "mr": "4cfce3adb8d9"
+ },
+ "src/content/pages.ts#home.focus.items.highrisk.body": {
+  "en": "d978da9dd4f0",
+  "mr": "6c605bf3d45e"
+ },
+ "src/content/pages.ts#home.focus.items.highrisk.title": {
+  "en": "de37e13e6aec",
+  "mr": "874d4fb2ff47"
+ },
+ "src/content/pages.ts#home.focus.items.medicine.body": {
+  "en": "456a83331a31",
+  "mr": "142459cb5074"
+ },
+ "src/content/pages.ts#home.focus.items.medicine.title": {
+  "en": "0b9ac261c23c",
+  "mr": "ac875a541ecf"
+ },
+ "src/content/pages.ts#home.focus.items.procedures.body": {
+  "en": "3ee0ee298f36",
+  "mr": "9a9da02afde2"
+ },
+ "src/content/pages.ts#home.focus.items.procedures.title": {
+  "en": "14741b500cb8",
+  "mr": "552f81c98ea1"
+ },
+ "src/content/pages.ts#home.focus.items.ultrasound.body": {
+  "en": "ef795f0585f8",
+  "mr": "0755e55142a0"
+ },
+ "src/content/pages.ts#home.focus.items.ultrasound.title": {
+  "en": "c332e7e530ec",
+  "mr": "1145d28f654e"
+ },
+ "src/content/pages.ts#home.focus.title": {
+  "en": "3ec8290389c5",
+  "mr": "17288e00f4a9"
+ },
+ "src/content/pages.ts#home.hero.body": {
+  "en": "ef51da425dca",
+  "mr": "033c20463528"
+ },
+ "src/content/pages.ts#home.hero.eyebrow": {
+  "en": "85c6ff81dfd4",
+  "mr": "53f69a786090"
+ },
+ "src/content/pages.ts#home.hero.titleAccent": {
+  "en": "112b83ec076b",
+  "mr": "e6335ac096b8"
+ },
+ "src/content/pages.ts#home.hero.titleStart": {
+  "en": "2d2df0da3ae2",
+  "mr": "c4c8f8351163"
+ },
+ "src/content/pages.ts#home.journey.steps.0.body": {
+  "en": "829bf0773b4b",
+  "mr": "068c2a836ed5"
+ },
+ "src/content/pages.ts#home.journey.steps.0.title": {
+  "en": "676a14c53429",
+  "mr": "9d6f377b57e5"
+ },
+ "src/content/pages.ts#home.journey.steps.1.body": {
+  "en": "f1605af3a1ea",
+  "mr": "acc3e84d4f3c"
+ },
+ "src/content/pages.ts#home.journey.steps.1.title": {
+  "en": "20ea3bad022d",
+  "mr": "5f97211b2a28"
+ },
+ "src/content/pages.ts#home.journey.steps.2.body": {
+  "en": "790844548fd0",
+  "mr": "0524ed2c4a65"
+ },
+ "src/content/pages.ts#home.journey.steps.2.title": {
+  "en": "e15a1732288e",
+  "mr": "1839dbd6f52b"
+ },
+ "src/content/pages.ts#home.journey.steps.3.body": {
+  "en": "0dde72f6df23",
+  "mr": "bef8ce840c18"
+ },
+ "src/content/pages.ts#home.journey.steps.3.title": {
+  "en": "c26c72886aff",
+  "mr": "9b9ae05e6e26"
+ },
+ "src/content/pages.ts#home.journey.steps.4.body": {
+  "en": "5c4fcd99f74e",
+  "mr": "134cdab4d744"
+ },
+ "src/content/pages.ts#home.journey.steps.4.title": {
+  "en": "dfd51351bc65",
+  "mr": "c15e5d94ca58"
+ },
+ "src/content/pages.ts#home.journey.title": {
+  "en": "735f0d6a5ba8",
+  "mr": "0fabf50d6e93"
+ },
+ "src/content/pages.ts#home.seo.description": {
+  "en": "6b0f88e96a19",
+  "mr": "52e7827ea7aa"
+ },
+ "src/content/pages.ts#home.seo.title": {
+  "en": "1581f05d723d",
+  "mr": "89d2700ebc97"
+ },
+ "src/content/pages.ts#notFoundPage.title": {
+  "en": "bc3023b36063",
+  "mr": "a803c513ba4e"
+ },
+ "src/content/pages.ts#privacyPage.intro": {
+  "en": "5666cfcd48d7",
+  "mr": "cf07422ee792"
+ },
+ "src/content/pages.ts#privacyPage.sections.0.body": {
+  "en": "59e4ff830498",
+  "mr": "1ace7d1b9024"
+ },
+ "src/content/pages.ts#privacyPage.sections.0.title": {
+  "en": "c48bbcfed6ef",
+  "mr": "a7d58fb0ca16"
+ },
+ "src/content/pages.ts#privacyPage.sections.1.body": {
+  "en": "678842037b9b",
+  "mr": "a93212a371b5"
+ },
+ "src/content/pages.ts#privacyPage.sections.1.title": {
+  "en": "0031f1bcbc88",
+  "mr": "b86fa9853cc8"
+ },
+ "src/content/pages.ts#privacyPage.sections.2.body": {
+  "en": "29dcba06ca32",
+  "mr": "e78d21b39616"
+ },
+ "src/content/pages.ts#privacyPage.sections.2.title": {
+  "en": "871d2b6d2f42",
+  "mr": "6c6ed745a425"
+ },
+ "src/content/pages.ts#privacyPage.sections.3.body": {
+  "en": "ee4f63268e58",
+  "mr": "14ba251e338a"
+ },
+ "src/content/pages.ts#privacyPage.sections.3.title": {
+  "en": "9a1fc1731f62",
+  "mr": "e4be73227db7"
+ },
+ "src/content/pages.ts#privacyPage.seo.description": {
+  "en": "5666cfcd48d7",
+  "mr": "cf07422ee792"
+ },
+ "src/content/pages.ts#privacyPage.seo.title": {
+  "en": "9db108ba6b7f",
+  "mr": "7bd13ba90997"
+ },
+ "src/content/pages.ts#privacyPage.title": {
+  "en": "7ceacdcaab4c",
+  "mr": "7bd13ba90997"
+ },
+ "src/content/pages.ts#serviceDetail.about": {
+  "en": "039e738e5b30",
+  "mr": "2c6de97f0220"
+ },
+ "src/content/pages.ts#serviceDetail.bring": {
+  "en": "8f38df680dd6",
+  "mr": "3cd1f2063f2a"
+ },
+ "src/content/pages.ts#serviceDetail.bringList.0": {
+  "en": "d88e465d611b",
+  "mr": "c30398bb243a"
+ },
+ "src/content/pages.ts#serviceDetail.bringList.1": {
+  "en": "a80bfe9e3329",
+  "mr": "f6d706615221"
+ },
+ "src/content/pages.ts#serviceDetail.bringList.2": {
+  "en": "2773270f91ea",
+  "mr": "6c23b6a5ef25"
+ },
+ "src/content/pages.ts#serviceDetail.know": {
+  "en": "79fc372dc790",
+  "mr": "fd39a1ec46c2"
+ },
+ "src/content/pages.ts#serviceDetail.related": {
+  "en": "755b9ba14c98",
+  "mr": "484ba3f1ccbf"
+ },
+ "src/content/pages.ts#serviceDetail.timing": {
+  "en": "3119af2c97fa",
+  "mr": "48ce31f2da47"
+ },
+ "src/content/pages.ts#serviceDetail.timingNote": {
+  "en": "08f9a3705d84",
+  "mr": "d5da712d299e"
+ },
+ "src/content/pages.ts#serviceDetail.titleSuffix": {
+  "en": "12135dc34b71",
+  "mr": "0e60a3285ebf"
+ },
+ "src/content/pages.ts#servicesPage.all": {
+  "en": "6a72085653e4",
+  "mr": "180cbad5f5fa"
+ },
+ "src/content/pages.ts#servicesPage.count": {
+  "en": "bcf5255c9705",
+  "mr": "9ff6f3c4d8bd"
+ },
+ "src/content/pages.ts#servicesPage.empty": {
+  "en": "9c67339e4470",
+  "mr": "4d17e4598b91"
+ },
+ "src/content/pages.ts#servicesPage.intro": {
+  "en": "372f8f528d4d",
+  "mr": "6bcebbe30992"
+ },
+ "src/content/pages.ts#servicesPage.search": {
+  "en": "d1e0a42e2495",
+  "mr": "cc013c7329f5"
+ },
+ "src/content/pages.ts#servicesPage.seo.description": {
+  "en": "83f559d30602",
+  "mr": "b4ad8f2be5d0"
+ },
+ "src/content/pages.ts#servicesPage.seo.title": {
+  "en": "a8c051381022",
+  "mr": "e5b0c75f06d1"
+ },
+ "src/content/pages.ts#servicesPage.title": {
+  "en": "5cbd58404686",
+  "mr": "32a7f76e2140"
+ },
+ "src/content/pages.ts#timelinePage.chart": {
+  "en": "6d7734832cf8",
+  "mr": "e436efb7bfae"
+ },
+ "src/content/pages.ts#timelinePage.intro": {
+  "en": "a4c0e030145b",
+  "mr": "23f896b0e84f"
+ },
+ "src/content/pages.ts#timelinePage.scrollHint": {
+  "en": "6bf995e1ac8b",
+  "mr": "cb4d82c6ac55"
+ },
+ "src/content/pages.ts#timelinePage.seo.description": {
+  "en": "bdfd4135de94",
+  "mr": "f8479060b941"
+ },
+ "src/content/pages.ts#timelinePage.seo.title": {
+  "en": "ef164bfa4ae0",
+  "mr": "2a6e134117c2"
+ },
+ "src/content/pages.ts#timelinePage.title": {
+  "en": "77803f67f93b",
+  "mr": "c2578b2e9488"
+ },
+ "src/content/services.ts#categories.clinics.intro": {
+  "en": "3978f3104cd5",
+  "mr": "da8a3d2f74d1"
+ },
+ "src/content/services.ts#categories.clinics.title": {
+  "en": "ce3a6e6695a0",
+  "mr": "41662bd780aa"
+ },
+ "src/content/services.ts#categories.procedures.intro": {
+  "en": "91df03336e41",
+  "mr": "5a215b1fbe32"
+ },
+ "src/content/services.ts#categories.procedures.title": {
+  "en": "5fdc07e25997",
+  "mr": "5420d7807dec"
+ },
+ "src/content/services.ts#categories.scans.intro": {
+  "en": "cb0d12bd933a",
+  "mr": "81e0b726ac87"
+ },
+ "src/content/services.ts#categories.scans.title": {
+  "en": "8fcfe719753a",
+  "mr": "b3403b1d80b3"
+ },
+ "src/content/services.ts#services.advanced-sonography.about": {
+  "en": "adb4a1f51dbc",
+  "mr": "3948624bfbb1"
+ },
+ "src/content/services.ts#services.advanced-sonography.points.0": {
+  "en": "6f3bf11aa32c",
+  "mr": "4bbe43fe8fca"
+ },
+ "src/content/services.ts#services.advanced-sonography.points.1": {
+  "en": "ffdb4ca3f774",
+  "mr": "0a28ab769239"
+ },
+ "src/content/services.ts#services.advanced-sonography.points.2": {
+  "en": "b35df8b8977e",
+  "mr": "98b3d8f0333f"
+ },
+ "src/content/services.ts#services.advanced-sonography.summary": {
+  "en": "432db2723f36",
+  "mr": "d7512d317bf3"
+ },
+ "src/content/services.ts#services.advanced-sonography.title": {
+  "en": "11af7e15bbea",
+  "mr": "8b3022665bda"
+ },
+ "src/content/services.ts#services.amniocentesis.about": {
+  "en": "afae3942ae9a",
+  "mr": "db14b478dd06"
+ },
+ "src/content/services.ts#services.amniocentesis.points.0": {
+  "en": "9b00ad11e7b9",
+  "mr": "e7f09a482b2c"
+ },
+ "src/content/services.ts#services.amniocentesis.points.1": {
+  "en": "0b641d643bdc",
+  "mr": "20d5b0fe8edd"
+ },
+ "src/content/services.ts#services.amniocentesis.points.2": {
+  "en": "fe4a982499b3",
+  "mr": "4fdab756793c"
+ },
+ "src/content/services.ts#services.amniocentesis.summary": {
+  "en": "523d2b8be686",
+  "mr": "0062dd06c86a"
+ },
+ "src/content/services.ts#services.amniocentesis.title": {
+  "en": "3a2e3206ff11",
+  "mr": "42e38c42d551"
+ },
+ "src/content/services.ts#services.amnioinfusion.about": {
+  "en": "553a8f9e70a9",
+  "mr": "de143d4e12ff"
+ },
+ "src/content/services.ts#services.amnioinfusion.points.0": {
+  "en": "df4d74fd3b50",
+  "mr": "d0d73e56dd87"
+ },
+ "src/content/services.ts#services.amnioinfusion.points.1": {
+  "en": "2d28dbae5f76",
+  "mr": "5e4335e88b45"
+ },
+ "src/content/services.ts#services.amnioinfusion.points.2": {
+  "en": "0d0cf584c1b4",
+  "mr": "27116dd708d0"
+ },
+ "src/content/services.ts#services.amnioinfusion.summary": {
+  "en": "ff56c21fc0ee",
+  "mr": "2dd542f88b2e"
+ },
+ "src/content/services.ts#services.amnioinfusion.title": {
+  "en": "c9842cbf78cc",
+  "mr": "548ebb4ddfe9"
+ },
+ "src/content/services.ts#services.anomaly-scan.about": {
+  "en": "9b5e3b7b6c32",
+  "mr": "b9879d5ed604"
+ },
+ "src/content/services.ts#services.anomaly-scan.points.0": {
+  "en": "cd1aa93d486e",
+  "mr": "b3431b63586e"
+ },
+ "src/content/services.ts#services.anomaly-scan.points.1": {
+  "en": "9103a0b6d48c",
+  "mr": "cc41abe191b8"
+ },
+ "src/content/services.ts#services.anomaly-scan.points.2": {
+  "en": "e6a1581ad17e",
+  "mr": "de7b89c7d3a8"
+ },
+ "src/content/services.ts#services.anomaly-scan.summary": {
+  "en": "c32a2f1933ff",
+  "mr": "27a29f37d692"
+ },
+ "src/content/services.ts#services.anomaly-scan.title": {
+  "en": "37c80b95f45d",
+  "mr": "d5e5deaa7243"
+ },
+ "src/content/services.ts#services.chorionic-villus-biopsy.about": {
+  "en": "ac77634acd74",
+  "mr": "1ae6ad6393c2"
+ },
+ "src/content/services.ts#services.chorionic-villus-biopsy.points.0": {
+  "en": "5f7559fb68f0",
+  "mr": "8184cf20499e"
+ },
+ "src/content/services.ts#services.chorionic-villus-biopsy.points.1": {
+  "en": "0b641d643bdc",
+  "mr": "20d5b0fe8edd"
+ },
+ "src/content/services.ts#services.chorionic-villus-biopsy.points.2": {
+  "en": "6801e04de084",
+  "mr": "0d8ff6a86565"
+ },
+ "src/content/services.ts#services.chorionic-villus-biopsy.summary": {
+  "en": "c6fd75bf283a",
+  "mr": "28cc6661427a"
+ },
+ "src/content/services.ts#services.chorionic-villus-biopsy.title": {
+  "en": "c88e1758bcc3",
+  "mr": "6d9612d242bc"
+ },
+ "src/content/services.ts#services.cordocentesis.about": {
+  "en": "c4e666288e08",
+  "mr": "7f1eefc9cd08"
+ },
+ "src/content/services.ts#services.cordocentesis.points.0": {
+  "en": "a0a3c7050c1f",
+  "mr": "c9e37902c6b1"
+ },
+ "src/content/services.ts#services.cordocentesis.points.1": {
+  "en": "b9a187e58b62",
+  "mr": "ef6917a930bc"
+ },
+ "src/content/services.ts#services.cordocentesis.points.2": {
+  "en": "cfce2108095a",
+  "mr": "a4625af897e3"
+ },
+ "src/content/services.ts#services.cordocentesis.summary": {
+  "en": "fab15f7205e0",
+  "mr": "a793db662df9"
+ },
+ "src/content/services.ts#services.cordocentesis.title": {
+  "en": "590b1b0538bf",
+  "mr": "439948fcfcef"
+ },
+ "src/content/services.ts#services.early-anomaly-scan.about": {
+  "en": "d5fe2a1a4e39",
+  "mr": "5377de80df27"
+ },
+ "src/content/services.ts#services.early-anomaly-scan.points.0": {
+  "en": "59a447af3c18",
+  "mr": "ada3f15e907a"
+ },
+ "src/content/services.ts#services.early-anomaly-scan.points.1": {
+  "en": "24f2c9cc28cc",
+  "mr": "e47910ba1388"
+ },
+ "src/content/services.ts#services.early-anomaly-scan.points.2": {
+  "en": "6a2956f43062",
+  "mr": "96d766e29364"
+ },
+ "src/content/services.ts#services.early-anomaly-scan.summary": {
+  "en": "51801cff9d5b",
+  "mr": "a85648b31f74"
+ },
+ "src/content/services.ts#services.early-anomaly-scan.title": {
+  "en": "0173a0102910",
+  "mr": "341fd8b36b30"
+ },
+ "src/content/services.ts#services.fetal-clinic.about": {
+  "en": "a06076e279f6",
+  "mr": "5b47886ee13f"
+ },
+ "src/content/services.ts#services.fetal-clinic.points.0": {
+  "en": "3752d8095fc2",
+  "mr": "83ed83bef350"
+ },
+ "src/content/services.ts#services.fetal-clinic.points.1": {
+  "en": "0cc74aaea8a6",
+  "mr": "99763fb85f6a"
+ },
+ "src/content/services.ts#services.fetal-clinic.points.2": {
+  "en": "7db74d6d11a4",
+  "mr": "01f80fa6f664"
+ },
+ "src/content/services.ts#services.fetal-clinic.summary": {
+  "en": "ec263f826fe4",
+  "mr": "01b18542631b"
+ },
+ "src/content/services.ts#services.fetal-clinic.title": {
+  "en": "d64f06cd38ae",
+  "mr": "abf9da8ad1d5"
+ },
+ "src/content/services.ts#services.fetal-doppler.about": {
+  "en": "b76b9f938ee8",
+  "mr": "c87767b7d24c"
+ },
+ "src/content/services.ts#services.fetal-doppler.points.0": {
+  "en": "e7d591b567cf",
+  "mr": "eb3c40f10284"
+ },
+ "src/content/services.ts#services.fetal-doppler.points.1": {
+  "en": "89c04181b142",
+  "mr": "79ec7cbcfe74"
+ },
+ "src/content/services.ts#services.fetal-doppler.points.2": {
+  "en": "4de11e803d91",
+  "mr": "021379fc360e"
+ },
+ "src/content/services.ts#services.fetal-doppler.summary": {
+  "en": "d4f6ba7024ab",
+  "mr": "31611f8d368c"
+ },
+ "src/content/services.ts#services.fetal-doppler.title": {
+  "en": "bb91c7c3035d",
+  "mr": "3fd08b2097c9"
+ },
+ "src/content/services.ts#services.fetal-echocardiography.about": {
+  "en": "d3564dc8923e",
+  "mr": "472230777c6c"
+ },
+ "src/content/services.ts#services.fetal-echocardiography.points.0": {
+  "en": "174a69b23ed2",
+  "mr": "b8a1b453c05c"
+ },
+ "src/content/services.ts#services.fetal-echocardiography.points.1": {
+  "en": "a66af96b683a",
+  "mr": "ba699d0d685c"
+ },
+ "src/content/services.ts#services.fetal-echocardiography.points.2": {
+  "en": "ac65bd3357e7",
+  "mr": "6ced4c6cd993"
+ },
+ "src/content/services.ts#services.fetal-echocardiography.summary": {
+  "en": "f06ad01ce1d2",
+  "mr": "32ee9e5d1edb"
+ },
+ "src/content/services.ts#services.fetal-echocardiography.title": {
+  "en": "b8ebd2af209c",
+  "mr": "99cb27e16a61"
+ },
+ "src/content/services.ts#services.fetal-growth-scan.about": {
+  "en": "d7b7aa936768",
+  "mr": "63c45cade552"
+ },
+ "src/content/services.ts#services.fetal-growth-scan.points.0": {
+  "en": "85851cf45b0e",
+  "mr": "41be7918e5a5"
+ },
+ "src/content/services.ts#services.fetal-growth-scan.points.1": {
+  "en": "760209ffb441",
+  "mr": "bdaaebbf2718"
+ },
+ "src/content/services.ts#services.fetal-growth-scan.points.2": {
+  "en": "6fa2193fdd4a",
+  "mr": "3846af2ef20c"
+ },
+ "src/content/services.ts#services.fetal-growth-scan.summary": {
+  "en": "e2ebe51cf5b1",
+  "mr": "01a0446c236f"
+ },
+ "src/content/services.ts#services.fetal-growth-scan.title": {
+  "en": "f8539897995f",
+  "mr": "67178b8dbfe6"
+ },
+ "src/content/services.ts#services.fetal-neurosonography.about": {
+  "en": "89c81fe02330",
+  "mr": "23a6b314e10b"
+ },
+ "src/content/services.ts#services.fetal-neurosonography.points.0": {
+  "en": "3f22146de955",
+  "mr": "d8e91dc1f1ef"
+ },
+ "src/content/services.ts#services.fetal-neurosonography.points.1": {
+  "en": "94817f6f492d",
+  "mr": "a01e8693c71f"
+ },
+ "src/content/services.ts#services.fetal-neurosonography.points.2": {
+  "en": "7eabd1b4b670",
+  "mr": "7176beffa9e0"
+ },
+ "src/content/services.ts#services.fetal-neurosonography.summary": {
+  "en": "0c1e5ffc1e59",
+  "mr": "86208c9360e8"
+ },
+ "src/content/services.ts#services.fetal-neurosonography.title": {
+  "en": "02fd6c29b0ee",
+  "mr": "4084f0329366"
+ },
+ "src/content/services.ts#services.fetal-reduction.about": {
+  "en": "5c66d1464872",
+  "mr": "04a0dce019da"
+ },
+ "src/content/services.ts#services.fetal-reduction.points.0": {
+  "en": "620e030573a9",
+  "mr": "69b5c9d45fcb"
+ },
+ "src/content/services.ts#services.fetal-reduction.points.1": {
+  "en": "6d2236b42bf2",
+  "mr": "be996f1461f0"
+ },
+ "src/content/services.ts#services.fetal-reduction.points.2": {
+  "en": "623763112dcb",
+  "mr": "3250311ce5a3"
+ },
+ "src/content/services.ts#services.fetal-reduction.summary": {
+  "en": "4b7d628115bd",
+  "mr": "fa233e686850"
+ },
+ "src/content/services.ts#services.fetal-reduction.title": {
+  "en": "3727a4a864ea",
+  "mr": "601b63b4be3a"
+ },
+ "src/content/services.ts#services.genetic-clinic.about": {
+  "en": "ec1625d21dbc",
+  "mr": "914601c35656"
+ },
+ "src/content/services.ts#services.genetic-clinic.points.0": {
+  "en": "2f41700ff143",
+  "mr": "a85572e5b723"
+ },
+ "src/content/services.ts#services.genetic-clinic.points.1": {
+  "en": "cfc90f1be083",
+  "mr": "729ed63a0b16"
+ },
+ "src/content/services.ts#services.genetic-clinic.points.2": {
+  "en": "26b7ae69dc23",
+  "mr": "cdee5bf0899b"
+ },
+ "src/content/services.ts#services.genetic-clinic.summary": {
+  "en": "255cc909ef8a",
+  "mr": "a1d30d7807c1"
+ },
+ "src/content/services.ts#services.genetic-clinic.title": {
+  "en": "57813c09dc3a",
+  "mr": "f61a0c54eb29"
+ },
+ "src/content/services.ts#services.genetic-sonogram.about": {
+  "en": "dd1ad2ef0e50",
+  "mr": "0764ed51ad88"
+ },
+ "src/content/services.ts#services.genetic-sonogram.points.0": {
+  "en": "bc91753a97a8",
+  "mr": "5a88c1f5d189"
+ },
+ "src/content/services.ts#services.genetic-sonogram.points.1": {
+  "en": "c63fa95b3fe8",
+  "mr": "b30706dc298c"
+ },
+ "src/content/services.ts#services.genetic-sonogram.points.2": {
+  "en": "1ed52b1a9a71",
+  "mr": "d70ce5b4eb63"
+ },
+ "src/content/services.ts#services.genetic-sonogram.summary": {
+  "en": "94139b33db2c",
+  "mr": "fea00d9d3b2a"
+ },
+ "src/content/services.ts#services.genetic-sonogram.title": {
+  "en": "3aac5ed0484e",
+  "mr": "93950074940e"
+ },
+ "src/content/services.ts#services.gynaec-scan.about": {
+  "en": "a2dbe5e5741e",
+  "mr": "d2915a6f5fd4"
+ },
+ "src/content/services.ts#services.gynaec-scan.points.0": {
+  "en": "d16f4121b4f3",
+  "mr": "3e670c0e21dc"
+ },
+ "src/content/services.ts#services.gynaec-scan.points.1": {
+  "en": "2deae2c7ca83",
+  "mr": "39818e97d61a"
+ },
+ "src/content/services.ts#services.gynaec-scan.points.2": {
+  "en": "5bb20f2a5903",
+  "mr": "ab3b24e2a0b8"
+ },
+ "src/content/services.ts#services.gynaec-scan.summary": {
+  "en": "89dc576e9766",
+  "mr": "1a0e2446a93d"
+ },
+ "src/content/services.ts#services.gynaec-scan.title": {
+  "en": "0bf1a18bd658",
+  "mr": "f7b6de19a744"
+ },
+ "src/content/services.ts#services.intrauterine-blood-transfusion.about": {
+  "en": "f369e0e550f6",
+  "mr": "43bf7d458791"
+ },
+ "src/content/services.ts#services.intrauterine-blood-transfusion.points.0": {
+  "en": "649d1d878bfc",
+  "mr": "f9e8ed042c91"
+ },
+ "src/content/services.ts#services.intrauterine-blood-transfusion.points.1": {
+  "en": "8e5092d431ac",
+  "mr": "16c2103f5bf3"
+ },
+ "src/content/services.ts#services.intrauterine-blood-transfusion.points.2": {
+  "en": "5931c2035a89",
+  "mr": "366e703c14ff"
+ },
+ "src/content/services.ts#services.intrauterine-blood-transfusion.summary": {
+  "en": "c600f353b645",
+  "mr": "5b8d25295a16"
+ },
+ "src/content/services.ts#services.intrauterine-blood-transfusion.title": {
+  "en": "965627f28116",
+  "mr": "9081100ebddf"
+ },
+ "src/content/services.ts#services.nt-scan-dual-marker.about": {
+  "en": "d20aefb2ed62",
+  "mr": "ad99d22dfe42"
+ },
+ "src/content/services.ts#services.nt-scan-dual-marker.points.0": {
+  "en": "da382c81026f",
+  "mr": "10188cb28ac6"
+ },
+ "src/content/services.ts#services.nt-scan-dual-marker.points.1": {
+  "en": "0ec6f57eb690",
+  "mr": "99fb1f6b80d5"
+ },
+ "src/content/services.ts#services.nt-scan-dual-marker.points.2": {
+  "en": "517672727cd4",
+  "mr": "a8f675a48215"
+ },
+ "src/content/services.ts#services.nt-scan-dual-marker.summary": {
+  "en": "4977ceac4310",
+  "mr": "570ced94d76d"
+ },
+ "src/content/services.ts#services.nt-scan-dual-marker.title": {
+  "en": "9f2db54f661e",
+  "mr": "6252faa461fd"
+ },
+ "src/content/services.ts#services.paediatric-clinic.about": {
+  "en": "c94a14c3ff60",
+  "mr": "c4c4e6dee62b"
+ },
+ "src/content/services.ts#services.paediatric-clinic.points.0": {
+  "en": "272d86bc31f9",
+  "mr": "6519a5aa512c"
+ },
+ "src/content/services.ts#services.paediatric-clinic.points.1": {
+  "en": "c17064e55f25",
+  "mr": "6f5f646f2106"
+ },
+ "src/content/services.ts#services.paediatric-clinic.points.2": {
+  "en": "6309c628f4bc",
+  "mr": "d62cc8d888ee"
+ },
+ "src/content/services.ts#services.paediatric-clinic.summary": {
+  "en": "710cfbd991cd",
+  "mr": "dea68b03c4ad"
+ },
+ "src/content/services.ts#services.paediatric-clinic.title": {
+  "en": "f625dc20df89",
+  "mr": "0553a1186712"
+ },
+ "src/content/services.ts#services.preeclampsia-preterm-screening.about": {
+  "en": "6f31f1d71dd9",
+  "mr": "c3c5a738bc1a"
+ },
+ "src/content/services.ts#services.preeclampsia-preterm-screening.points.0": {
+  "en": "00dd0d7141ae",
+  "mr": "f76cb450db19"
+ },
+ "src/content/services.ts#services.preeclampsia-preterm-screening.points.1": {
+  "en": "747842b22a1f",
+  "mr": "d34a113cd862"
+ },
+ "src/content/services.ts#services.preeclampsia-preterm-screening.points.2": {
+  "en": "ab3e5b4419e8",
+  "mr": "170d1f022adf"
+ },
+ "src/content/services.ts#services.preeclampsia-preterm-screening.summary": {
+  "en": "d0ff5ae96e4e",
+  "mr": "94ccb50f4e40"
+ },
+ "src/content/services.ts#services.preeclampsia-preterm-screening.title": {
+  "en": "2955181cff94",
+  "mr": "9db3893ca071"
+ },
+ "src/content/services.ts#services.twin-clinic.about": {
+  "en": "811ac393164a",
+  "mr": "f017f0502ba5"
+ },
+ "src/content/services.ts#services.twin-clinic.points.0": {
+  "en": "c9d9fc15aaeb",
+  "mr": "4f042e971cb6"
+ },
+ "src/content/services.ts#services.twin-clinic.points.1": {
+  "en": "a08b86bbf330",
+  "mr": "106b7a6c1c57"
+ },
+ "src/content/services.ts#services.twin-clinic.points.2": {
+  "en": "453c8ed1088c",
+  "mr": "89eae3fd8638"
+ },
+ "src/content/services.ts#services.twin-clinic.summary": {
+  "en": "a8c82c52ff72",
+  "mr": "e631cad1e21f"
+ },
+ "src/content/services.ts#services.twin-clinic.title": {
+  "en": "bb0e30a91a4d",
+  "mr": "5114c64199a4"
+ },
+ "src/content/site.ts#site.address": {
+  "en": "87e9feb18292",
+  "mr": "5b1f56488796"
+ },
+ "src/content/site.ts#site.name": {
+  "en": "8f5a85b602fe",
+  "mr": "1296dd7ef29f"
+ },
+ "src/content/site.ts#site.tagline": {
+  "en": "fd70e58e3bf5",
+  "mr": "a361c745b0fd"
+ },
+ "src/content/ui.ts#ui.actions.allServices": {
+  "en": "23301183287b",
+  "mr": "be3a46898dde"
+ },
+ "src/content/ui.ts#ui.actions.appointment": {
+  "en": "f459f70106e9",
+  "mr": "ea5afb5f5a63"
+ },
+ "src/content/ui.ts#ui.actions.call": {
+  "en": "bcac33e776da",
+  "mr": "07d04e7d5669"
+ },
+ "src/content/ui.ts#ui.actions.callShort": {
+  "en": "291a0a58dfa6",
+  "mr": "02f6967e746d"
+ },
+ "src/content/ui.ts#ui.actions.details": {
+  "en": "dc3decbb9384",
+  "mr": "f6885e98b5fe"
+ },
+ "src/content/ui.ts#ui.actions.directions": {
+  "en": "648d80584d1a",
+  "mr": "ab2538de5428"
+ },
+ "src/content/ui.ts#ui.actions.doctors": {
+  "en": "b43948e3b612",
+  "mr": "3adb9979fa0a"
+ },
+ "src/content/ui.ts#ui.actions.email": {
+  "en": "84add5b29527",
+  "mr": "91998595eab7"
+ },
+ "src/content/ui.ts#ui.actions.home": {
+  "en": "69f806dfe6d7",
+  "mr": "ad6138fa143e"
+ },
+ "src/content/ui.ts#ui.actions.timeline": {
+  "en": "f5f7fc614fd6",
+  "mr": "9b5dfa3e93db"
+ },
+ "src/content/ui.ts#ui.actions.whatsapp": {
+  "en": "b336fc558722",
+  "mr": "13a35c33e53e"
+ },
+ "src/content/ui.ts#ui.close": {
+  "en": "bbfa773e5a63",
+  "mr": "476349261622"
+ },
+ "src/content/ui.ts#ui.disclaimer": {
+  "en": "a05dd8ed318f",
+  "mr": "4c002bf369e8"
+ },
+ "src/content/ui.ts#ui.emergency": {
+  "en": "b15ec92ce1a2",
+  "mr": "d9fe502fe624"
+ },
+ "src/content/ui.ts#ui.labels.address": {
+  "en": "d70f93df5e8f",
+  "mr": "e12ac5dae6c5"
+ },
+ "src/content/ui.ts#ui.labels.anyTime": {
+  "en": "84f756e1a8f0",
+  "mr": "e17214f5e131"
+ },
+ "src/content/ui.ts#ui.labels.breadcrumb": {
+  "en": "c766e665183d",
+  "mr": "13ff432cdedc"
+ },
+ "src/content/ui.ts#ui.labels.email": {
+  "en": "84add5b29527",
+  "mr": "91998595eab7"
+ },
+ "src/content/ui.ts#ui.labels.fmfId": {
+  "en": "f2e46dad2c41",
+  "mr": "ddf1b60fff4f"
+ },
+ "src/content/ui.ts#ui.labels.hours": {
+  "en": "661d4063b8ec",
+  "mr": "14a6369e85bc"
+ },
+ "src/content/ui.ts#ui.labels.hoursUnknown": {
+  "en": "9a12fde92c9d",
+  "mr": "01b0a8929494"
+ },
+ "src/content/ui.ts#ui.labels.pcpndtReg": {
+  "en": "adc61dba227f",
+  "mr": "667b173d68bf"
+ },
+ "src/content/ui.ts#ui.labels.phone": {
+  "en": "77064d526523",
+  "mr": "2b684be56c57"
+ },
+ "src/content/ui.ts#ui.labels.quickLinks": {
+  "en": "4b4e155ec7ba",
+  "mr": "3e6d0ea92dc3"
+ },
+ "src/content/ui.ts#ui.labels.regNo": {
+  "en": "6a311e7b1519",
+  "mr": "97209b48dd74"
+ },
+ "src/content/ui.ts#ui.labels.week": {
+  "en": "f82be68a7fb4",
+  "mr": "f4389b78627a"
+ },
+ "src/content/ui.ts#ui.labels.weeks": {
+  "en": "8b46654b605b",
+  "mr": "dd83a3be156c"
+ },
+ "src/content/ui.ts#ui.menu": {
+  "en": "57f5f5efbc59",
+  "mr": "c0fca036b0a4"
+ },
+ "src/content/ui.ts#ui.nav.about": {
+  "en": "6b21fb791ac0",
+  "mr": "399f0abb3107"
+ },
+ "src/content/ui.ts#ui.nav.contact": {
+  "en": "b37456c4530b",
+  "mr": "82f7110beac5"
+ },
+ "src/content/ui.ts#ui.nav.doctors": {
+  "en": "09dfa188c16b",
+  "mr": "534a2148709d"
+ },
+ "src/content/ui.ts#ui.nav.faq": {
+  "en": "03688ba6aa34",
+  "mr": "dc222f9df81d"
+ },
+ "src/content/ui.ts#ui.nav.home": {
+  "en": "70f8bb9a8a53",
+  "mr": "11a291484e92"
+ },
+ "src/content/ui.ts#ui.nav.privacy": {
+  "en": "cf01481f626d",
+  "mr": "ca55b20233e9"
+ },
+ "src/content/ui.ts#ui.nav.services": {
+  "en": "5cbd58404686",
+  "mr": "32a7f76e2140"
+ },
+ "src/content/ui.ts#ui.nav.timeline": {
+  "en": "33cc320f962e",
+  "mr": "20e2b41d7ac8"
+ },
+ "src/content/ui.ts#ui.notice.body": {
+  "en": "36d9f5624d12",
+  "mr": "33aa84e91905"
+ },
+ "src/content/ui.ts#ui.notice.title": {
+  "en": "c2472fdbb3f8",
+  "mr": "9e8f6b19fc96"
+ },
+ "src/content/ui.ts#ui.rights": {
+  "en": "3639ec0f50b0",
+  "mr": "fffa773174fc"
+ },
+ "src/content/ui.ts#ui.skip": {
+  "en": "0a4470d64e9d",
+  "mr": "8a877778769a"
+ },
+ "src/content/ui.ts#ui.switchLabel": {
+  "en": "89b86ab0e66f",
+  "mr": "7ec68f1444ad"
+ }
+}

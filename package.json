@@ -1,0 +1,27 @@
+{
+  "name": "latur-fetal-medicine-centre",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "npm run i18n:check && next dev",
+    "build": "npm run i18n:check && next build",
+    "start": "next start",
+    "typecheck": "tsc --noEmit",
+    "i18n:check": "node scripts/check-translations.mjs",
+    "i18n:accept": "node scripts/check-translations.mjs --accept"
+  },
+  "dependencies": {
+    "next": "^16.0.0",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.1.0",
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "tailwindcss": "^4.1.0",
+    "typescript": "^5.7.0"
+  },
+  "engines": { "node": ">=20.9.0" }
+}

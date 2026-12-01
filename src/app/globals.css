@@ -1,0 +1,57 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-ink: #221938;
+  --color-plum: #46307a;
+  --color-orchid: #8f78b5;
+  --color-lilac: #ede7f6;
+  --color-teal: #2f6f72;
+  --color-mint: #dcecea;
+  --color-rose: #ab1450;
+  --color-blush: #f8dde7;
+  --color-paper: #faf8fc;
+  --font-sans: var(--font-body), var(--font-deva), system-ui, sans-serif;
+  --font-display: var(--font-head), var(--font-deva), Georgia, serif;
+}
+
+@layer base {
+  html { scroll-behavior: smooth; }
+  body { @apply bg-paper font-sans text-ink antialiased; }
+  h1, h2, h3 { @apply font-display text-balance; }
+  p { text-wrap: pretty; }
+  section[id], div[id] { scroll-margin-top: 6rem; }
+  :focus-visible { outline: 3px solid var(--color-rose); outline-offset: 3px; }
+  /* Devanagari needs more room for matras above and below. */
+  :lang(mr) h1, :lang(mr) h2, :lang(mr) h3 { line-height: 1.35; letter-spacing: 0; }
+  :lang(mr) body { line-height: 1.75; }
+}
+
+@layer components {
+  .shell { @apply mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8; }
+  .btn { @apply inline-flex min-h-12 items-center justify-center gap-2 rounded-full px-6 py-3 text-sm font-bold transition; }
+  .btn-primary { @apply bg-rose text-white hover:bg-ink; }
+  .btn-ghost { @apply border border-ink/20 bg-white text-ink hover:border-ink; }
+  .btn-light { @apply bg-white text-ink hover:bg-blush; }
+  .card { @apply rounded-3xl border border-ink/8 bg-white; }
+  .h2 { @apply text-3xl font-semibold tracking-tight sm:text-4xl lg:text-5xl; }
+  .field { @apply mt-1.5 w-full rounded-xl border border-ink/20 bg-white px-4 py-3 text-base; }
+}
+
+.helix { animation: drift 14s ease-in-out infinite alternate; }
+@keyframes drift { to { transform: translateY(-18px); } }
+@keyframes rise { from { opacity: 0; transform: translateY(18px); } }
+.rise { animation: rise 0.7s cubic-bezier(0.2, 0.7, 0.2, 1) both; }
+
+/* Scroll reveal: pure CSS, content stays visible in browsers without support. */
+@supports (animation-timeline: view()) {
+  .reveal {
+    animation: rise linear both;
+    animation-timeline: view();
+    animation-range: entry 0% entry 35%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+}

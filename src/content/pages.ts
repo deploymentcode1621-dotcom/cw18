@@ -1,0 +1,186 @@
+export const home = {
+  seo: {
+    title: { en: "Latur Fetal Medicine Centre | Fetal Medicine & Sonography in Latur", mr: "लातूर फिटल मेडिसिन सेन्टर | लातूरमध्ये गर्भ वैद्यकशास्त्र व सोनोग्राफी" },
+    description: {
+      en: "Fetal medicine, advanced ultrasonography, invasive fetal procedures, genetic studies and high-risk pregnancy care at Mitra Nagar, Latur.",
+      mr: "मित्र नगर, लातूर येथे गर्भ वैद्यकशास्त्र, प्रगत सोनोग्राफी, गर्भासंबंधी प्रक्रिया, जनुकीय तपासण्या व अतिजोखमीच्या गर्भावस्थेची काळजी.",
+    },
+  },
+  hero: {
+    eyebrow: { en: "Fetal medicine · Latur", mr: "गर्भ वैद्यकशास्त्र · लातूर" },
+    titleStart: { en: "Care begins", mr: "काळजी सुरू होते" },
+    titleAccent: { en: "before birth.", mr: "जन्माआधीपासून." },
+    body: {
+      en: "Scans, screening, genetic studies and fetal procedures through pregnancy, explained clearly to you and your family.",
+      mr: "संपूर्ण गर्भावस्थेतील सोनोग्राफी, स्क्रीनिंग, जनुकीय तपासण्या व गर्भासंबंधी प्रक्रिया — तुम्हाला व तुमच्या कुटुंबाला सोप्या भाषेत समजावून.",
+    },
+  },
+  explorer: {
+    title: { en: "Where are you in pregnancy?", mr: "तुमची गर्भावस्था कोणत्या आठवड्यात आहे?" },
+    slider: { en: "Choose pregnancy week", mr: "गर्भावस्थेचा आठवडा निवडा" },
+    due: { en: "Commonly considered around this week", mr: "या आठवड्याच्या आसपास सहसा विचारात घेतल्या जाणाऱ्या तपासण्या" },
+    none: { en: "No fixed scan window this week. Follow your doctor's schedule.", mr: "या आठवड्यासाठी ठरावीक तपासणी नाही. डॉक्टरांनी दिलेले वेळापत्रक पाळा." },
+    procedureNote: { en: "Only if advised", mr: "सल्ला दिल्यासच" },
+    note: { en: "General guide only. Your doctor decides which tests you need and when.", mr: "हे केवळ सर्वसाधारण मार्गदर्शन आहे. कोणत्या तपासण्या केव्हा करायच्या हे डॉक्टर ठरवतात." },
+    trimester: [
+      { en: "First trimester", mr: "पहिली तिमाही" },
+      { en: "Second trimester", mr: "दुसरी तिमाही" },
+      { en: "Third trimester", mr: "तिसरी तिमाही" },
+    ],
+  },
+  focus: {
+    title: { en: "What the centre does", mr: "केंद्रात काय केले जाते" },
+    body: { en: "Five areas of work, connected around one pregnancy.", mr: "एका गर्भावस्थेभोवती जोडलेली पाच कार्यक्षेत्रे." },
+    items: [
+      { id: "medicine", href: "/services#clinics", title: { en: "Fetal Medicine", mr: "गर्भ वैद्यकशास्त्र" }, body: { en: "Assessment and follow-up of the baby's health before birth.", mr: "जन्मापूर्वी बाळाच्या आरोग्याचे मूल्यांकन व पाठपुरावा." } },
+      { id: "ultrasound", href: "/services#scans", title: { en: "Advanced Ultrasonography", mr: "प्रगत सोनोग्राफी" }, body: { en: "From early screening to growth and Doppler studies.", mr: "सुरुवातीच्या स्क्रीनिंगपासून वाढ व डॉप्लर तपासणीपर्यंत." } },
+      { id: "procedures", href: "/services#procedures", title: { en: "Invasive Procedures", mr: "इन्व्हेसिव्ह प्रक्रिया" }, body: { en: "Ultrasound-guided sampling and fetal treatment.", mr: "सोनोग्राफी मार्गदर्शनाखाली नमुने घेणे व गर्भावरील उपचार." } },
+      { id: "genetics", href: "/services/genetic-clinic", title: { en: "Genetic Studies", mr: "जनुकीय तपासण्या" }, body: { en: "Counselling and testing for inherited conditions.", mr: "आनुवंशिक विकारांसाठी समुपदेशन व तपासणी." } },
+      { id: "highrisk", href: "/services/fetal-clinic", title: { en: "High-Risk Pregnancy", mr: "अतिजोखमीची गर्भावस्था" }, body: { en: "Closer monitoring when mother or baby needs it.", mr: "आई किंवा बाळाला गरज असल्यास अधिक बारकाईने देखरेख." } },
+    ],
+  },
+  directory: {
+    title: { en: "Services at a glance", mr: "सेवा एका दृष्टिक्षेपात" },
+    body: { en: "Filter by type or search by name.", mr: "प्रकारानुसार निवडा किंवा नावाने शोधा." },
+  },
+  journey: {
+    title: { en: "Your visit, step by step", mr: "तुमची भेट — टप्प्याटप्प्याने" },
+    steps: [
+      { title: { en: "Book a time", mr: "वेळ घ्या" }, body: { en: "Call the centre and tell us your pregnancy week and your doctor's advice.", mr: "केंद्राला फोन करून गर्भावस्थेचा आठवडा व डॉक्टरांचा सल्ला सांगा." } },
+      { title: { en: "Bring your records", mr: "अहवाल सोबत आणा" }, body: { en: "Carry the referral note, earlier scan and blood reports, and a photo ID.", mr: "डॉक्टरांची चिठ्ठी, आधीचे सोनोग्राफी व रक्त अहवाल आणि फोटो ओळखपत्र आणा." } },
+      { title: { en: "Counselling and consent", mr: "समुपदेशन व संमती" }, body: { en: "The test is explained and legally required forms are completed.", mr: "तपासणी समजावली जाते व कायद्याने आवश्यक अर्ज भरले जातात." } },
+      { title: { en: "Examination", mr: "तपासणी" }, body: { en: "The scan or procedure is carried out. Duration varies with the test.", mr: "स्कॅन किंवा प्रक्रिया केली जाते. लागणारा वेळ तपासणीनुसार बदलतो." } },
+      { title: { en: "Report and next steps", mr: "अहवाल व पुढील पाऊल" }, body: { en: "Findings are discussed and follow-up is planned with your obstetrician.", mr: "निष्कर्षांवर चर्चा होते व प्रसूती तज्ज्ञांसोबत पाठपुरावा ठरतो." } },
+    ],
+  },
+  doctors: {
+    title: { en: "Your doctors", mr: "आपले डॉक्टर" },
+    body: { en: "Care before birth and after birth, under one roof.", mr: "जन्मापूर्वीची व जन्मानंतरची काळजी एकाच ठिकाणी." },
+  },
+  faqTitle: { en: "Common questions", mr: "नेहमीचे प्रश्न" },
+  cta: {
+    title: { en: "Plan your visit", mr: "तुमची भेट ठरवा" },
+    body: { en: "Call us with your pregnancy week and previous reports ready.", mr: "गर्भावस्थेचा आठवडा व आधीचे अहवाल जवळ ठेवून आम्हाला फोन करा." },
+  },
+};
+
+export const servicesPage = {
+  seo: {
+    title: { en: "Sonography, Fetal Procedures & Specialty Clinics in Latur", mr: "लातूरमधील सोनोग्राफी, गर्भासंबंधी प्रक्रिया व विशेष क्लिनिक" },
+    description: { en: "NT scan, anomaly scan, fetal echo, Doppler, amniocentesis, CVS, twin, genetic and paediatric clinics in Latur.", mr: "लातूरमध्ये एनटी स्कॅन, अ‍ॅनोमली स्कॅन, फिटल इको, डॉप्लर, अ‍ॅम्निओसेन्टेसिस, सीव्हीएस, ट्विन, जेनेटिक व बालरोग क्लिनिक." },
+  },
+  title: { en: "Services", mr: "सेवा" },
+  intro: { en: "Every scan, procedure and clinic offered at the centre.", mr: "केंद्रात उपलब्ध सर्व सोनोग्राफी, प्रक्रिया व क्लिनिक." },
+  search: { en: "Search services", mr: "सेवा शोधा" },
+  all: { en: "All", mr: "सर्व" },
+  count: { en: "{n} services", mr: "{n} सेवा" },
+  empty: { en: "No service matches your search. Try another word or call the centre.", mr: "तुमच्या शोधाशी जुळणारी सेवा नाही. दुसरा शब्द वापरा किंवा केंद्राला फोन करा." },
+};
+
+export const serviceDetail = {
+  titleSuffix: { en: "in Latur", mr: "— लातूर" },
+  about: { en: "About this service", mr: "या सेवेविषयी" },
+  know: { en: "Good to know", mr: "जाणून घ्या" },
+  timing: { en: "Usual timing", mr: "सहसा करण्याची वेळ" },
+  timingNote: { en: "Shown on a 40-week pregnancy. Your doctor decides the exact date.", mr: "४० आठवड्यांच्या गर्भावस्थेवर दर्शवले आहे. नेमकी तारीख डॉक्टर ठरवतात." },
+  bring: { en: "What to bring", mr: "सोबत काय आणावे" },
+  bringList: [
+    { en: "Doctor's referral note", mr: "डॉक्टरांची संदर्भ चिठ्ठी" },
+    { en: "Earlier scan and blood test reports", mr: "आधीचे सोनोग्राफी व रक्त तपासणी अहवाल" },
+    { en: "Photo identity proof", mr: "फोटो ओळखपत्र" },
+  ],
+  related: { en: "Related services", mr: "संबंधित सेवा" },
+};
+
+export const timelinePage = {
+  seo: {
+    title: { en: "Pregnancy Scan Timeline: Which Test in Which Week", mr: "गर्भावस्थेतील तपासणी वेळापत्रक: कोणत्या आठवड्यात कोणती तपासणी" },
+    description: { en: "A week-by-week visual guide to NT scan, anomaly scan, fetal echo, growth scan, Doppler and other pregnancy tests.", mr: "एनटी स्कॅन, अ‍ॅनोमली स्कॅन, फिटल इको, ग्रोथ स्कॅन, डॉप्लर व इतर तपासण्यांचे आठवड्यानुसार चित्ररूप मार्गदर्शन." },
+  },
+  title: { en: "Pregnancy scan timeline", mr: "गर्भावस्था तपासणी वेळापत्रक" },
+  intro: { en: "See when each scan or test is usually done across 40 weeks.", mr: "४० आठवड्यांत प्रत्येक सोनोग्राफी किंवा तपासणी सहसा केव्हा होते ते पहा." },
+  chart: { en: "All timings on one chart", mr: "सर्व वेळा एकाच तक्त्यात" },
+  scrollHint: { en: "Swipe sideways to see all weeks.", mr: "सर्व आठवडे पाहण्यासाठी बाजूला सरकवा." },
+};
+
+export const doctorsPage = {
+  seo: {
+    title: { en: "Fetal Medicine & Paediatric Doctors in Latur", mr: "लातूरमधील गर्भ वैद्यकशास्त्र व बालरोग तज्ज्ञ" },
+    description: { en: "Dr. Padmavati Biyani Toshniwal, Maternal and Fetal Medicine, and Dr. Pramod Toshniwal, Paediatrics and Neonatology.", mr: "डॉ. पद्मावती बियाणी तोष्णीवाल (माता व गर्भ वैद्यकशास्त्र) आणि डॉ. प्रमोद तोष्णीवाल (बालरोग व नवजात शिशु)." },
+  },
+  title: { en: "Doctors", mr: "डॉक्टर" },
+  intro: { en: "Qualifications and areas of practice.", mr: "शैक्षणिक पात्रता व कार्यक्षेत्रे." },
+  focus: { en: "Areas of practice", mr: "कार्यक्षेत्रे" },
+};
+
+export const aboutPage = {
+  seo: {
+    title: { en: "About the Centre", mr: "केंद्राविषयी" },
+    description: { en: "About Latur Fetal Medicine Centre: care for the unborn baby, high-risk pregnancy and newborns in Latur.", mr: "लातूर फिटल मेडिसिन सेन्टरविषयी: लातूरमध्ये गर्भातील बाळ, अतिजोखमीची गर्भावस्था व नवजात शिशूंची काळजी." },
+  },
+  title: { en: "About the centre", mr: "केंद्राविषयी" },
+  intro: { en: "A centre in Latur focused on the health of the baby before birth.", mr: "जन्मापूर्वी बाळाच्या आरोग्यावर लक्ष केंद्रित करणारे लातूरमधील केंद्र." },
+  story: [
+    { en: "Latur Fetal Medicine Centre brings fetal medicine, advanced ultrasonography, invasive procedures, genetic studies and high-risk pregnancy care together at Mitra Nagar, Latur.", mr: "लातूर फिटल मेडिसिन सेन्टर येथे गर्भ वैद्यकशास्त्र, प्रगत सोनोग्राफी, इन्व्हेसिव्ह प्रक्रिया, जनुकीय तपासण्या व अतिजोखमीच्या गर्भावस्थेची काळजी मित्र नगर, लातूर येथे एकत्र उपलब्ध आहे." },
+    { en: "A consultant in maternal and fetal medicine and a consultant paediatrician practise at the centre, so questions about the baby can be discussed both before and after birth.", mr: "केंद्रात माता व गर्भ वैद्यकशास्त्र सल्लागार आणि बालरोग तज्ज्ञ सेवा देतात; त्यामुळे बाळाविषयीच्या प्रश्नांवर जन्मापूर्वी व जन्मानंतरही चर्चा करता येते." },
+  ],
+  valuesTitle: { en: "How we work", mr: "आमची कार्यपद्धती" },
+  values: [
+    { title: { en: "Clear explanation", mr: "स्पष्ट माहिती" }, body: { en: "Findings are explained in simple words, with time for your questions.", mr: "निष्कर्ष सोप्या शब्दांत समजावले जातात व प्रश्न विचारण्यासाठी वेळ दिला जातो." } },
+    { title: { en: "Informed choice", mr: "माहितीपूर्ण निर्णय" }, body: { en: "Benefits, limits, risks and alternatives are discussed before you decide.", mr: "निर्णयापूर्वी फायदे, मर्यादा, जोखीम व पर्यायांवर चर्चा केली जाते." } },
+    { title: { en: "Privacy", mr: "गोपनीयता" }, body: { en: "Your medical information is treated as confidential.", mr: "तुमची वैद्यकीय माहिती गोपनीय ठेवली जाते." } },
+    { title: { en: "Within the law", mr: "कायद्याचे पालन" }, body: { en: "The PC-PNDT Act is followed. Sex determination is never done.", mr: "पीसीपीएनडीटी कायद्याचे पालन केले जाते. गर्भलिंग निदान कधीही केले जात नाही." } },
+  ],
+};
+
+export const contactPage = {
+  seo: {
+    title: { en: "Contact & Directions, Mitra Nagar, Latur", mr: "संपर्क व पत्ता, मित्र नगर, लातूर" },
+    description: { en: "Phone 74986 11324, 98600 02422. Near Mitra Nagar Post Office, Khori Galli, Latur 413512.", mr: "दूरध्वनी ७४९८६ ११३२४, ९८६०० ०२४२२. मित्र नगर पोस्ट ऑफिसजवळ, खोरी गल्ली, लातूर ४१३५१२." },
+  },
+  title: { en: "Contact", mr: "संपर्क" },
+  intro: { en: "Call, email or visit the centre.", mr: "फोन करा, ई-मेल पाठवा किंवा केंद्राला भेट द्या." },
+  map: { en: "Map showing the centre's location", mr: "केंद्राचे ठिकाण दाखवणारा नकाशा" },
+  form: {
+    title: { en: "Appointment request", mr: "भेटीसाठी विनंती" },
+    note: { en: "This prepares a message in your own email or messaging app. Nothing is stored on this website. Please do not include reports or identity numbers.", mr: "यामुळे तुमच्याच ई-मेल किंवा संदेश ॲपमध्ये संदेश तयार होतो. या संकेतस्थळावर काहीही साठवले जात नाही. कृपया अहवाल किंवा ओळख क्रमांक लिहू नका." },
+    name: { en: "Your name", mr: "तुमचे नाव" },
+    phone: { en: "Mobile number", mr: "मोबाईल क्रमांक" },
+    phoneError: { en: "Enter a 10-digit mobile number.", mr: "१० अंकी मोबाईल क्रमांक लिहा." },
+    service: { en: "Service", mr: "सेवा" },
+    notSure: { en: "Not sure / consultation", mr: "निश्चित नाही / सल्ला" },
+    date: { en: "Preferred date", mr: "पसंतीची तारीख" },
+    send: { en: "Prepare email", mr: "ई-मेल तयार करा" },
+    whatsapp: { en: "Send on WhatsApp", mr: "व्हॉट्सॲपवर पाठवा" },
+    opened: { en: "Your app should open with the message. Press send there. If nothing opens, please call us.", mr: "संदेशासह तुमचे ॲप उघडेल. तेथे ‘पाठवा’ दाबा. काही उघडले नाही तर कृपया फोन करा." },
+    subject: { en: "Appointment request", mr: "भेटीसाठी विनंती" },
+  },
+};
+
+export const faqPage = {
+  seo: {
+    title: { en: "Pregnancy Scan & Fetal Medicine FAQs", mr: "गर्भावस्थेतील तपासण्यांविषयी प्रश्नोत्तरे" },
+    description: { en: "Answers about fetal medicine, NT scan, anomaly scan, amniocentesis, preparation and the PC-PNDT Act.", mr: "गर्भ वैद्यकशास्त्र, एनटी स्कॅन, अ‍ॅनोमली स्कॅन, अ‍ॅम्निओसेन्टेसिस, तयारी व पीसीपीएनडीटी कायद्याविषयी उत्तरे." },
+  },
+  title: { en: "Frequently asked questions", mr: "नेहमी विचारले जाणारे प्रश्न" },
+  intro: { en: "General answers to help you prepare.", mr: "तयारीसाठी उपयुक्त सर्वसाधारण उत्तरे." },
+};
+
+export const privacyPage = {
+  seo: {
+    title: { en: "Privacy Policy", mr: "गोपनीयता धोरण" },
+    description: { en: "How this website handles your information.", mr: "हे संकेतस्थळ तुमची माहिती कशी हाताळते." },
+  },
+  title: { en: "Privacy policy", mr: "गोपनीयता धोरण" },
+  intro: { en: "How this website handles your information.", mr: "हे संकेतस्थळ तुमची माहिती कशी हाताळते." },
+  sections: [
+    { title: { en: "What we collect", mr: "आम्ही काय गोळा करतो" }, body: { en: "This website does not store the details you type in the appointment form and does not set advertising or tracking cookies.", mr: "भेट विनंती अर्जात लिहिलेली माहिती हे संकेतस्थळ साठवत नाही आणि जाहिरात किंवा ट्रॅकिंग कुकीज वापरत नाही." } },
+    { title: { en: "Messages you send", mr: "तुम्ही पाठवलेले संदेश" }, body: { en: "An email or WhatsApp message goes through that provider and is used by the centre to respond to you.", mr: "ई-मेल किंवा व्हॉट्सॲप संदेश संबंधित सेवेमार्फत जातो आणि तुम्हाला उत्तर देण्यासाठी केंद्र त्याचा वापर करते." } },
+    { title: { en: "Third-party services", mr: "त्रयस्थ सेवा" }, body: { en: "The contact page shows a Google map. Google may process technical data when the map loads.", mr: "संपर्क पृष्ठावर गुगल नकाशा दाखवला जातो. नकाशा उघडताना गुगल तांत्रिक माहितीवर प्रक्रिया करू शकते." } },
+    { title: { en: "Questions", mr: "प्रश्न" }, body: { en: "Write to the centre's email address for any privacy question.", mr: "गोपनीयतेविषयी प्रश्नांसाठी केंद्राच्या ई-मेलवर लिहा." } },
+  ],
+};
+
+export const notFoundPage = {
+  title: { en: "Page not found", mr: "पृष्ठ सापडले नाही" },
+};
