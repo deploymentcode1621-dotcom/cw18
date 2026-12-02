@@ -1,4 +1,12 @@
 export const home = {
+  facts: [
+    { id: "since", value: { en: "2022", mr: "२०२२" }, label: { en: "Established in Latur", mr: "लातूर येथे स्थापना" } },
+    { id: "services", value: { en: "21", mr: "२१" }, label: { en: "Scans, procedures and clinics", mr: "स्कॅन, प्रक्रिया व क्लिनिक" } },
+    { id: "days", value: { en: "Mon–Sat", mr: "सोम–शनि" }, label: { en: "10:00 AM to 6:00 PM", mr: "सकाळी १० ते सायं. ६" } },
+    { id: "online", value: { en: "Online", mr: "ऑनलाइन" }, label: { en: "Genetic counselling can be arranged", mr: "जनुकीय समुपदेशन ठरवता येते" } },
+  ],
+  genetics: { title: { en: "Genetic conditions we counsel on", mr: "ज्या जनुकीय विकारांवर समुपदेशन होते" }, more: { en: "About genetic counselling", mr: "जनुकीय समुपदेशनाविषयी" } },
+  library: { title: { en: "Understand your tests", mr: "तपासण्या समजून घ्या" }, more: { en: "All articles", mr: "सर्व लेख" } },
   seo: {
     title: { en: "Latur Fetal Medicine Centre | Fetal Medicine & Sonography in Latur", mr: "लातूर फिटल मेडिसिन सेन्टर | लातूरमध्ये गर्भ वैद्यकशास्त्र व सोनोग्राफी" },
     description: {
@@ -35,13 +43,14 @@ export const home = {
       { id: "medicine", href: "/services#clinics", title: { en: "Fetal Medicine", mr: "गर्भ वैद्यकशास्त्र" }, body: { en: "Assessment and follow-up of the baby's health before birth.", mr: "जन्मापूर्वी बाळाच्या आरोग्याचे मूल्यांकन व पाठपुरावा." } },
       { id: "ultrasound", href: "/services#scans", title: { en: "Advanced Ultrasonography", mr: "प्रगत सोनोग्राफी" }, body: { en: "From early screening to growth and Doppler studies.", mr: "सुरुवातीच्या स्क्रीनिंगपासून वाढ व डॉप्लर तपासणीपर्यंत." } },
       { id: "procedures", href: "/services#procedures", title: { en: "Invasive Procedures", mr: "इन्व्हेसिव्ह प्रक्रिया" }, body: { en: "Ultrasound-guided sampling and fetal treatment.", mr: "सोनोग्राफी मार्गदर्शनाखाली नमुने घेणे व गर्भावरील उपचार." } },
-      { id: "genetics", href: "/services/genetic-clinic", title: { en: "Genetic Studies", mr: "जनुकीय तपासण्या" }, body: { en: "Counselling and testing for inherited conditions.", mr: "आनुवंशिक विकारांसाठी समुपदेशन व तपासणी." } },
+      { id: "genetics", href: "/genetics", title: { en: "Genetic Studies", mr: "जनुकीय तपासण्या" }, body: { en: "Counselling and testing for inherited conditions.", mr: "आनुवंशिक विकारांसाठी समुपदेशन व तपासणी." } },
       { id: "highrisk", href: "/services/fetal-clinic", title: { en: "High-Risk Pregnancy", mr: "अतिजोखमीची गर्भावस्था" }, body: { en: "Closer monitoring when mother or baby needs it.", mr: "आई किंवा बाळाला गरज असल्यास अधिक बारकाईने देखरेख." } },
     ],
   },
   directory: {
     title: { en: "Services at a glance", mr: "सेवा एका दृष्टिक्षेपात" },
-    body: { en: "Filter by type or search by name.", mr: "प्रकारानुसार निवडा किंवा नावाने शोधा." },
+    body: { en: "Choose a group to see its tests. The full list, with search, is on the Services page.", mr: "गट निवडा आणि त्यातील तपासण्या पहा. शोधासह संपूर्ण यादी सेवा पानावर आहे." },
+    viewAll: { en: "View all services", mr: "सर्व सेवा पहा" },
   },
   journey: {
     title: { en: "Your visit, step by step", mr: "तुमची भेट — टप्प्याटप्प्याने" },
@@ -78,6 +87,8 @@ export const servicesPage = {
 };
 
 export const serviceDetail = {
+  when: { en: "When it may be advised", mr: "सल्ला केव्हा दिला जातो" },
+  process: { en: "What usually happens", mr: "सहसा काय केले जाते" },
   titleSuffix: { en: "in Latur", mr: "— लातूर" },
   about: { en: "About this service", mr: "या सेवेविषयी" },
   know: { en: "Good to know", mr: "जाणून घ्या" },
@@ -111,6 +122,8 @@ export const doctorsPage = {
   title: { en: "Doctors", mr: "डॉक्टर" },
   intro: { en: "Qualifications and areas of practice.", mr: "शैक्षणिक पात्रता व कार्यक्षेत्रे." },
   focus: { en: "Areas of practice", mr: "कार्यक्षेत्रे" },
+  education: { en: "Education", mr: "शिक्षण" },
+  certificates: { en: "Training certificates", mr: "प्रशिक्षण प्रमाणपत्रे" },
 };
 
 export const aboutPage = {
@@ -121,7 +134,7 @@ export const aboutPage = {
   title: { en: "About the centre", mr: "केंद्राविषयी" },
   intro: { en: "A centre in Latur focused on the health of the baby before birth.", mr: "जन्मापूर्वी बाळाच्या आरोग्यावर लक्ष केंद्रित करणारे लातूरमधील केंद्र." },
   story: [
-    { en: "Latur Fetal Medicine Centre brings fetal medicine, advanced ultrasonography, invasive procedures, genetic studies and high-risk pregnancy care together at Mitra Nagar, Latur.", mr: "लातूर फिटल मेडिसिन सेन्टर येथे गर्भ वैद्यकशास्त्र, प्रगत सोनोग्राफी, इन्व्हेसिव्ह प्रक्रिया, जनुकीय तपासण्या व अतिजोखमीच्या गर्भावस्थेची काळजी मित्र नगर, लातूर येथे एकत्र उपलब्ध आहे." },
+    { en: "Established in 2022, Latur Fetal Medicine Centre brings fetal medicine, advanced ultrasonography, invasive procedures, genetic studies and high-risk pregnancy care together at Mitra Nagar, Latur.", mr: "२०२२ मध्ये स्थापन झालेल्या लातूर फिटल मेडिसिन सेन्टर येथे गर्भ वैद्यकशास्त्र, प्रगत सोनोग्राफी, इन्व्हेसिव्ह प्रक्रिया, जनुकीय तपासण्या व अतिजोखमीच्या गर्भावस्थेची काळजी मित्र नगर, लातूर येथे एकत्र उपलब्ध आहे." },
     { en: "A consultant in maternal and fetal medicine and a consultant paediatrician practise at the centre, so questions about the baby can be discussed both before and after birth.", mr: "केंद्रात माता व गर्भ वैद्यकशास्त्र सल्लागार आणि बालरोग तज्ज्ञ सेवा देतात; त्यामुळे बाळाविषयीच्या प्रश्नांवर जन्मापूर्वी व जन्मानंतरही चर्चा करता येते." },
   ],
   valuesTitle: { en: "How we work", mr: "आमची कार्यपद्धती" },
@@ -150,6 +163,18 @@ export const contactPage = {
     service: { en: "Service", mr: "सेवा" },
     notSure: { en: "Not sure / consultation", mr: "निश्चित नाही / सल्ला" },
     date: { en: "Preferred date", mr: "पसंतीची तारीख" },
+    time: { en: "Preferred time", mr: "पसंतीची वेळ" },
+    anyTime: { en: "Any time", mr: "कोणतीही वेळ" },
+    slots: [
+      { id: "morning", label: { en: "10 AM – 1 PM", mr: "सकाळी १० ते दुपारी १" } },
+      { id: "afternoon", label: { en: "1 PM – 6 PM", mr: "दुपारी १ ते सायं. ६" } },
+    ],
+    mode: { en: "Consultation type", mr: "सल्ल्याचा प्रकार" },
+    modes: [
+      { id: "visit", label: { en: "Visit the centre", mr: "केंद्रात भेट" } },
+      { id: "online", label: { en: "Online (genetic counselling)", mr: "ऑनलाइन (जनुकीय समुपदेशन)" } },
+    ],
+    sunday: { en: "The centre is closed on Sunday. Please choose another day.", mr: "रविवारी केंद्र बंद असते. कृपया दुसरा दिवस निवडा." },
     send: { en: "Prepare email", mr: "ई-मेल तयार करा" },
     whatsapp: { en: "Send on WhatsApp", mr: "व्हॉट्सॲपवर पाठवा" },
     opened: { en: "Your app should open with the message. Press send there. If nothing opens, please call us.", mr: "संदेशासह तुमचे ॲप उघडेल. तेथे ‘पाठवा’ दाबा. काही उघडले नाही तर कृपया फोन करा." },
@@ -177,10 +202,27 @@ export const privacyPage = {
     { title: { en: "What we collect", mr: "आम्ही काय गोळा करतो" }, body: { en: "This website does not store the details you type in the appointment form and does not set advertising or tracking cookies.", mr: "भेट विनंती अर्जात लिहिलेली माहिती हे संकेतस्थळ साठवत नाही आणि जाहिरात किंवा ट्रॅकिंग कुकीज वापरत नाही." } },
     { title: { en: "Messages you send", mr: "तुम्ही पाठवलेले संदेश" }, body: { en: "An email or WhatsApp message goes through that provider and is used by the centre to respond to you.", mr: "ई-मेल किंवा व्हॉट्सॲप संदेश संबंधित सेवेमार्फत जातो आणि तुम्हाला उत्तर देण्यासाठी केंद्र त्याचा वापर करते." } },
     { title: { en: "Third-party services", mr: "त्रयस्थ सेवा" }, body: { en: "The contact page shows a Google map. Google may process technical data when the map loads.", mr: "संपर्क पृष्ठावर गुगल नकाशा दाखवला जातो. नकाशा उघडताना गुगल तांत्रिक माहितीवर प्रक्रिया करू शकते." } },
-    { title: { en: "Questions", mr: "प्रश्न" }, body: { en: "Write to the centre's email address for any privacy question.", mr: "गोपनीयतेविषयी प्रश्नांसाठी केंद्राच्या ई-मेलवर लिहा." } },
+    { title: { en: "Children", mr: "बालकांची माहिती" }, body: { en: "The appointment form is meant to be used by adults, including parents arranging care for a child.", mr: "भेट विनंती अर्ज प्रौढांसाठी आहे; त्यात बालकासाठी वेळ घेणाऱ्या पालकांचा समावेश आहे." } },
+    { title: { en: "Questions", mr: "प्रश्न" }, body: { en: "For any privacy question, email the centre or call 02382 242245.", mr: "गोपनीयतेविषयी प्रश्नांसाठी केंद्राला ई-मेल करा किंवा ०२३८२ २४२२४५ वर फोन करा." } },
   ],
 };
 
 export const notFoundPage = {
   title: { en: "Page not found", mr: "पृष्ठ सापडले नाही" },
+};
+
+export const termsPage = {
+  seo: {
+    title: { en: "Terms and Conditions", mr: "अटी व शर्ती" },
+    description: { en: "Terms for using this website.", mr: "हे संकेतस्थळ वापरण्याच्या अटी." },
+  },
+  title: { en: "Terms and conditions", mr: "अटी व शर्ती" },
+  intro: { en: "Terms for using this website.", mr: "हे संकेतस्थळ वापरण्याच्या अटी." },
+  sections: [
+    { title: { en: "Information only", mr: "केवळ माहितीसाठी" }, body: { en: "This website gives general information. Diagnosis and treatment are decided by a doctor after consultation.", mr: "हे संकेतस्थळ सर्वसाधारण माहिती देते. निदान व उपचार डॉक्टर सल्लामसलतीनंतर ठरवतात." } },
+    { title: { en: "Appointment requests", mr: "भेट विनंती" }, body: { en: "A request is not a confirmed appointment until the centre confirms it. Please give accurate details. No payment is taken on this website.", mr: "केंद्राने निश्चित करेपर्यंत विनंती म्हणजे ठरलेली भेट नव्हे. कृपया अचूक माहिती द्या. या संकेतस्थळावर कोणतेही पैसे घेतले जात नाहीत." } },
+    { title: { en: "Content ownership", mr: "मजकुराचे हक्क" }, body: { en: "Text, images and the logo belong to the centre. Ask for permission before reusing them.", mr: "मजकूर, चित्रे व बोधचिन्ह केंद्राच्या मालकीचे आहेत. पुनर्वापरापूर्वी परवानगी घ्या." } },
+    { title: { en: "External links", mr: "बाह्य दुवे" }, body: { en: "The centre is not responsible for the content of other websites linked from here.", mr: "येथून जोडलेल्या इतर संकेतस्थळांवरील मजकुरासाठी केंद्र जबाबदार नाही." } },
+    { title: { en: "Governing law", mr: "लागू कायदा" }, body: { en: "These terms are governed by the laws of India, with jurisdiction in Maharashtra.", mr: "या अटींना भारतीय कायदे लागू आहेत व अधिकारक्षेत्र महाराष्ट्र आहे." } },
+  ],
 };

@@ -42,6 +42,21 @@
 @keyframes rise { from { opacity: 0; transform: translateY(18px); } }
 .rise { animation: rise 0.7s cubic-bezier(0.2, 0.7, 0.2, 1) both; }
 
+/* Animated logo */
+.logo { animation: logo-in 0.9s cubic-bezier(0.2, 0.8, 0.2, 1.2) both; }
+.logo-float { animation: logo-float 5s ease-in-out infinite; }
+.wing-left { transform-origin: 38% 28%; animation: wing-left 2.8s ease-in-out infinite; }
+.wing-right { transform-origin: 62% 28%; animation: wing-right 2.8s ease-in-out infinite; }
+.logo-pulse { translate: -50% -50%; background: var(--color-rose); opacity: 0; animation: heartbeat 1.8s ease-out infinite; }
+.logo-orbit { animation: spin 18s linear infinite; }
+.logo-disc { box-shadow: 0 0 0 0 rgb(171 20 80 / 0.25); animation: ripple 3.6s ease-out infinite; }
+@keyframes logo-in { from { opacity: 0; scale: 0.6; rotate: -8deg; } }
+@keyframes logo-float { 50% { translate: 0 -4%; } }
+@keyframes wing-left { 50% { rotate: 9deg; scale: 0.96 1; } }
+@keyframes wing-right { 50% { rotate: -9deg; scale: 0.96 1; } }
+@keyframes heartbeat { 0% { scale: 0.7; opacity: 0.45; } 70%, 100% { scale: 2; opacity: 0; } }
+@keyframes ripple { 70%, 100% { box-shadow: 0 0 0 1.25rem rgb(171 20 80 / 0); } }
+
 /* Scroll reveal: pure CSS, content stays visible in browsers without support. */
 @supports (animation-timeline: view()) {
   .reveal {
@@ -55,3 +70,35 @@
   html { scroll-behavior: auto; }
   *, *::before, *::after { animation: none !important; transition: none !important; }
 }
+
+/* CTA band, floating buttons and footer credit */
+.cta-orb { animation: orb 14s ease-in-out infinite alternate; }
+@keyframes orb { to { transform: translate(-40px, 30px) scale(1.15); } }
+.cta-rings { animation: rings 6s ease-out infinite; }
+@keyframes rings { from { transform: scale(0.6); opacity: 0.8; } to { transform: scale(2.2); opacity: 0; } }
+.cta-ping { animation: ctaping 2s ease-out infinite; }
+@keyframes ctaping { 0% { transform: scale(1); opacity: 0.6; } 100% { transform: scale(1.7); opacity: 0; } }
+.cta-glow { box-shadow: 0 40px 100px -40px rgb(171 20 80 / 0.55); }
+.fab-ping { animation: ctaping 2.4s ease-out infinite; }
+.credit { background: linear-gradient(120deg, #ff8fb8, #8f78b5, #2f6f72, #ff8fb8); background-size: 300% 100%; animation: credit 6s linear infinite; }
+@keyframes credit { to { background-position: 300% 0; } }
+@media print { header, footer, [aria-label="Quick contact"] { display: none !important; } }
+
+/* Header logo extras */
+.logo-glow { background: radial-gradient(circle, rgb(216 27 96 / 0.35), transparent 70%); animation: glow 3.2s ease-in-out infinite; }
+@keyframes glow { 50% { opacity: 0.35; transform: scale(1.18); } }
+.logo-ripple { border: 2px solid rgb(171 20 80 / 0.5); animation: ripple2 3.2s ease-out infinite; }
+@keyframes ripple2 { 0% { transform: scale(0.8); opacity: 0.8; } 100% { transform: scale(1.5); opacity: 0; } }
+.spark { transform-box: fill-box; transform-origin: center; animation: twinkle 2.6s ease-in-out infinite; opacity: 0; }
+.spark.s2 { animation-delay: 0.9s; }
+.spark.s3 { animation-delay: 1.7s; }
+@keyframes twinkle { 0%, 100% { opacity: 0; transform: scale(0.3) rotate(0); } 50% { opacity: 1; transform: scale(1.1) rotate(45deg); } }
+.logo-shine {
+  background: linear-gradient(110deg, transparent 35%, rgb(255 255 255 / 0.95) 50%, transparent 65%) 200% 0 / 250% 100% no-repeat;
+  -webkit-mask: url(/images/logo-body.png) center / contain no-repeat;
+  mask: url(/images/logo-body.png) center / contain no-repeat;
+  animation: shine 4.5s ease-in-out infinite;
+}
+@keyframes shine { 0%, 55% { background-position: 200% 0; } 100% { background-position: -100% 0; } }
+.group:hover .wing-left, .group:hover .wing-right { animation-duration: 0.7s; }
+.group:hover .logo { scale: 1.08; transition: scale 0.3s; }

@@ -1,4 +1,588 @@
 {
+ "src/components/home/Hero.tsx#copy.am": {
+  "en": "80d305c58f97",
+  "mr": "1dae252d8072"
+ },
+ "src/components/home/Hero.tsx#copy.closed": {
+  "en": "2c2bb6fddf84",
+  "mr": "67e6ff0277a3"
+ },
+ "src/components/home/Hero.tsx#copy.days.0": {
+  "en": "bc5dd045b862",
+  "mr": "346fe329ebfc"
+ },
+ "src/components/home/Hero.tsx#copy.days.1": {
+  "en": "932eeb1076c8",
+  "mr": "9d5b64d15629"
+ },
+ "src/components/home/Hero.tsx#copy.days.2": {
+  "en": "42e43b612a5d",
+  "mr": "5ecff3838cde"
+ },
+ "src/components/home/Hero.tsx#copy.days.3": {
+  "en": "5656b9b79b03",
+  "mr": "3b361082b84a"
+ },
+ "src/components/home/Hero.tsx#copy.days.4": {
+  "en": "76031ddf9245",
+  "mr": "37b2236d7379"
+ },
+ "src/components/home/Hero.tsx#copy.days.5": {
+  "en": "d166e844a3f3",
+  "mr": "4aa9f6858f28"
+ },
+ "src/components/home/Hero.tsx#copy.days.6": {
+  "en": "17063c506b81",
+  "mr": "74746740532c"
+ },
+ "src/components/home/Hero.tsx#copy.hours": {
+  "en": "2a3a4dbd16ce",
+  "mr": "043462d1200d"
+ },
+ "src/components/home/Hero.tsx#copy.illustration": {
+  "en": "cc12f6b220e3",
+  "mr": "4c20b662c564"
+ },
+ "src/components/home/Hero.tsx#copy.more": {
+  "en": "851042194923",
+  "mr": "b906772c196e"
+ },
+ "src/components/home/Hero.tsx#copy.noon": {
+  "en": "0c95dc6163ff",
+  "mr": "971547529bd3"
+ },
+ "src/components/home/Hero.tsx#copy.open": {
+  "en": "3385edb76bc4",
+  "mr": "4280656fc6bd"
+ },
+ "src/components/home/Hero.tsx#copy.pause": {
+  "en": "c96ee613e907",
+  "mr": "abdcc1a1b21c"
+ },
+ "src/components/home/Hero.tsx#copy.play": {
+  "en": "1d44b58bbad6",
+  "mr": "fde731678f32"
+ },
+ "src/components/home/Hero.tsx#copy.pm": {
+  "en": "0c95dc6163ff",
+  "mr": "031d046f485f"
+ },
+ "src/components/home/Hero.tsx#copy.size": {
+  "en": "de2b4d42a87a",
+  "mr": "6f653b4f39a0"
+ },
+ "src/components/home/Hero.tsx#copy.today": {
+  "en": "2dd2bed72567",
+  "mr": "eb3cd11dff2d"
+ },
+ "src/components/ui/LiveStatus.tsx#text.close": {
+  "en": "f5dba62a0d63",
+  "mr": "75d6b716044f"
+ },
+ "src/components/ui/LiveStatus.tsx#text.closed": {
+  "en": "de1d007aadc0",
+  "mr": "48849d52510f"
+ },
+ "src/components/ui/LiveStatus.tsx#text.next": {
+  "en": "d265c4e347b8",
+  "mr": "e5ba4fec2803"
+ },
+ "src/components/ui/LiveStatus.tsx#text.open": {
+  "en": "3385edb76bc4",
+  "mr": "4280656fc6bd"
+ },
+ "src/components/ui/LiveStatus.tsx#text.times": {
+  "en": "84c6cc90236c",
+  "mr": "41881933eb13"
+ },
+ "src/components/ui/LiveStatus.tsx#text.today": {
+  "en": "77c57deab6e2",
+  "mr": "211da5d79046"
+ },
+ "src/content/articles.ts#articles.amniocentesis-and-cvs.sections.after.heading": {
+  "en": "b802f66f6277",
+  "mr": "736af38af3b7"
+ },
+ "src/content/articles.ts#articles.amniocentesis-and-cvs.sections.after.list.0": {
+  "en": "163f6028d35f",
+  "mr": "833b4f83829b"
+ },
+ "src/content/articles.ts#articles.amniocentesis-and-cvs.sections.after.list.1": {
+  "en": "b8cb25ad7312",
+  "mr": "c89c58ca9375"
+ },
+ "src/content/articles.ts#articles.amniocentesis-and-cvs.sections.after.list.2": {
+  "en": "27fb0cd48b56",
+  "mr": "d85bd91f12d7"
+ },
+ "src/content/articles.ts#articles.amniocentesis-and-cvs.sections.risk.body": {
+  "en": "61e17bd7a001",
+  "mr": "5fd0306c8f62"
+ },
+ "src/content/articles.ts#articles.amniocentesis-and-cvs.sections.risk.heading": {
+  "en": "b1434b0dc375",
+  "mr": "ea660411a9c7"
+ },
+ "src/content/articles.ts#articles.amniocentesis-and-cvs.sections.what.body": {
+  "en": "1e4085eafca3",
+  "mr": "dab39975ae29"
+ },
+ "src/content/articles.ts#articles.amniocentesis-and-cvs.sections.what.heading": {
+  "en": "9d89c0597b43",
+  "mr": "aed7e18f20cf"
+ },
+ "src/content/articles.ts#articles.amniocentesis-and-cvs.sections.why.heading": {
+  "en": "e5cb5583d3b5",
+  "mr": "7945f6b79ad4"
+ },
+ "src/content/articles.ts#articles.amniocentesis-and-cvs.sections.why.list.0": {
+  "en": "0fbb6e6faff1",
+  "mr": "e616b05cf822"
+ },
+ "src/content/articles.ts#articles.amniocentesis-and-cvs.sections.why.list.1": {
+  "en": "459e1de05d16",
+  "mr": "722ac5da1553"
+ },
+ "src/content/articles.ts#articles.amniocentesis-and-cvs.sections.why.list.2": {
+  "en": "d55971cf48c9",
+  "mr": "ce0741cf0e08"
+ },
+ "src/content/articles.ts#articles.amniocentesis-and-cvs.sections.why.list.3": {
+  "en": "e567d0349d22",
+  "mr": "418e450917b1"
+ },
+ "src/content/articles.ts#articles.amniocentesis-and-cvs.summary": {
+  "en": "449525082396",
+  "mr": "39a66bc7d968"
+ },
+ "src/content/articles.ts#articles.amniocentesis-and-cvs.title": {
+  "en": "143c9cc2425a",
+  "mr": "2187caef3939"
+ },
+ "src/content/articles.ts#articles.amniocentesis-and-cvs.topic": {
+  "en": "8fd89938da3f",
+  "mr": "f1d4efda91e5"
+ },
+ "src/content/articles.ts#articles.female-infertility.sections.causes.heading": {
+  "en": "81d493cd840e",
+  "mr": "21b342c50948"
+ },
+ "src/content/articles.ts#articles.female-infertility.sections.causes.list.0": {
+  "en": "08ae52a9d831",
+  "mr": "d0b8c70a7786"
+ },
+ "src/content/articles.ts#articles.female-infertility.sections.causes.list.1": {
+  "en": "7128d3aef956",
+  "mr": "0f24bce0db31"
+ },
+ "src/content/articles.ts#articles.female-infertility.sections.causes.list.2": {
+  "en": "4fc06308200a",
+  "mr": "f76f0a6aef35"
+ },
+ "src/content/articles.ts#articles.female-infertility.sections.causes.list.3": {
+  "en": "78bf3d11ab17",
+  "mr": "191e86a93390"
+ },
+ "src/content/articles.ts#articles.female-infertility.sections.causes.list.4": {
+  "en": "4d90511dfadb",
+  "mr": "4ddec53d5083"
+ },
+ "src/content/articles.ts#articles.female-infertility.sections.tests.body": {
+  "en": "821b22873236",
+  "mr": "aba86f4e164d"
+ },
+ "src/content/articles.ts#articles.female-infertility.sections.tests.heading": {
+  "en": "03bb464503d2",
+  "mr": "15500bd870f2"
+ },
+ "src/content/articles.ts#articles.female-infertility.sections.when.body": {
+  "en": "03d4bc9dd1f7",
+  "mr": "302dc2e9e22e"
+ },
+ "src/content/articles.ts#articles.female-infertility.sections.when.heading": {
+  "en": "64b67bc68912",
+  "mr": "a790a8fc5c81"
+ },
+ "src/content/articles.ts#articles.female-infertility.summary": {
+  "en": "568ff67370d0",
+  "mr": "5be489002d7a"
+ },
+ "src/content/articles.ts#articles.female-infertility.title": {
+  "en": "d20ad5fe0b2d",
+  "mr": "0420277c085d"
+ },
+ "src/content/articles.ts#articles.female-infertility.topic": {
+  "en": "ea94e312c19d",
+  "mr": "3be1372a9964"
+ },
+ "src/content/articles.ts#articles.genetic-ultrasound.sections.limit.body": {
+  "en": "f931de4c03cc",
+  "mr": "be3202e02224"
+ },
+ "src/content/articles.ts#articles.genetic-ultrasound.sections.limit.heading": {
+  "en": "49eeddb5dd84",
+  "mr": "842d415276bd"
+ },
+ "src/content/articles.ts#articles.genetic-ultrasound.sections.what.body": {
+  "en": "e85d3b594022",
+  "mr": "ff386a456fc7"
+ },
+ "src/content/articles.ts#articles.genetic-ultrasound.sections.what.heading": {
+  "en": "30e395ab31bc",
+  "mr": "ef91a6444045"
+ },
+ "src/content/articles.ts#articles.genetic-ultrasound.sections.who.heading": {
+  "en": "5a58705443f4",
+  "mr": "c5f86bffb5ce"
+ },
+ "src/content/articles.ts#articles.genetic-ultrasound.sections.who.list.0": {
+  "en": "b918dbefb8be",
+  "mr": "84d8f144c63c"
+ },
+ "src/content/articles.ts#articles.genetic-ultrasound.sections.who.list.1": {
+  "en": "a8ee3d8ace63",
+  "mr": "c14e52bde79a"
+ },
+ "src/content/articles.ts#articles.genetic-ultrasound.sections.who.list.2": {
+  "en": "a283a753d884",
+  "mr": "10d7f377f593"
+ },
+ "src/content/articles.ts#articles.genetic-ultrasound.summary": {
+  "en": "51033a3832fe",
+  "mr": "07f44d4afb01"
+ },
+ "src/content/articles.ts#articles.genetic-ultrasound.title": {
+  "en": "98523e95a0f8",
+  "mr": "78e729e6a4b9"
+ },
+ "src/content/articles.ts#articles.genetic-ultrasound.topic": {
+  "en": "4a8dd4f37bb8",
+  "mr": "68950814da96"
+ },
+ "src/content/articles.ts#articles.raised-nt-scan.sections.feel.body": {
+  "en": "74d5d8ca622a",
+  "mr": "2c88f2d03c6e"
+ },
+ "src/content/articles.ts#articles.raised-nt-scan.sections.feel.heading": {
+  "en": "e8ce9bc76bc0",
+  "mr": "240a62bac16d"
+ },
+ "src/content/articles.ts#articles.raised-nt-scan.sections.means.heading": {
+  "en": "7f432cc1e7b6",
+  "mr": "6ce5ec1e6433"
+ },
+ "src/content/articles.ts#articles.raised-nt-scan.sections.means.list.0": {
+  "en": "ef0db88145bb",
+  "mr": "6f52e86b6fc2"
+ },
+ "src/content/articles.ts#articles.raised-nt-scan.sections.means.list.1": {
+  "en": "5dd4a337b18d",
+  "mr": "ca8078bfb9da"
+ },
+ "src/content/articles.ts#articles.raised-nt-scan.sections.means.list.2": {
+  "en": "1a71e99f8608",
+  "mr": "3300f7ad2320"
+ },
+ "src/content/articles.ts#articles.raised-nt-scan.sections.means.list.3": {
+  "en": "5219b3f3ce22",
+  "mr": "ff00b973200d"
+ },
+ "src/content/articles.ts#articles.raised-nt-scan.sections.next.heading": {
+  "en": "6468e3d47fa7",
+  "mr": "9d9f8280758a"
+ },
+ "src/content/articles.ts#articles.raised-nt-scan.sections.next.list.0": {
+  "en": "cc74ef7e401a",
+  "mr": "465fc12e6aeb"
+ },
+ "src/content/articles.ts#articles.raised-nt-scan.sections.next.list.1": {
+  "en": "04e957aef84f",
+  "mr": "bc909ae15549"
+ },
+ "src/content/articles.ts#articles.raised-nt-scan.sections.next.list.2": {
+  "en": "ea58e564e788",
+  "mr": "bb439fe0fe82"
+ },
+ "src/content/articles.ts#articles.raised-nt-scan.sections.next.list.3": {
+  "en": "89bd86e3379f",
+  "mr": "ec54770a13ea"
+ },
+ "src/content/articles.ts#articles.raised-nt-scan.sections.what.body": {
+  "en": "3b77322862eb",
+  "mr": "12449331af27"
+ },
+ "src/content/articles.ts#articles.raised-nt-scan.sections.what.heading": {
+  "en": "8405fc8a29e9",
+  "mr": "d253caa7e10b"
+ },
+ "src/content/articles.ts#articles.raised-nt-scan.summary": {
+  "en": "09503525afc8",
+  "mr": "f0ef4f550d3b"
+ },
+ "src/content/articles.ts#articles.raised-nt-scan.title": {
+  "en": "c1df78625beb",
+  "mr": "0ed2d5aada74"
+ },
+ "src/content/articles.ts#articles.raised-nt-scan.topic": {
+  "en": "51f71ff3c990",
+  "mr": "4ca5f97dd1b0"
+ },
+ "src/content/articles.ts#articles.recurrent-pregnancy-loss.sections.causes.heading": {
+  "en": "e3dd093d9f79",
+  "mr": "916b356f722b"
+ },
+ "src/content/articles.ts#articles.recurrent-pregnancy-loss.sections.causes.list.0": {
+  "en": "febc750ee85b",
+  "mr": "50fe2623850e"
+ },
+ "src/content/articles.ts#articles.recurrent-pregnancy-loss.sections.causes.list.1": {
+  "en": "ae6bb2b8cd5f",
+  "mr": "645c163a5a10"
+ },
+ "src/content/articles.ts#articles.recurrent-pregnancy-loss.sections.causes.list.2": {
+  "en": "e2aa4651dc8a",
+  "mr": "0e7676f4bf42"
+ },
+ "src/content/articles.ts#articles.recurrent-pregnancy-loss.sections.causes.list.3": {
+  "en": "3b11b8579d14",
+  "mr": "fa37a398f4d7"
+ },
+ "src/content/articles.ts#articles.recurrent-pregnancy-loss.sections.next.body": {
+  "en": "be1aa3e2f03c",
+  "mr": "a0a894377564"
+ },
+ "src/content/articles.ts#articles.recurrent-pregnancy-loss.sections.next.heading": {
+  "en": "ed577018a6e0",
+  "mr": "b71417efc2d3"
+ },
+ "src/content/articles.ts#articles.recurrent-pregnancy-loss.sections.what.body": {
+  "en": "73269188ee22",
+  "mr": "68d46003010b"
+ },
+ "src/content/articles.ts#articles.recurrent-pregnancy-loss.sections.what.heading": {
+  "en": "14bb55f25c3a",
+  "mr": "1d68d3ed2eab"
+ },
+ "src/content/articles.ts#articles.recurrent-pregnancy-loss.summary": {
+  "en": "a29fd75cc213",
+  "mr": "57805808cab8"
+ },
+ "src/content/articles.ts#articles.recurrent-pregnancy-loss.title": {
+  "en": "cfc90f1be083",
+  "mr": "8cd0515c9891"
+ },
+ "src/content/articles.ts#articles.recurrent-pregnancy-loss.topic": {
+  "en": "e3c65e19fbe5",
+  "mr": "b8e68008dc7b"
+ },
+ "src/content/articles.ts#articles.thalassaemia-and-sickle-cell.sections.care.body": {
+  "en": "3ea4ed69ccfb",
+  "mr": "5e41062f1361"
+ },
+ "src/content/articles.ts#articles.thalassaemia-and-sickle-cell.sections.care.heading": {
+  "en": "55d7e260a7ed",
+  "mr": "17881e77bc70"
+ },
+ "src/content/articles.ts#articles.thalassaemia-and-sickle-cell.sections.carrier.body": {
+  "en": "c84e89267df3",
+  "mr": "4fd2acaa1985"
+ },
+ "src/content/articles.ts#articles.thalassaemia-and-sickle-cell.sections.carrier.heading": {
+  "en": "26e28258498d",
+  "mr": "dde739ec59cd"
+ },
+ "src/content/articles.ts#articles.thalassaemia-and-sickle-cell.sections.test.body": {
+  "en": "acb75a5342e6",
+  "mr": "916a73ff907a"
+ },
+ "src/content/articles.ts#articles.thalassaemia-and-sickle-cell.sections.test.heading": {
+  "en": "8a6558e4aa50",
+  "mr": "4cc23909d3dd"
+ },
+ "src/content/articles.ts#articles.thalassaemia-and-sickle-cell.sections.what.body": {
+  "en": "2f7bfa37d542",
+  "mr": "f4ceab5f0d11"
+ },
+ "src/content/articles.ts#articles.thalassaemia-and-sickle-cell.sections.what.heading": {
+  "en": "aa87d8fc535a",
+  "mr": "8f85f0499e45"
+ },
+ "src/content/articles.ts#articles.thalassaemia-and-sickle-cell.summary": {
+  "en": "6bdcecbe3353",
+  "mr": "73382f39d32d"
+ },
+ "src/content/articles.ts#articles.thalassaemia-and-sickle-cell.title": {
+  "en": "9e57d8a22eae",
+  "mr": "9ad37bdb3668"
+ },
+ "src/content/articles.ts#articles.thalassaemia-and-sickle-cell.topic": {
+  "en": "a6a08ef299db",
+  "mr": "0a9176eef79f"
+ },
+ "src/content/articles.ts#library.education": {
+  "en": "b8d2d144ad70",
+  "mr": "df30dc1dc399"
+ },
+ "src/content/articles.ts#library.inThis": {
+  "en": "bea99f9378d9",
+  "mr": "ada119dc19e4"
+ },
+ "src/content/articles.ts#library.intro": {
+  "en": "ece2bd9aa01d",
+  "mr": "beeab91d05fa"
+ },
+ "src/content/articles.ts#library.read": {
+  "en": "e68512f97ec2",
+  "mr": "9eff35a88daa"
+ },
+ "src/content/articles.ts#library.related": {
+  "en": "f08acc559b35",
+  "mr": "29457b6bce51"
+ },
+ "src/content/articles.ts#library.seo.description": {
+  "en": "d4bc38342818",
+  "mr": "0e0f332e1829"
+ },
+ "src/content/articles.ts#library.seo.title": {
+  "en": "b93285d6800b",
+  "mr": "5fd046bd434f"
+ },
+ "src/content/articles.ts#library.title": {
+  "en": "a169b6b83c4c",
+  "mr": "112073956632"
+ },
+ "src/content/articles.ts#visuals.compare.columns.0": {
+  "en": "f79a28423ed1",
+  "mr": "4ad90fee90bf"
+ },
+ "src/content/articles.ts#visuals.compare.columns.1": {
+  "en": "5e1dd8155002",
+  "mr": "7e90728fddaa"
+ },
+ "src/content/articles.ts#visuals.compare.columns.2": {
+  "en": "3a2e3206ff11",
+  "mr": "df4abfed8e34"
+ },
+ "src/content/articles.ts#visuals.compare.rows.route.cells.0": {
+  "en": "4999528efe0f",
+  "mr": "c6dcf877ce0f"
+ },
+ "src/content/articles.ts#visuals.compare.rows.route.cells.1": {
+  "en": "d2356872299d",
+  "mr": "907c8d000878"
+ },
+ "src/content/articles.ts#visuals.compare.rows.route.cells.2": {
+  "en": "b49296a3935c",
+  "mr": "38a02e4ba89d"
+ },
+ "src/content/articles.ts#visuals.compare.rows.sample.cells.0": {
+  "en": "58fabfa70811",
+  "mr": "33af9161865f"
+ },
+ "src/content/articles.ts#visuals.compare.rows.sample.cells.1": {
+  "en": "4c39233e60ba",
+  "mr": "582fa58df3a5"
+ },
+ "src/content/articles.ts#visuals.compare.rows.sample.cells.2": {
+  "en": "881a93bc2f3c",
+  "mr": "69afa886ee7a"
+ },
+ "src/content/articles.ts#visuals.compare.rows.when.cells.0": {
+  "en": "3119af2c97fa",
+  "mr": "0114c238aefc"
+ },
+ "src/content/articles.ts#visuals.compare.rows.when.cells.1": {
+  "en": "e052afe1a3f0",
+  "mr": "5aeeb16649e9"
+ },
+ "src/content/articles.ts#visuals.compare.rows.when.cells.2": {
+  "en": "9ecea8e3b163",
+  "mr": "3b4985ee210c"
+ },
+ "src/content/articles.ts#visuals.compare.title": {
+  "en": "5f65cb44b228",
+  "mr": "584170fa5902"
+ },
+ "src/content/articles.ts#visuals.inheritance.parts.affected.label": {
+  "en": "14afd43161e2",
+  "mr": "8f95fa9f9855"
+ },
+ "src/content/articles.ts#visuals.inheritance.parts.affected.value": {
+  "en": "5e1164e36f85",
+  "mr": "ffe001faf4c4"
+ },
+ "src/content/articles.ts#visuals.inheritance.parts.carrier.label": {
+  "en": "b6e7d1930b56",
+  "mr": "8b93fe966b66"
+ },
+ "src/content/articles.ts#visuals.inheritance.parts.carrier.value": {
+  "en": "b46da6ec3703",
+  "mr": "8cc0da98e40b"
+ },
+ "src/content/articles.ts#visuals.inheritance.parts.none.label": {
+  "en": "322bb2363df4",
+  "mr": "236ab7486050"
+ },
+ "src/content/articles.ts#visuals.inheritance.parts.none.value": {
+  "en": "5e1164e36f85",
+  "mr": "ffe001faf4c4"
+ },
+ "src/content/articles.ts#visuals.inheritance.title": {
+  "en": "c2b8eb5fed03",
+  "mr": "567b65277b04"
+ },
+ "src/content/articles.ts#visuals.nt.note": {
+  "en": "29e98ddcdf3d",
+  "mr": "e07f087372a4"
+ },
+ "src/content/articles.ts#visuals.nt.parts.high.label": {
+  "en": "5a957e6bff4e",
+  "mr": "02beef01e6cc"
+ },
+ "src/content/articles.ts#visuals.nt.parts.high.value": {
+  "en": "0d15de3ffb33",
+  "mr": "15f961555b7f"
+ },
+ "src/content/articles.ts#visuals.nt.parts.low.label": {
+  "en": "9c2878dcbbce",
+  "mr": "87eada730c7f"
+ },
+ "src/content/articles.ts#visuals.nt.parts.low.value": {
+  "en": "8e15f3ae6a9f",
+  "mr": "3e300151f3c4"
+ },
+ "src/content/articles.ts#visuals.nt.parts.mid.label": {
+  "en": "a3d8a068e275",
+  "mr": "00dd70da598d"
+ },
+ "src/content/articles.ts#visuals.nt.parts.mid.value": {
+  "en": "feb460a7b925",
+  "mr": "85c48105aec4"
+ },
+ "src/content/articles.ts#visuals.nt.title": {
+  "en": "db3e86f85bdb",
+  "mr": "4ab448afb0d8"
+ },
+ "src/content/doctors.ts#doctors.padmavati.bio": {
+  "en": "e868f6da1ac5",
+  "mr": "cecc1a4e6dae"
+ },
+ "src/content/doctors.ts#doctors.padmavati.certificates.0": {
+  "en": "bd15536495e8",
+  "mr": "02a6e016be6e"
+ },
+ "src/content/doctors.ts#doctors.padmavati.certificates.1": {
+  "en": "a45d7f5a82c2",
+  "mr": "f937a3d5d6fe"
+ },
+ "src/content/doctors.ts#doctors.padmavati.education.0": {
+  "en": "e8be4d1b9272",
+  "mr": "8fdcdafa1e11"
+ },
+ "src/content/doctors.ts#doctors.padmavati.education.1": {
+  "en": "1667c6d51bf2",
+  "mr": "6fd49fe934d2"
+ },
  "src/content/doctors.ts#doctors.padmavati.focus.0": {
   "en": "d09f38905cfd",
   "mr": "744fa06a63b5"
@@ -15,9 +599,29 @@
   "en": "4b3777348c95",
   "mr": "ff4cb55e0b91"
  },
+ "src/content/doctors.ts#doctors.padmavati.publications.0": {
+  "en": "d948753a33f9",
+  "mr": "9f549e106a51"
+ },
+ "src/content/doctors.ts#doctors.padmavati.publications.1": {
+  "en": "7158d50154c9",
+  "mr": "3430739bfee5"
+ },
  "src/content/doctors.ts#doctors.padmavati.role": {
   "en": "909ef85d9362",
   "mr": "608509d124b8"
+ },
+ "src/content/doctors.ts#doctors.pramod.bio": {
+  "en": "976ebf661497",
+  "mr": "330019a428c9"
+ },
+ "src/content/doctors.ts#doctors.pramod.education.0": {
+  "en": "312fea62e5a3",
+  "mr": "5d721c8169a3"
+ },
+ "src/content/doctors.ts#doctors.pramod.education.1": {
+  "en": "3b1f02ae4e4e",
+  "mr": "b72393e3abd7"
  },
  "src/content/doctors.ts#doctors.pramod.focus.0": {
   "en": "f65c2ae300d5",
@@ -28,8 +632,16 @@
   "mr": "52de59a04e6d"
  },
  "src/content/doctors.ts#doctors.pramod.name": {
-  "en": "70e9a4eb425c",
-  "mr": "47e9e88882b5"
+  "en": "bca73e8fdce1",
+  "mr": "0a4dda5308b0"
+ },
+ "src/content/doctors.ts#doctors.pramod.publications.0": {
+  "en": "55d87fcb05cf",
+  "mr": "67bbad6c55e4"
+ },
+ "src/content/doctors.ts#doctors.pramod.publications.1": {
+  "en": "7ddd7e1435ee",
+  "mr": "657cd4b65cfb"
  },
  "src/content/doctors.ts#doctors.pramod.role": {
   "en": "00ef548618ea",
@@ -50,6 +662,22 @@
  "src/content/faq.ts#faqs.1.q": {
   "en": "838f1b07407e",
   "mr": "8fe0de4aab01"
+ },
+ "src/content/faq.ts#faqs.10.a": {
+  "en": "ad304c862dda",
+  "mr": "8904a08738f3"
+ },
+ "src/content/faq.ts#faqs.10.q": {
+  "en": "fa09526f0e67",
+  "mr": "5320aa51e3c1"
+ },
+ "src/content/faq.ts#faqs.11.a": {
+  "en": "96447c5d7f09",
+  "mr": "4fd698e3c157"
+ },
+ "src/content/faq.ts#faqs.11.q": {
+  "en": "055a7b8b3717",
+  "mr": "a141ed3f8bc1"
  },
  "src/content/faq.ts#faqs.2.a": {
   "en": "391e92b66d96",
@@ -83,6 +711,202 @@
   "en": "d038528e5cb2",
   "mr": "667b77825187"
  },
+ "src/content/faq.ts#faqs.6.a": {
+  "en": "e9373dc7af26",
+  "mr": "946c8b648fdc"
+ },
+ "src/content/faq.ts#faqs.6.q": {
+  "en": "062705fb87e9",
+  "mr": "2a12404f519c"
+ },
+ "src/content/faq.ts#faqs.7.a": {
+  "en": "540a630d3b16",
+  "mr": "269df97bf5e2"
+ },
+ "src/content/faq.ts#faqs.7.q": {
+  "en": "b8476fac319e",
+  "mr": "5ee95afbaa82"
+ },
+ "src/content/faq.ts#faqs.8.a": {
+  "en": "389d0c5abbc1",
+  "mr": "fbed1bf99143"
+ },
+ "src/content/faq.ts#faqs.8.q": {
+  "en": "a3bfe9cbabff",
+  "mr": "718eadedbc12"
+ },
+ "src/content/faq.ts#faqs.9.a": {
+  "en": "c4522532560c",
+  "mr": "0f87167db9ea"
+ },
+ "src/content/faq.ts#faqs.9.q": {
+  "en": "eb765a78d1b2",
+  "mr": "73d39e19615d"
+ },
+ "src/content/genetics.ts#genetics.columns.0": {
+  "en": "002ff598115d",
+  "mr": "e4be73227db7"
+ },
+ "src/content/genetics.ts#genetics.columns.1": {
+  "en": "56f35adf9539",
+  "mr": "77595b11e379"
+ },
+ "src/content/genetics.ts#genetics.columns.2": {
+  "en": "a1c8341e1be2",
+  "mr": "1bc3983dff08"
+ },
+ "src/content/genetics.ts#genetics.conditions.down.body": {
+  "en": "108025908a58",
+  "mr": "eff905e6567d"
+ },
+ "src/content/genetics.ts#genetics.conditions.down.tag": {
+  "en": "df1346b0280b",
+  "mr": "8cfaf06036cb"
+ },
+ "src/content/genetics.ts#genetics.conditions.down.title": {
+  "en": "539559fe3720",
+  "mr": "06d8c81ba218"
+ },
+ "src/content/genetics.ts#genetics.conditions.edwards.body": {
+  "en": "dc41790334be",
+  "mr": "9a9ebff07daf"
+ },
+ "src/content/genetics.ts#genetics.conditions.edwards.tag": {
+  "en": "29cb8eca320f",
+  "mr": "87cd90fd0f94"
+ },
+ "src/content/genetics.ts#genetics.conditions.edwards.title": {
+  "en": "90ef5426a56b",
+  "mr": "ff8d9379bf2a"
+ },
+ "src/content/genetics.ts#genetics.conditions.patau.body": {
+  "en": "dfec36c6a73d",
+  "mr": "4ba0561c65de"
+ },
+ "src/content/genetics.ts#genetics.conditions.patau.tag": {
+  "en": "957e80a58a34",
+  "mr": "2fd18454f07e"
+ },
+ "src/content/genetics.ts#genetics.conditions.patau.title": {
+  "en": "a4477bac995b",
+  "mr": "966aa2665f5b"
+ },
+ "src/content/genetics.ts#genetics.conditions.sickle.body": {
+  "en": "6f39dcb64e67",
+  "mr": "cb3e67f977e0"
+ },
+ "src/content/genetics.ts#genetics.conditions.sickle.tag": {
+  "en": "12c0d4eb84d0",
+  "mr": "80748d2e6bde"
+ },
+ "src/content/genetics.ts#genetics.conditions.sickle.title": {
+  "en": "853e0e6e893c",
+  "mr": "fac90b0a9546"
+ },
+ "src/content/genetics.ts#genetics.conditions.single.body": {
+  "en": "8f43cba9bd95",
+  "mr": "984d084b8be2"
+ },
+ "src/content/genetics.ts#genetics.conditions.single.tag": {
+  "en": "61bb767b3f1b",
+  "mr": "64fb2fafaf97"
+ },
+ "src/content/genetics.ts#genetics.conditions.single.title": {
+  "en": "71def1c8a464",
+  "mr": "7a0fe10f9d7e"
+ },
+ "src/content/genetics.ts#genetics.conditions.thal.body": {
+  "en": "b0af74e8da71",
+  "mr": "49cf30583cd5"
+ },
+ "src/content/genetics.ts#genetics.conditions.thal.tag": {
+  "en": "12c0d4eb84d0",
+  "mr": "80748d2e6bde"
+ },
+ "src/content/genetics.ts#genetics.conditions.thal.title": {
+  "en": "d06489e911f4",
+  "mr": "05313ea7b838"
+ },
+ "src/content/genetics.ts#genetics.conditionsTitle": {
+  "en": "29b66acc2b9b",
+  "mr": "07730a0bec70"
+ },
+ "src/content/genetics.ts#genetics.intro": {
+  "en": "7b5660d20b7b",
+  "mr": "be8425d11d22"
+ },
+ "src/content/genetics.ts#genetics.modes.online.body": {
+  "en": "d39de4f4f8a6",
+  "mr": "59e84943890a"
+ },
+ "src/content/genetics.ts#genetics.modes.online.title": {
+  "en": "a9b8d4be3c7c",
+  "mr": "36c192f805d0"
+ },
+ "src/content/genetics.ts#genetics.modes.visit.body": {
+  "en": "9e092f886311",
+  "mr": "42859b4a520d"
+ },
+ "src/content/genetics.ts#genetics.modes.visit.title": {
+  "en": "6ae1b37a5763",
+  "mr": "ec47447c9eca"
+ },
+ "src/content/genetics.ts#genetics.modesTitle": {
+  "en": "9200dbb136c6",
+  "mr": "5b4c0f4f91df"
+ },
+ "src/content/genetics.ts#genetics.rows.examples.cells.0": {
+  "en": "eb01bf04c9a0",
+  "mr": "33b60b451d1d"
+ },
+ "src/content/genetics.ts#genetics.rows.examples.cells.1": {
+  "en": "32b6cca06685",
+  "mr": "1ac83d4c929b"
+ },
+ "src/content/genetics.ts#genetics.rows.examples.cells.2": {
+  "en": "e9e80fdbaec2",
+  "mr": "64e7b5e4f86c"
+ },
+ "src/content/genetics.ts#genetics.rows.risk.cells.0": {
+  "en": "8f1395d34ff8",
+  "mr": "e0f22ec816de"
+ },
+ "src/content/genetics.ts#genetics.rows.risk.cells.1": {
+  "en": "a87b8c623cd4",
+  "mr": "bbcb5ef99dc0"
+ },
+ "src/content/genetics.ts#genetics.rows.risk.cells.2": {
+  "en": "82440299ec19",
+  "mr": "ad9a964f2c9a"
+ },
+ "src/content/genetics.ts#genetics.rows.tells.cells.0": {
+  "en": "291d8733c84a",
+  "mr": "a8bfefc0d1a4"
+ },
+ "src/content/genetics.ts#genetics.rows.tells.cells.1": {
+  "en": "75ad7ef4f765",
+  "mr": "2a3d0a55c0fb"
+ },
+ "src/content/genetics.ts#genetics.rows.tells.cells.2": {
+  "en": "12d1a78e15e3",
+  "mr": "6f8435d6ef1c"
+ },
+ "src/content/genetics.ts#genetics.seo.description": {
+  "en": "8f8266a56685",
+  "mr": "95c5dfc5df08"
+ },
+ "src/content/genetics.ts#genetics.seo.title": {
+  "en": "5bd47321e7ca",
+  "mr": "3077d39eaedd"
+ },
+ "src/content/genetics.ts#genetics.testsTitle": {
+  "en": "2453a734b8a6",
+  "mr": "4c35d464a287"
+ },
+ "src/content/genetics.ts#genetics.title": {
+  "en": "fb98292746af",
+  "mr": "8a28453737dc"
+ },
  "src/content/pages.ts#aboutPage.intro": {
   "en": "9460a6fcba00",
   "mr": "da12291c6c6a"
@@ -96,8 +920,8 @@
   "mr": "7af70759a5ce"
  },
  "src/content/pages.ts#aboutPage.story.0": {
-  "en": "fce82da354ba",
-  "mr": "05d91bcb49be"
+  "en": "593b0a475753",
+  "mr": "5af70486acec"
  },
  "src/content/pages.ts#aboutPage.story.1": {
   "en": "f14c2d325738",
@@ -143,9 +967,25 @@
   "en": "fc03ef8194a3",
   "mr": "7ca9086d3b8c"
  },
+ "src/content/pages.ts#contactPage.form.anyTime": {
+  "en": "d7854118cda9",
+  "mr": "29bf7383b055"
+ },
  "src/content/pages.ts#contactPage.form.date": {
   "en": "921625b621c0",
   "mr": "05fae80f5f94"
+ },
+ "src/content/pages.ts#contactPage.form.mode": {
+  "en": "1ef8f5e3547a",
+  "mr": "0124908ab1d4"
+ },
+ "src/content/pages.ts#contactPage.form.modes.online.label": {
+  "en": "bd8576b9fd3e",
+  "mr": "ee4fd4540c1b"
+ },
+ "src/content/pages.ts#contactPage.form.modes.visit.label": {
+  "en": "0aafd657515a",
+  "mr": "861d7ad3d833"
  },
  "src/content/pages.ts#contactPage.form.name": {
   "en": "ab42293e29e1",
@@ -179,9 +1019,25 @@
   "en": "329cb8b6ba8c",
   "mr": "32a7f76e2140"
  },
+ "src/content/pages.ts#contactPage.form.slots.afternoon.label": {
+  "en": "9f10d15ca75b",
+  "mr": "3142ab682cc1"
+ },
+ "src/content/pages.ts#contactPage.form.slots.morning.label": {
+  "en": "93a46c93ed9e",
+  "mr": "b88d7b7cf37e"
+ },
  "src/content/pages.ts#contactPage.form.subject": {
   "en": "1c29c274e828",
   "mr": "b60accf2d02b"
+ },
+ "src/content/pages.ts#contactPage.form.sunday": {
+  "en": "a353aa76405c",
+  "mr": "0dfbde1af737"
+ },
+ "src/content/pages.ts#contactPage.form.time": {
+  "en": "68c742d80c38",
+  "mr": "571922c5b4aa"
  },
  "src/content/pages.ts#contactPage.form.title": {
   "en": "1c29c274e828",
@@ -210,6 +1066,14 @@
  "src/content/pages.ts#contactPage.title": {
   "en": "b37456c4530b",
   "mr": "82f7110beac5"
+ },
+ "src/content/pages.ts#doctorsPage.certificates": {
+  "en": "0f8006e624fe",
+  "mr": "55216e9520a9"
+ },
+ "src/content/pages.ts#doctorsPage.education": {
+  "en": "aaf87fe57ae6",
+  "mr": "137247258d62"
  },
  "src/content/pages.ts#doctorsPage.focus": {
   "en": "dec7c9b6e35d",
@@ -256,12 +1120,16 @@
   "mr": "8e31a003765c"
  },
  "src/content/pages.ts#home.directory.body": {
-  "en": "12baa5b2a3f0",
-  "mr": "d4f101bcae94"
+  "en": "a6bb07c232b6",
+  "mr": "4155b093c3e3"
  },
  "src/content/pages.ts#home.directory.title": {
   "en": "409893f54ade",
   "mr": "8cdcd4915ee0"
+ },
+ "src/content/pages.ts#home.directory.viewAll": {
+  "en": "23301183287b",
+  "mr": "be3a46898dde"
  },
  "src/content/pages.ts#home.doctors.body": {
   "en": "8d2ee7e8e60f",
@@ -306,6 +1174,38 @@
  "src/content/pages.ts#home.explorer.trimester.2": {
   "en": "13a9d0246d30",
   "mr": "6b9dcfa96c72"
+ },
+ "src/content/pages.ts#home.facts.days.label": {
+  "en": "a14bbaa01f76",
+  "mr": "40fa1016dad1"
+ },
+ "src/content/pages.ts#home.facts.days.value": {
+  "en": "f960803b8b21",
+  "mr": "b13fe3618024"
+ },
+ "src/content/pages.ts#home.facts.online.label": {
+  "en": "a147714291dd",
+  "mr": "9fdd1ef5c4e0"
+ },
+ "src/content/pages.ts#home.facts.online.value": {
+  "en": "c3e839df6084",
+  "mr": "2cdcee227f04"
+ },
+ "src/content/pages.ts#home.facts.services.label": {
+  "en": "760cca7d7686",
+  "mr": "afe12cb1db40"
+ },
+ "src/content/pages.ts#home.facts.services.value": {
+  "en": "472b07b9fcf2",
+  "mr": "dc95ba4ed0af"
+ },
+ "src/content/pages.ts#home.facts.since.label": {
+  "en": "105c3d24ad7e",
+  "mr": "d464a479dd66"
+ },
+ "src/content/pages.ts#home.facts.since.value": {
+  "en": "e575dccc7114",
+  "mr": "23f48d720b92"
  },
  "src/content/pages.ts#home.faqTitle": {
   "en": "f07ac22a9e93",
@@ -358,6 +1258,14 @@
  "src/content/pages.ts#home.focus.title": {
   "en": "3ec8290389c5",
   "mr": "17288e00f4a9"
+ },
+ "src/content/pages.ts#home.genetics.more": {
+  "en": "8989ae48524a",
+  "mr": "81a2ab6545df"
+ },
+ "src/content/pages.ts#home.genetics.title": {
+  "en": "346802ba66e9",
+  "mr": "9f05a7e29e05"
  },
  "src/content/pages.ts#home.hero.body": {
   "en": "ef51da425dca",
@@ -419,6 +1327,14 @@
   "en": "735f0d6a5ba8",
   "mr": "0fabf50d6e93"
  },
+ "src/content/pages.ts#home.library.more": {
+  "en": "91570fb5420f",
+  "mr": "16374ac4c54e"
+ },
+ "src/content/pages.ts#home.library.title": {
+  "en": "20abf46ac66d",
+  "mr": "126437a7e4b2"
+ },
  "src/content/pages.ts#home.seo.description": {
   "en": "6b0f88e96a19",
   "mr": "52e7827ea7aa"
@@ -460,10 +1376,18 @@
   "mr": "6c6ed745a425"
  },
  "src/content/pages.ts#privacyPage.sections.3.body": {
-  "en": "ee4f63268e58",
-  "mr": "14ba251e338a"
+  "en": "f49f4a74e3a9",
+  "mr": "5ef6f0d13267"
  },
  "src/content/pages.ts#privacyPage.sections.3.title": {
+  "en": "dcf75191c585",
+  "mr": "1dcebdb1eb1d"
+ },
+ "src/content/pages.ts#privacyPage.sections.4.body": {
+  "en": "dbecd7fddc6d",
+  "mr": "19ffec3b87f9"
+ },
+ "src/content/pages.ts#privacyPage.sections.4.title": {
   "en": "9a1fc1731f62",
   "mr": "e4be73227db7"
  },
@@ -503,6 +1427,10 @@
   "en": "79fc372dc790",
   "mr": "fd39a1ec46c2"
  },
+ "src/content/pages.ts#serviceDetail.process": {
+  "en": "8b308ab3ffd1",
+  "mr": "69632a54462a"
+ },
  "src/content/pages.ts#serviceDetail.related": {
   "en": "755b9ba14c98",
   "mr": "484ba3f1ccbf"
@@ -518,6 +1446,10 @@
  "src/content/pages.ts#serviceDetail.titleSuffix": {
   "en": "12135dc34b71",
   "mr": "0e60a3285ebf"
+ },
+ "src/content/pages.ts#serviceDetail.when": {
+  "en": "5a58705443f4",
+  "mr": "c5f86bffb5ce"
  },
  "src/content/pages.ts#servicesPage.all": {
   "en": "6a72085653e4",
@@ -551,6 +1483,62 @@
   "en": "5cbd58404686",
   "mr": "32a7f76e2140"
  },
+ "src/content/pages.ts#termsPage.intro": {
+  "en": "791fb8d2ec58",
+  "mr": "86d77762d7b6"
+ },
+ "src/content/pages.ts#termsPage.sections.0.body": {
+  "en": "1c8a887c1af3",
+  "mr": "04bf7b9d4515"
+ },
+ "src/content/pages.ts#termsPage.sections.0.title": {
+  "en": "6e01856601a7",
+  "mr": "dfa7f67642b9"
+ },
+ "src/content/pages.ts#termsPage.sections.1.body": {
+  "en": "0473596c00ef",
+  "mr": "cd067d95c293"
+ },
+ "src/content/pages.ts#termsPage.sections.1.title": {
+  "en": "bf1b9fc645a1",
+  "mr": "557f2b787ee8"
+ },
+ "src/content/pages.ts#termsPage.sections.2.body": {
+  "en": "2dbeb10e4afd",
+  "mr": "fd40519ed42a"
+ },
+ "src/content/pages.ts#termsPage.sections.2.title": {
+  "en": "be835dcf4ac7",
+  "mr": "33fd5de89c19"
+ },
+ "src/content/pages.ts#termsPage.sections.3.body": {
+  "en": "5bc0e6775376",
+  "mr": "2e3880e85309"
+ },
+ "src/content/pages.ts#termsPage.sections.3.title": {
+  "en": "f92e601eb8d6",
+  "mr": "7d439c6dc3ed"
+ },
+ "src/content/pages.ts#termsPage.sections.4.body": {
+  "en": "abef8337079d",
+  "mr": "a9d42a573a48"
+ },
+ "src/content/pages.ts#termsPage.sections.4.title": {
+  "en": "4676ad8df95e",
+  "mr": "4d05d5a2b014"
+ },
+ "src/content/pages.ts#termsPage.seo.description": {
+  "en": "791fb8d2ec58",
+  "mr": "86d77762d7b6"
+ },
+ "src/content/pages.ts#termsPage.seo.title": {
+  "en": "894031ed8d34",
+  "mr": "8fc31390ca01"
+ },
+ "src/content/pages.ts#termsPage.title": {
+  "en": "92d0286da122",
+  "mr": "8fc31390ca01"
+ },
  "src/content/pages.ts#timelinePage.chart": {
   "en": "6d7734832cf8",
   "mr": "e436efb7bfae"
@@ -574,6 +1562,838 @@
  "src/content/pages.ts#timelinePage.title": {
   "en": "77803f67f93b",
   "mr": "c2578b2e9488"
+ },
+ "src/content/process.ts#processSteps.clinics.0.body": {
+  "en": "c7b8c4e67efc",
+  "mr": "dd95968f5180"
+ },
+ "src/content/process.ts#processSteps.clinics.0.title": {
+  "en": "90ccd6497400",
+  "mr": "474bc1146ac8"
+ },
+ "src/content/process.ts#processSteps.clinics.1.body": {
+  "en": "ac4787d8d25b",
+  "mr": "b2276bf4f639"
+ },
+ "src/content/process.ts#processSteps.clinics.1.title": {
+  "en": "ef136f10083c",
+  "mr": "464d5ce601e6"
+ },
+ "src/content/process.ts#processSteps.clinics.2.body": {
+  "en": "32305774c3b3",
+  "mr": "8885d20518f4"
+ },
+ "src/content/process.ts#processSteps.clinics.2.title": {
+  "en": "8fb937b602b4",
+  "mr": "92e63571bee6"
+ },
+ "src/content/process.ts#processSteps.clinics.3.body": {
+  "en": "70cfbecaffb3",
+  "mr": "01fb991a0459"
+ },
+ "src/content/process.ts#processSteps.clinics.3.title": {
+  "en": "ae2f98a099fe",
+  "mr": "770fc67bed8e"
+ },
+ "src/content/process.ts#processSteps.procedures.0.body": {
+  "en": "b8590dfa00d3",
+  "mr": "1c5c0ffe5606"
+ },
+ "src/content/process.ts#processSteps.procedures.0.title": {
+  "en": "9719fae7a666",
+  "mr": "974ea87d646a"
+ },
+ "src/content/process.ts#processSteps.procedures.1.body": {
+  "en": "9439133b4c3d",
+  "mr": "acc88c5f49d5"
+ },
+ "src/content/process.ts#processSteps.procedures.1.title": {
+  "en": "8f67d1ae0a6f",
+  "mr": "86aaa6df85bc"
+ },
+ "src/content/process.ts#processSteps.procedures.2.body": {
+  "en": "76ad174505e1",
+  "mr": "981ff8c191b7"
+ },
+ "src/content/process.ts#processSteps.procedures.2.title": {
+  "en": "a4ea781ed999",
+  "mr": "25994322c28b"
+ },
+ "src/content/process.ts#processSteps.procedures.3.body": {
+  "en": "1bd8dcffc5c7",
+  "mr": "d792948556a9"
+ },
+ "src/content/process.ts#processSteps.procedures.3.title": {
+  "en": "4d9818663d0e",
+  "mr": "2247cc03a77b"
+ },
+ "src/content/process.ts#processSteps.scans.0.body": {
+  "en": "c00dabf4b4d7",
+  "mr": "83c43fb23638"
+ },
+ "src/content/process.ts#processSteps.scans.0.title": {
+  "en": "e29a79fe0c34",
+  "mr": "3b79e7b3e0a5"
+ },
+ "src/content/process.ts#processSteps.scans.1.body": {
+  "en": "1e9bafe07929",
+  "mr": "953b22d480d1"
+ },
+ "src/content/process.ts#processSteps.scans.1.title": {
+  "en": "28cba55d2aad",
+  "mr": "691f00ca0ffe"
+ },
+ "src/content/process.ts#processSteps.scans.2.body": {
+  "en": "e1b3285b7e5f",
+  "mr": "db0c941c5303"
+ },
+ "src/content/process.ts#processSteps.scans.2.title": {
+  "en": "737bc96abf36",
+  "mr": "9055cc3709f3"
+ },
+ "src/content/process.ts#processSteps.scans.3.body": {
+  "en": "58220a243e17",
+  "mr": "6b8663039210"
+ },
+ "src/content/process.ts#processSteps.scans.3.title": {
+  "en": "ee45c30326b7",
+  "mr": "b346e2fa2d78"
+ },
+ "src/content/sections.ts#aboutExtra.law.0.body": {
+  "en": "65538db0f70a",
+  "mr": "dab986ae80e4"
+ },
+ "src/content/sections.ts#aboutExtra.law.0.title": {
+  "en": "16281ca117bc",
+  "mr": "514e336231af"
+ },
+ "src/content/sections.ts#aboutExtra.law.1.body": {
+  "en": "69e8d49fb326",
+  "mr": "de4e0a797797"
+ },
+ "src/content/sections.ts#aboutExtra.law.1.title": {
+  "en": "a4922f45cbc3",
+  "mr": "c593ff0e9bd7"
+ },
+ "src/content/sections.ts#aboutExtra.law.2.body": {
+  "en": "9cff569c800b",
+  "mr": "b3889de014bd"
+ },
+ "src/content/sections.ts#aboutExtra.law.2.title": {
+  "en": "067b0509ed81",
+  "mr": "9fe0f9d54951"
+ },
+ "src/content/sections.ts#aboutExtra.law.3.body": {
+  "en": "88f0a49e5d55",
+  "mr": "1258096791b9"
+ },
+ "src/content/sections.ts#aboutExtra.law.3.title": {
+  "en": "4089af251c4a",
+  "mr": "88a4fabc6b2b"
+ },
+ "src/content/sections.ts#aboutExtra.lawTitle": {
+  "en": "69bc98b7753e",
+  "mr": "a4f59d86862c"
+ },
+ "src/content/sections.ts#aboutExtra.milestones.0.body": {
+  "en": "8e06e8656cf4",
+  "mr": "8b6501f442d3"
+ },
+ "src/content/sections.ts#aboutExtra.milestones.0.k": {
+  "en": "e575dccc7114",
+  "mr": "23f48d720b92"
+ },
+ "src/content/sections.ts#aboutExtra.milestones.0.title": {
+  "en": "446d663ef5cd",
+  "mr": "e040ebfacb74"
+ },
+ "src/content/sections.ts#aboutExtra.milestones.1.body": {
+  "en": "c80ac480b749",
+  "mr": "bbac5e6b021d"
+ },
+ "src/content/sections.ts#aboutExtra.milestones.1.k": {
+  "en": "da4b9237bacc",
+  "mr": "3f0c476c179a"
+ },
+ "src/content/sections.ts#aboutExtra.milestones.1.title": {
+  "en": "bc5e2065ed5a",
+  "mr": "d3ca69d06fab"
+ },
+ "src/content/sections.ts#aboutExtra.milestones.2.body": {
+  "en": "f42accee446c",
+  "mr": "33d3243053f7"
+ },
+ "src/content/sections.ts#aboutExtra.milestones.2.k": {
+  "en": "472b07b9fcf2",
+  "mr": "dc95ba4ed0af"
+ },
+ "src/content/sections.ts#aboutExtra.milestones.2.title": {
+  "en": "760cca7d7686",
+  "mr": "afe12cb1db40"
+ },
+ "src/content/sections.ts#aboutExtra.milestones.3.body": {
+  "en": "27a315b57aea",
+  "mr": "87811e1d282b"
+ },
+ "src/content/sections.ts#aboutExtra.milestones.3.k": {
+  "en": "da4b9237bacc",
+  "mr": "3f0c476c179a"
+ },
+ "src/content/sections.ts#aboutExtra.milestones.3.title": {
+  "en": "db07be184479",
+  "mr": "7ec68f1444ad"
+ },
+ "src/content/sections.ts#aboutExtra.milestonesTitle": {
+  "en": "c0f791173094",
+  "mr": "52d98c52eec6"
+ },
+ "src/content/sections.ts#aboutExtra.offerBody": {
+  "en": "650afd57f758",
+  "mr": "dd254a4cb983"
+ },
+ "src/content/sections.ts#aboutExtra.offerTitle": {
+  "en": "4623045bdfa6",
+  "mr": "e2ca39a418c7"
+ },
+ "src/content/sections.ts#aboutExtra.servicesCount": {
+  "en": "bcf5255c9705",
+  "mr": "9ff6f3c4d8bd"
+ },
+ "src/content/sections.ts#contactExtra.faqTitle": {
+  "en": "6d018ccf1d47",
+  "mr": "efe7b90727c7"
+ },
+ "src/content/sections.ts#contactExtra.waysTitle": {
+  "en": "ce1642394ab9",
+  "mr": "5e84b18f1811"
+ },
+ "src/content/sections.ts#cta.body": {
+  "en": "18e56c475208",
+  "mr": "2b48f09b3fd0"
+ },
+ "src/content/sections.ts#cta.call": {
+  "en": "291a0a58dfa6",
+  "mr": "35bf0723ba31"
+ },
+ "src/content/sections.ts#cta.checklist.0": {
+  "en": "c80278ef1a92",
+  "mr": "113822caa352"
+ },
+ "src/content/sections.ts#cta.checklist.1": {
+  "en": "18602ee65697",
+  "mr": "f4e7498dd180"
+ },
+ "src/content/sections.ts#cta.checklist.2": {
+  "en": "3eddbe578b43",
+  "mr": "572ffb9d371d"
+ },
+ "src/content/sections.ts#cta.checklistTitle": {
+  "en": "866e0e6f0376",
+  "mr": "e6fd8a7cbe29"
+ },
+ "src/content/sections.ts#cta.eyebrow": {
+  "en": "ee79c420a6ad",
+  "mr": "8e31a003765c"
+ },
+ "src/content/sections.ts#cta.mail": {
+  "en": "84add5b29527",
+  "mr": "91998595eab7"
+ },
+ "src/content/sections.ts#cta.steps.0.body": {
+  "en": "c5153dd1e4c4",
+  "mr": "1efc9da2d3bb"
+ },
+ "src/content/sections.ts#cta.steps.0.title": {
+  "en": "fc0df214d719",
+  "mr": "58105f566721"
+ },
+ "src/content/sections.ts#cta.steps.1.body": {
+  "en": "9054fb676cc9",
+  "mr": "0a2db5863760"
+ },
+ "src/content/sections.ts#cta.steps.1.title": {
+  "en": "caefcf0ecd04",
+  "mr": "cc0265fe20bc"
+ },
+ "src/content/sections.ts#cta.steps.2.body": {
+  "en": "744111c451aa",
+  "mr": "ad66606b3ad3"
+ },
+ "src/content/sections.ts#cta.steps.2.title": {
+  "en": "5e7ba41ccb9b",
+  "mr": "93bf63333986"
+ },
+ "src/content/sections.ts#cta.tapToCall": {
+  "en": "8d8e210924d4",
+  "mr": "3bf931919735"
+ },
+ "src/content/sections.ts#cta.title": {
+  "en": "a9b544474a30",
+  "mr": "dd002e2b8146"
+ },
+ "src/content/sections.ts#cta.visit": {
+  "en": "7c9a8664b15c",
+  "mr": "0a4199c106cb"
+ },
+ "src/content/sections.ts#cta.waNote": {
+  "en": "7eaf941ed350",
+  "mr": "fd3e7f771ee6"
+ },
+ "src/content/sections.ts#cta.whatsapp": {
+  "en": "b336fc558722",
+  "mr": "13a35c33e53e"
+ },
+ "src/content/sections.ts#doctorsExtra.pathTitle": {
+  "en": "118c0e4db886",
+  "mr": "a5beeb9171bf"
+ },
+ "src/content/sections.ts#doctorsExtra.photoTitle": {
+  "en": "f0325bf328bc",
+  "mr": "8a4e5061348b"
+ },
+ "src/content/sections.ts#doctorsExtra.questions.0.a": {
+  "en": "e454ed6bd214",
+  "mr": "7776e34742a4"
+ },
+ "src/content/sections.ts#doctorsExtra.questions.0.q": {
+  "en": "baca0f2792e9",
+  "mr": "d0b7375b6755"
+ },
+ "src/content/sections.ts#doctorsExtra.questions.1.a": {
+  "en": "599c91711945",
+  "mr": "639f1c8ff92f"
+ },
+ "src/content/sections.ts#doctorsExtra.questions.1.q": {
+  "en": "45d88fa5207a",
+  "mr": "586a2b40f98b"
+ },
+ "src/content/sections.ts#doctorsExtra.questions.2.a": {
+  "en": "59d1efd1d442",
+  "mr": "af1a1af4ee8c"
+ },
+ "src/content/sections.ts#doctorsExtra.questions.2.q": {
+  "en": "85a24b49930d",
+  "mr": "a1f8830e0dec"
+ },
+ "src/content/sections.ts#doctorsExtra.questionsTitle": {
+  "en": "323998ca67ec",
+  "mr": "3408d63460d0"
+ },
+ "src/content/sections.ts#doctorsExtra.steps.0.body": {
+  "en": "d9d6230382f2",
+  "mr": "f6f6647ff109"
+ },
+ "src/content/sections.ts#doctorsExtra.steps.0.title": {
+  "en": "b177808f5294",
+  "mr": "45c5dca77afe"
+ },
+ "src/content/sections.ts#doctorsExtra.steps.1.body": {
+  "en": "693b78b7f3c0",
+  "mr": "afc8f0ce05c9"
+ },
+ "src/content/sections.ts#doctorsExtra.steps.1.title": {
+  "en": "d0ad6cd5c5b4",
+  "mr": "18007534aa1a"
+ },
+ "src/content/sections.ts#doctorsExtra.steps.2.body": {
+  "en": "96b71c09ef66",
+  "mr": "943197195846"
+ },
+ "src/content/sections.ts#doctorsExtra.steps.2.title": {
+  "en": "05add41dbedc",
+  "mr": "ec913e33a45e"
+ },
+ "src/content/sections.ts#doctorsExtra.togetherBody": {
+  "en": "be12e3a85bc0",
+  "mr": "2d96ba18ad21"
+ },
+ "src/content/sections.ts#doctorsExtra.togetherTitle": {
+  "en": "332ee2eb4275",
+  "mr": "db21f319f432"
+ },
+ "src/content/sections.ts#findUs.body": {
+  "en": "3370c03fee26",
+  "mr": "1794859ab70f"
+ },
+ "src/content/sections.ts#findUs.closed": {
+  "en": "88d86b7721d5",
+  "mr": "a0e0f7a75e8c"
+ },
+ "src/content/sections.ts#findUs.days.0": {
+  "en": "932eeb1076c8",
+  "mr": "152d5aaa6371"
+ },
+ "src/content/sections.ts#findUs.days.1": {
+  "en": "42e43b612a5d",
+  "mr": "de8343934656"
+ },
+ "src/content/sections.ts#findUs.days.2": {
+  "en": "5656b9b79b03",
+  "mr": "af45bd104827"
+ },
+ "src/content/sections.ts#findUs.days.3": {
+  "en": "76031ddf9245",
+  "mr": "e5e8681cf97f"
+ },
+ "src/content/sections.ts#findUs.days.4": {
+  "en": "d166e844a3f3",
+  "mr": "47545aa1afb5"
+ },
+ "src/content/sections.ts#findUs.days.5": {
+  "en": "17063c506b81",
+  "mr": "58998a1060c1"
+ },
+ "src/content/sections.ts#findUs.days.6": {
+  "en": "bc5dd045b862",
+  "mr": "cd321623c1f1"
+ },
+ "src/content/sections.ts#findUs.hoursRange": {
+  "en": "5ec45ed94d2b",
+  "mr": "c088f5d3e8de"
+ },
+ "src/content/sections.ts#findUs.hoursTitle": {
+  "en": "c766c4b81313",
+  "mr": "7f123413714b"
+ },
+ "src/content/sections.ts#findUs.landmarks.0": {
+  "en": "596b1c0292a1",
+  "mr": "0f6ffcd4ad85"
+ },
+ "src/content/sections.ts#findUs.landmarks.1": {
+  "en": "1c574c1ca5e2",
+  "mr": "92a5d870639b"
+ },
+ "src/content/sections.ts#findUs.landmarks.2": {
+  "en": "5a62578228e7",
+  "mr": "44a6300ff8ef"
+ },
+ "src/content/sections.ts#findUs.landmarksTitle": {
+  "en": "626b6c1d454d",
+  "mr": "45f1af2d9bed"
+ },
+ "src/content/sections.ts#findUs.mapTitle": {
+  "en": "e4cce0bdf78a",
+  "mr": "57bbcf01c4e5"
+ },
+ "src/content/sections.ts#findUs.title": {
+  "en": "d95c2a0e391a",
+  "mr": "ca699e042fc2"
+ },
+ "src/content/sections.ts#findUs.today": {
+  "en": "24345a14377f",
+  "mr": "eb3cd11dff2d"
+ },
+ "src/content/sections.ts#floating.call": {
+  "en": "bcac33e776da",
+  "mr": "07d04e7d5669"
+ },
+ "src/content/sections.ts#floating.group": {
+  "en": "d67e4a8e6782",
+  "mr": "ea9cc3ac322a"
+ },
+ "src/content/sections.ts#floating.map": {
+  "en": "6bc682cbf6d8",
+  "mr": "f543b4b98666"
+ },
+ "src/content/sections.ts#floating.message": {
+  "en": "5064ff199a54",
+  "mr": "c2d24e5c8ed0"
+ },
+ "src/content/sections.ts#floating.whatsapp": {
+  "en": "8eb8a88ae376",
+  "mr": "00214d67a59e"
+ },
+ "src/content/sections.ts#footer.about": {
+  "en": "c9148fcab53c",
+  "mr": "9eba694eb177"
+ },
+ "src/content/sections.ts#footer.designedBy": {
+  "en": "9d40811b415b",
+  "mr": "ce08b68bd579"
+ },
+ "src/content/sections.ts#footer.devTagline": {
+  "en": "aca8e3f3deff",
+  "mr": "3b223eb74304"
+ },
+ "src/content/sections.ts#footer.devVisit": {
+  "en": "92f15348c868",
+  "mr": "1f62c3b73fb0"
+ },
+ "src/content/sections.ts#footer.legal": {
+  "en": "902c91d94e0f",
+  "mr": "f40240278ecf"
+ },
+ "src/content/sections.ts#footer.top": {
+  "en": "d9c883a90573",
+  "mr": "d30d1aa8ebdc"
+ },
+ "src/content/sections.ts#footer.visit": {
+  "en": "bfbd60a5b7e9",
+  "mr": "c167364bd895"
+ },
+ "src/content/sections.ts#glossary.back": {
+  "en": "f9068fb588be",
+  "mr": "618281ff447d"
+ },
+ "src/content/sections.ts#glossary.body": {
+  "en": "d3f7d4931bd5",
+  "mr": "2234e2d613d1"
+ },
+ "src/content/sections.ts#glossary.flip": {
+  "en": "08004648b788",
+  "mr": "02b462f82155"
+ },
+ "src/content/sections.ts#glossary.terms.amniocentesis.term": {
+  "en": "3a2e3206ff11",
+  "mr": "df4abfed8e34"
+ },
+ "src/content/sections.ts#glossary.terms.amniocentesis.text": {
+  "en": "125981ed9277",
+  "mr": "c1f5b9dffe9a"
+ },
+ "src/content/sections.ts#glossary.terms.amniocentesis.when": {
+  "en": "e943573ddc1f",
+  "mr": "48023d1a5804"
+ },
+ "src/content/sections.ts#glossary.terms.anomaly-scan.term": {
+  "en": "e52b44bde8be",
+  "mr": "d5e5deaa7243"
+ },
+ "src/content/sections.ts#glossary.terms.anomaly-scan.text": {
+  "en": "517fad12af07",
+  "mr": "7e6360208e1a"
+ },
+ "src/content/sections.ts#glossary.terms.anomaly-scan.when": {
+  "en": "4f490442975b",
+  "mr": "0d55423877d2"
+ },
+ "src/content/sections.ts#glossary.terms.chorionic-villus-biopsy.term": {
+  "en": "5e1dd8155002",
+  "mr": "7e90728fddaa"
+ },
+ "src/content/sections.ts#glossary.terms.chorionic-villus-biopsy.text": {
+  "en": "8c184bf781c4",
+  "mr": "c6b33aa7d97e"
+ },
+ "src/content/sections.ts#glossary.terms.chorionic-villus-biopsy.when": {
+  "en": "9b58220708d2",
+  "mr": "4367f4e198f3"
+ },
+ "src/content/sections.ts#glossary.terms.fetal-doppler.term": {
+  "en": "a50c849d6141",
+  "mr": "9094f08f4fea"
+ },
+ "src/content/sections.ts#glossary.terms.fetal-doppler.text": {
+  "en": "776cd6d8f07e",
+  "mr": "ac9d5d59113a"
+ },
+ "src/content/sections.ts#glossary.terms.fetal-doppler.when": {
+  "en": "2a9322314454",
+  "mr": "2684bdc37356"
+ },
+ "src/content/sections.ts#glossary.terms.fetal-echocardiography.term": {
+  "en": "a38fd6d3cce7",
+  "mr": "90eba40e9aa2"
+ },
+ "src/content/sections.ts#glossary.terms.fetal-echocardiography.text": {
+  "en": "b7ef402e302a",
+  "mr": "cb3a72673660"
+ },
+ "src/content/sections.ts#glossary.terms.fetal-echocardiography.when": {
+  "en": "8690895c87aa",
+  "mr": "b3a02679e459"
+ },
+ "src/content/sections.ts#glossary.terms.genetic-clinic.term": {
+  "en": "cc74ef7e401a",
+  "mr": "465fc12e6aeb"
+ },
+ "src/content/sections.ts#glossary.terms.genetic-clinic.text": {
+  "en": "fc9b0b77df49",
+  "mr": "868708d576b8"
+ },
+ "src/content/sections.ts#glossary.terms.genetic-clinic.when": {
+  "en": "48c321ca4d61",
+  "mr": "5fd05a46396e"
+ },
+ "src/content/sections.ts#glossary.terms.nt-scan-dual-marker.term": {
+  "en": "29d1c5ee65ed",
+  "mr": "e0913ae63a37"
+ },
+ "src/content/sections.ts#glossary.terms.nt-scan-dual-marker.text": {
+  "en": "c6563e2487f8",
+  "mr": "b41b338775db"
+ },
+ "src/content/sections.ts#glossary.terms.nt-scan-dual-marker.when": {
+  "en": "3d8bfdb2ceea",
+  "mr": "61d560325831"
+ },
+ "src/content/sections.ts#glossary.title": {
+  "en": "c84118fda181",
+  "mr": "aefb4e43844d"
+ },
+ "src/content/sections.ts#pathway.after": {
+  "en": "82e0c5b4fe38",
+  "mr": "c037c54229ab"
+ },
+ "src/content/sections.ts#pathway.birth": {
+  "en": "7d79ee81a983",
+  "mr": "8e594c578733"
+ },
+ "src/content/sections.ts#pathway.body": {
+  "en": "c5c21c5ba096",
+  "mr": "eea828640362"
+ },
+ "src/content/sections.ts#pathway.commonly": {
+  "en": "d9e1205ab6be",
+  "mr": "7af401ec1e0f"
+ },
+ "src/content/sections.ts#pathway.railLabel": {
+  "en": "1627f98f1146",
+  "mr": "113822caa352"
+ },
+ "src/content/sections.ts#pathway.stages.baby.body": {
+  "en": "d806545620bc",
+  "mr": "71b85feef59a"
+ },
+ "src/content/sections.ts#pathway.stages.baby.name": {
+  "en": "b56b5437d70f",
+  "mr": "40652fb267cf"
+ },
+ "src/content/sections.ts#pathway.stages.baby.when": {
+  "en": "82e0c5b4fe38",
+  "mr": "c037c54229ab"
+ },
+ "src/content/sections.ts#pathway.stages.early.body": {
+  "en": "251731467c12",
+  "mr": "0a615edff10d"
+ },
+ "src/content/sections.ts#pathway.stages.early.name": {
+  "en": "9a9517524a91",
+  "mr": "09a8c4dbfb32"
+ },
+ "src/content/sections.ts#pathway.stages.early.when": {
+  "en": "bb357e16a7e9",
+  "mr": "1a1f952742a7"
+ },
+ "src/content/sections.ts#pathway.stages.late.body": {
+  "en": "b1a1fdd7fb17",
+  "mr": "e81658f2f0a0"
+ },
+ "src/content/sections.ts#pathway.stages.late.name": {
+  "en": "7c1d053227c8",
+  "mr": "0de8e54e767f"
+ },
+ "src/content/sections.ts#pathway.stages.late.when": {
+  "en": "63e37d9c8abe",
+  "mr": "9376046d8458"
+ },
+ "src/content/sections.ts#pathway.stages.mid.body": {
+  "en": "5342ceee79b8",
+  "mr": "b8b839391c11"
+ },
+ "src/content/sections.ts#pathway.stages.mid.name": {
+  "en": "7f49bf635bba",
+  "mr": "2569175b5c8d"
+ },
+ "src/content/sections.ts#pathway.stages.mid.when": {
+  "en": "207ed494fb08",
+  "mr": "97a6d80a9f60"
+ },
+ "src/content/sections.ts#pathway.stages.plan.body": {
+  "en": "fd4e2d7569e9",
+  "mr": "71dcc933b0e9"
+ },
+ "src/content/sections.ts#pathway.stages.plan.name": {
+  "en": "bea6cc38bfb0",
+  "mr": "b3aa1e90effa"
+ },
+ "src/content/sections.ts#pathway.stages.plan.when": {
+  "en": "a9dce1801fa7",
+  "mr": "3d11fb5acca9"
+ },
+ "src/content/sections.ts#pathway.title": {
+  "en": "492f89bf632a",
+  "mr": "05fd16750c19"
+ },
+ "src/content/sections.ts#planner.allDone": {
+  "en": "a2b7a4e87b97",
+  "mr": "12c0dca8c01c"
+ },
+ "src/content/sections.ts#planner.body": {
+  "en": "f8cfbcc2e85e",
+  "mr": "477edd46af6d"
+ },
+ "src/content/sections.ts#planner.items.blood.hint": {
+  "en": "5d7f030fe620",
+  "mr": "e7710523da89"
+ },
+ "src/content/sections.ts#planner.items.blood.title": {
+  "en": "33de9b9e6c52",
+  "mr": "35ffa1f9cd9b"
+ },
+ "src/content/sections.ts#planner.items.companion.hint": {
+  "en": "beb7a8a0e94c",
+  "mr": "76864bf57db0"
+ },
+ "src/content/sections.ts#planner.items.companion.title": {
+  "en": "e7af5c0bd029",
+  "mr": "c7adfa7b81d0"
+ },
+ "src/content/sections.ts#planner.items.dates.hint": {
+  "en": "0de1ad418ae0",
+  "mr": "9067429ec2e5"
+ },
+ "src/content/sections.ts#planner.items.dates.title": {
+  "en": "248785088040",
+  "mr": "e17ce585dd7b"
+ },
+ "src/content/sections.ts#planner.items.id.hint": {
+  "en": "56be91aedb19",
+  "mr": "d7ad8f0ad4f7"
+ },
+ "src/content/sections.ts#planner.items.id.title": {
+  "en": "b94d639ec961",
+  "mr": "6c23b6a5ef25"
+ },
+ "src/content/sections.ts#planner.items.medicines.hint": {
+  "en": "015b3f036b5e",
+  "mr": "4e05f9914906"
+ },
+ "src/content/sections.ts#planner.items.medicines.title": {
+  "en": "1ec99d6a4e3a",
+  "mr": "d9421525e0e7"
+ },
+ "src/content/sections.ts#planner.items.questions.hint": {
+  "en": "ba40f397dc88",
+  "mr": "89639f832fe5"
+ },
+ "src/content/sections.ts#planner.items.questions.title": {
+  "en": "a595ffc30a12",
+  "mr": "ce83dc1954fc"
+ },
+ "src/content/sections.ts#planner.items.referral.hint": {
+  "en": "6deb98e2c2c8",
+  "mr": "9224cbec04ce"
+ },
+ "src/content/sections.ts#planner.items.referral.title": {
+  "en": "2b25870af68b",
+  "mr": "3c4511249701"
+ },
+ "src/content/sections.ts#planner.items.scans.hint": {
+  "en": "eaa9b85e5920",
+  "mr": "2edf5a26ae3a"
+ },
+ "src/content/sections.ts#planner.items.scans.title": {
+  "en": "64a94b2e6edc",
+  "mr": "3d5045f31199"
+ },
+ "src/content/sections.ts#planner.print": {
+  "en": "4f9221d49d64",
+  "mr": "8ccbcc09ae94"
+ },
+ "src/content/sections.ts#planner.ready": {
+  "en": "ba1bd3e874ec",
+  "mr": "a0cf1249b6dd"
+ },
+ "src/content/sections.ts#planner.reset": {
+  "en": "b4d9eed5bdea",
+  "mr": "dd8f8bbf496d"
+ },
+ "src/content/sections.ts#planner.title": {
+  "en": "4b60ea6f1723",
+  "mr": "87a4938ba163"
+ },
+ "src/content/sections.ts#serviceExtra.ask.clinics.0": {
+  "en": "ac53a5c5aba4",
+  "mr": "35128c175070"
+ },
+ "src/content/sections.ts#serviceExtra.ask.clinics.1": {
+  "en": "aab2c055c71e",
+  "mr": "22ead7240484"
+ },
+ "src/content/sections.ts#serviceExtra.ask.clinics.2": {
+  "en": "0cbbb90d2898",
+  "mr": "ca95678668c5"
+ },
+ "src/content/sections.ts#serviceExtra.ask.clinics.3": {
+  "en": "16ccd1b45481",
+  "mr": "11c7706b9131"
+ },
+ "src/content/sections.ts#serviceExtra.ask.procedures.0": {
+  "en": "6d4080a68770",
+  "mr": "d1648e6e670c"
+ },
+ "src/content/sections.ts#serviceExtra.ask.procedures.1": {
+  "en": "04438c1daa5f",
+  "mr": "edd4503325bc"
+ },
+ "src/content/sections.ts#serviceExtra.ask.procedures.2": {
+  "en": "e4c8b5193a91",
+  "mr": "de630eeda1d6"
+ },
+ "src/content/sections.ts#serviceExtra.ask.procedures.3": {
+  "en": "ad4ebd51a0d4",
+  "mr": "95641cf47ea0"
+ },
+ "src/content/sections.ts#serviceExtra.ask.scans.0": {
+  "en": "d36f9ded93e3",
+  "mr": "ef8a1239decb"
+ },
+ "src/content/sections.ts#serviceExtra.ask.scans.1": {
+  "en": "81f79ed621a5",
+  "mr": "961b1116b9f0"
+ },
+ "src/content/sections.ts#serviceExtra.ask.scans.2": {
+  "en": "f6664a932bc3",
+  "mr": "526dbc8c9271"
+ },
+ "src/content/sections.ts#serviceExtra.ask.scans.3": {
+  "en": "f5bb4244d7cb",
+  "mr": "ba7e50756364"
+ },
+ "src/content/sections.ts#serviceExtra.askTitle": {
+  "en": "fbfc29e1f0c8",
+  "mr": "9e24b807a6ee"
+ },
+ "src/content/sections.ts#serviceExtra.sameWeeksTitle": {
+  "en": "17c5178f8b34",
+  "mr": "14974655f8af"
+ },
+ "src/content/sections.ts#spotlight.after": {
+  "en": "82e0c5b4fe38",
+  "mr": "c037c54229ab"
+ },
+ "src/content/sections.ts#spotlight.areas": {
+  "en": "dec7c9b6e35d",
+  "mr": "2f3347ea60a8"
+ },
+ "src/content/sections.ts#spotlight.before": {
+  "en": "1c6e6034d701",
+  "mr": "f9f85ae12fd3"
+ },
+ "src/content/sections.ts#spotlight.body": {
+  "en": "79a99672998f",
+  "mr": "fc591de6ae6f"
+ },
+ "src/content/sections.ts#spotlight.full": {
+  "en": "80cabd39bd3a",
+  "mr": "4157bf775fa9"
+ },
+ "src/content/sections.ts#spotlight.photoNote": {
+  "en": "d01d900383e4",
+  "mr": "4dc4602230a5"
+ },
+ "src/content/sections.ts#spotlight.publications": {
+  "en": "0855684c1444",
+  "mr": "61b8a6a5bc02"
+ },
+ "src/content/sections.ts#spotlight.title": {
+  "en": "1181a0d502ab",
+  "mr": "8bdd305b6383"
+ },
+ "src/content/sections.ts#spotlight.training": {
+  "en": "b6fe7f5e7917",
+  "mr": "2e01bbef78b2"
  },
  "src/content/services.ts#categories.clinics.intro": {
   "en": "3978f3104cd5",
@@ -623,6 +2443,10 @@
   "en": "11af7e15bbea",
   "mr": "8b3022665bda"
  },
+ "src/content/services.ts#services.advanced-sonography.when": {
+  "en": "4f9d16cf5495",
+  "mr": "3a18e2a2001d"
+ },
  "src/content/services.ts#services.amniocentesis.about": {
   "en": "afae3942ae9a",
   "mr": "db14b478dd06"
@@ -646,6 +2470,10 @@
  "src/content/services.ts#services.amniocentesis.title": {
   "en": "3a2e3206ff11",
   "mr": "42e38c42d551"
+ },
+ "src/content/services.ts#services.amniocentesis.when": {
+  "en": "6ef1f4d5efce",
+  "mr": "ca384658b231"
  },
  "src/content/services.ts#services.amnioinfusion.about": {
   "en": "553a8f9e70a9",
@@ -671,6 +2499,10 @@
   "en": "c9842cbf78cc",
   "mr": "548ebb4ddfe9"
  },
+ "src/content/services.ts#services.amnioinfusion.when": {
+  "en": "aa865ff21b5a",
+  "mr": "45bcd21d90eb"
+ },
  "src/content/services.ts#services.anomaly-scan.about": {
   "en": "9b5e3b7b6c32",
   "mr": "b9879d5ed604"
@@ -694,6 +2526,10 @@
  "src/content/services.ts#services.anomaly-scan.title": {
   "en": "37c80b95f45d",
   "mr": "d5e5deaa7243"
+ },
+ "src/content/services.ts#services.anomaly-scan.when": {
+  "en": "3e5be29b5d2a",
+  "mr": "895578e27a63"
  },
  "src/content/services.ts#services.chorionic-villus-biopsy.about": {
   "en": "ac77634acd74",
@@ -719,6 +2555,10 @@
   "en": "c88e1758bcc3",
   "mr": "6d9612d242bc"
  },
+ "src/content/services.ts#services.chorionic-villus-biopsy.when": {
+  "en": "f75a63baebb6",
+  "mr": "75291268d202"
+ },
  "src/content/services.ts#services.cordocentesis.about": {
   "en": "c4e666288e08",
   "mr": "7f1eefc9cd08"
@@ -742,6 +2582,10 @@
  "src/content/services.ts#services.cordocentesis.title": {
   "en": "590b1b0538bf",
   "mr": "439948fcfcef"
+ },
+ "src/content/services.ts#services.cordocentesis.when": {
+  "en": "662597fd1dcd",
+  "mr": "e073ac1210c8"
  },
  "src/content/services.ts#services.early-anomaly-scan.about": {
   "en": "d5fe2a1a4e39",
@@ -767,6 +2611,10 @@
   "en": "0173a0102910",
   "mr": "341fd8b36b30"
  },
+ "src/content/services.ts#services.early-anomaly-scan.when": {
+  "en": "580639d04877",
+  "mr": "c33facf08864"
+ },
  "src/content/services.ts#services.fetal-clinic.about": {
   "en": "a06076e279f6",
   "mr": "5b47886ee13f"
@@ -790,6 +2638,10 @@
  "src/content/services.ts#services.fetal-clinic.title": {
   "en": "d64f06cd38ae",
   "mr": "abf9da8ad1d5"
+ },
+ "src/content/services.ts#services.fetal-clinic.when": {
+  "en": "830661b127da",
+  "mr": "4e2cfe324206"
  },
  "src/content/services.ts#services.fetal-doppler.about": {
   "en": "b76b9f938ee8",
@@ -815,6 +2667,10 @@
   "en": "bb91c7c3035d",
   "mr": "3fd08b2097c9"
  },
+ "src/content/services.ts#services.fetal-doppler.when": {
+  "en": "212dc0c9b97e",
+  "mr": "013e6ddf29ee"
+ },
  "src/content/services.ts#services.fetal-echocardiography.about": {
   "en": "d3564dc8923e",
   "mr": "472230777c6c"
@@ -838,6 +2694,10 @@
  "src/content/services.ts#services.fetal-echocardiography.title": {
   "en": "b8ebd2af209c",
   "mr": "99cb27e16a61"
+ },
+ "src/content/services.ts#services.fetal-echocardiography.when": {
+  "en": "b7b6aa144a05",
+  "mr": "a5cb2a1862b3"
  },
  "src/content/services.ts#services.fetal-growth-scan.about": {
   "en": "d7b7aa936768",
@@ -863,6 +2723,10 @@
   "en": "f8539897995f",
   "mr": "67178b8dbfe6"
  },
+ "src/content/services.ts#services.fetal-growth-scan.when": {
+  "en": "9095f73c177b",
+  "mr": "bbf0a8d20c2e"
+ },
  "src/content/services.ts#services.fetal-neurosonography.about": {
   "en": "89c81fe02330",
   "mr": "23a6b314e10b"
@@ -886,6 +2750,10 @@
  "src/content/services.ts#services.fetal-neurosonography.title": {
   "en": "02fd6c29b0ee",
   "mr": "4084f0329366"
+ },
+ "src/content/services.ts#services.fetal-neurosonography.when": {
+  "en": "c61785ee6d8f",
+  "mr": "f2d3e26cf262"
  },
  "src/content/services.ts#services.fetal-reduction.about": {
   "en": "5c66d1464872",
@@ -911,6 +2779,10 @@
   "en": "3727a4a864ea",
   "mr": "601b63b4be3a"
  },
+ "src/content/services.ts#services.fetal-reduction.when": {
+  "en": "297d96976279",
+  "mr": "636ca329d319"
+ },
  "src/content/services.ts#services.genetic-clinic.about": {
   "en": "ec1625d21dbc",
   "mr": "914601c35656"
@@ -934,6 +2806,10 @@
  "src/content/services.ts#services.genetic-clinic.title": {
   "en": "57813c09dc3a",
   "mr": "f61a0c54eb29"
+ },
+ "src/content/services.ts#services.genetic-clinic.when": {
+  "en": "f27375d56efe",
+  "mr": "31d03e3bdf87"
  },
  "src/content/services.ts#services.genetic-sonogram.about": {
   "en": "dd1ad2ef0e50",
@@ -959,6 +2835,10 @@
   "en": "3aac5ed0484e",
   "mr": "93950074940e"
  },
+ "src/content/services.ts#services.genetic-sonogram.when": {
+  "en": "191a6c26bdee",
+  "mr": "c747c0558466"
+ },
  "src/content/services.ts#services.gynaec-scan.about": {
   "en": "a2dbe5e5741e",
   "mr": "d2915a6f5fd4"
@@ -982,6 +2862,10 @@
  "src/content/services.ts#services.gynaec-scan.title": {
   "en": "0bf1a18bd658",
   "mr": "f7b6de19a744"
+ },
+ "src/content/services.ts#services.gynaec-scan.when": {
+  "en": "2930b8862a60",
+  "mr": "c72c8031f727"
  },
  "src/content/services.ts#services.intrauterine-blood-transfusion.about": {
   "en": "f369e0e550f6",
@@ -1007,6 +2891,10 @@
   "en": "965627f28116",
   "mr": "9081100ebddf"
  },
+ "src/content/services.ts#services.intrauterine-blood-transfusion.when": {
+  "en": "a0d8456fa6c6",
+  "mr": "1174e188c406"
+ },
  "src/content/services.ts#services.nt-scan-dual-marker.about": {
   "en": "d20aefb2ed62",
   "mr": "ad99d22dfe42"
@@ -1030,6 +2918,10 @@
  "src/content/services.ts#services.nt-scan-dual-marker.title": {
   "en": "9f2db54f661e",
   "mr": "6252faa461fd"
+ },
+ "src/content/services.ts#services.nt-scan-dual-marker.when": {
+  "en": "5fbe8dcdb5f7",
+  "mr": "8896a16436c6"
  },
  "src/content/services.ts#services.paediatric-clinic.about": {
   "en": "c94a14c3ff60",
@@ -1055,6 +2947,10 @@
   "en": "f625dc20df89",
   "mr": "0553a1186712"
  },
+ "src/content/services.ts#services.paediatric-clinic.when": {
+  "en": "b94c5fec71a5",
+  "mr": "39c9b8e38827"
+ },
  "src/content/services.ts#services.preeclampsia-preterm-screening.about": {
   "en": "6f31f1d71dd9",
   "mr": "c3c5a738bc1a"
@@ -1078,6 +2974,10 @@
  "src/content/services.ts#services.preeclampsia-preterm-screening.title": {
   "en": "2955181cff94",
   "mr": "9db3893ca071"
+ },
+ "src/content/services.ts#services.preeclampsia-preterm-screening.when": {
+  "en": "7d380010cb42",
+  "mr": "fafdb05ecd8e"
  },
  "src/content/services.ts#services.twin-clinic.about": {
   "en": "811ac393164a",
@@ -1103,9 +3003,17 @@
   "en": "bb0e30a91a4d",
   "mr": "5114c64199a4"
  },
+ "src/content/services.ts#services.twin-clinic.when": {
+  "en": "259b11181e12",
+  "mr": "4bc54437da3a"
+ },
  "src/content/site.ts#site.address": {
   "en": "87e9feb18292",
   "mr": "5b1f56488796"
+ },
+ "src/content/site.ts#site.hours": {
+  "en": "dc53df136c4c",
+  "mr": "9342ae228d3a"
  },
  "src/content/site.ts#site.name": {
   "en": "8f5a85b602fe",
@@ -1159,6 +3067,10 @@
   "en": "b336fc558722",
   "mr": "13a35c33e53e"
  },
+ "src/content/ui.ts#ui.aiNotice": {
+  "en": "6f6b065aebd5",
+  "mr": "5cd29c676306"
+ },
  "src/content/ui.ts#ui.close": {
   "en": "bbfa773e5a63",
   "mr": "476349261622"
@@ -1170,6 +3082,10 @@
  "src/content/ui.ts#ui.emergency": {
   "en": "b15ec92ce1a2",
   "mr": "d9fe502fe624"
+ },
+ "src/content/ui.ts#ui.follow": {
+  "en": "7e89cf439cfd",
+  "mr": "79039d3bc318"
  },
  "src/content/ui.ts#ui.labels.address": {
   "en": "d70f93df5e8f",
@@ -1243,9 +3159,17 @@
   "en": "03688ba6aa34",
   "mr": "dc222f9df81d"
  },
+ "src/content/ui.ts#ui.nav.genetics": {
+  "en": "6c13b35cf42d",
+  "mr": "3920c77c3ce5"
+ },
  "src/content/ui.ts#ui.nav.home": {
   "en": "70f8bb9a8a53",
   "mr": "11a291484e92"
+ },
+ "src/content/ui.ts#ui.nav.library": {
+  "en": "b5d5fa19baa6",
+  "mr": "112073956632"
  },
  "src/content/ui.ts#ui.nav.privacy": {
   "en": "cf01481f626d",
@@ -1254,6 +3178,10 @@
  "src/content/ui.ts#ui.nav.services": {
   "en": "5cbd58404686",
   "mr": "32a7f76e2140"
+ },
+ "src/content/ui.ts#ui.nav.terms": {
+  "en": "a55a275aa676",
+  "mr": "8fc31390ca01"
  },
  "src/content/ui.ts#ui.nav.timeline": {
   "en": "33cc320f962e",
@@ -1266,6 +3194,14 @@
  "src/content/ui.ts#ui.notice.title": {
   "en": "c2472fdbb3f8",
   "mr": "9e8f6b19fc96"
+ },
+ "src/content/ui.ts#ui.reviewPending": {
+  "en": "225c8125daa3",
+  "mr": "9a85fdb7b643"
+ },
+ "src/content/ui.ts#ui.reviewed": {
+  "en": "7c6f73313bcc",
+  "mr": "3c928cdcd2b2"
  },
  "src/content/ui.ts#ui.rights": {
   "en": "3639ec0f50b0",

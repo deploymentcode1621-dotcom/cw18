@@ -6,6 +6,8 @@ import { CtaBand } from "@/components/ui/CtaBand";
 import { Icon } from "@/components/ui/Icon";
 import { PageHeader } from "@/components/ui/PageHeader";
 import { serviceDetail as copy, servicesPage } from "@/content/pages";
+import { serviceExtra } from "@/content/sections";
+import { processSteps } from "@/content/process";
 import { byCategory, getService, services } from "@/content/services";
 import { ui } from "@/content/ui";
 import { localePath, num, t, type L } from "@/i18n/config";
@@ -35,6 +37,10 @@ export default async function ServicePage({ params }: Props) {
   const title = t(service.title, locale);
   const related = byCategory(service.category).filter((s) => s.slug !== service.slug).slice(0, 4);
 
+  const sameWeeks = service.weeks
+    ? services.filter((s) => s.slug !== service.slug && s.weeks && s.weeks[0] <= service.weeks![1] && s.weeks[1] >= service.weeks![0]).slice(0, 4)
+    : [];
+
   return (
     <>
       <JsonLd data={{
@@ -52,6 +58,10 @@ export default async function ServicePage({ params }: Props) {
           <section>
             <h2 className="text-3xl font-semibold">{t(copy.about, locale)}</h2>
             <p className="mt-4 max-w-3xl text-lg text-ink/80">{t(service.about, locale)}</p>
+          </section>
+          <section className="rounded-3xl bg-ink p-6 text-white sm:p-8">
+            <h2 className="text-2xl font-semibold">{t(copy.when, locale)}</h2>
+            <p className="mt-3 text-lg text-white/85">{t(service.when, locale)}</p>
           </section>
           {service.weeks && (
             <section className="card p-6 sm:p-8">
@@ -71,6 +81,44 @@ export default async function ServicePage({ params }: Props) {
               ))}
             </ul>
           </section>
+          <section>
+            <h2 className="text-3xl font-semibold">{t(copy.process, locale)}</h2>
+            <ol className="mt-5 grid gap-4 sm:grid-cols-2">
+              {processSteps[service.category].map((step, i) => (
+                <li key={step.title.en} className="card p-6">
+                  <span aria-hidden="true" className="grid size-10 place-items-center rounded-full bg-teal font-bold text-white">{num(i + 1, locale)}</span>
+                  <h3 className="mt-4 text-xl font-semibold">{t(step.title, locale)}</h3>
+                  <p className="mt-2 text-sm text-ink/75">{t(step.body, locale)}</p>
+                </li>
+              ))}
+            </ol>
+          </section>
+          <section className="rounded-3xl bg-lilac p-6 sm:p-8">
+            <h2 className="text-3xl font-semibold">{t(serviceExtra.askTitle, locale)}</h2>
+            <ul className="mt-5 grid gap-3 sm:grid-cols-2">
+              {serviceExtra.ask[service.category].map((q, i) => (
+                <li key={q.en} className="flex gap-4 rounded-2xl bg-white p-4">
+                  <span aria-hidden="true" className="grid size-8 shrink-0 place-items-center rounded-full bg-plum font-bold text-white">{num(i + 1, locale)}</span>
+                  <span className="font-semibold">{t(q, locale)}</span>
+                </li>
+              ))}
+            </ul>
+          </section>
+          {sameWeeks.length > 0 && (
+            <section>
+              <h2 className="text-3xl font-semibold">{t(serviceExtra.sameWeeksTitle, locale)}</h2>
+              <ul className="mt-5 grid gap-3 sm:grid-cols-2">
+                {sameWeeks.map((s) => (
+                  <li key={s.slug}>
+                    <Link href={localePath(locale, `/services/${s.slug}`)} className="card flex h-full flex-col gap-3 p-5 transition hover:border-rose/40 hover:shadow-lg">
+                      <span className="font-display text-xl font-semibold">{t(s.title, locale)}</span>
+                      <WeekBar locale={locale} weeks={s.weeks!} />
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </section>
+          )}
           <p className="rounded-2xl border-l-4 border-rose bg-white p-5 text-sm">{t(ui.emergency, locale)}</p>
         </div>
         <aside className="space-y-5 lg:sticky lg:top-28 lg:self-start">

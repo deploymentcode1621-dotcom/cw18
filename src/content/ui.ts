@@ -6,6 +6,9 @@ export const ui = {
   nav: {
     home: { en: "Home", mr: "मुख्यपृष्ठ" },
     services: { en: "Services", mr: "सेवा" },
+    genetics: { en: "Genetics", mr: "जनुकशास्त्र" },
+    library: { en: "Health Library", mr: "आरोग्य माहिती" },
+    terms: { en: "Terms", mr: "अटी व शर्ती" },
     timeline: { en: "Pregnancy Timeline", mr: "गर्भावस्था वेळापत्रक" },
     doctors: { en: "Doctors", mr: "डॉक्टर" },
     about: { en: "About", mr: "आमच्याविषयी" },
@@ -48,6 +51,10 @@ export const ui = {
       mr: "गर्भलिंग निदान व प्रसूतिपूर्व निदान तंत्र (लिंग निवडीस प्रतिबंध) अधिनियम, १९९४ अंतर्गत गर्भाचे लिंग सांगणे प्रतिबंधित असून तो दंडनीय गुन्हा आहे.",
     },
   },
+  follow: { en: "Social media", mr: "सोशल मीडिया" },
+  aiNotice: { en: "Website text and translation were prepared with AI assistance.", mr: "संकेतस्थळावरील मजकूर व भाषांतर एआयच्या साहाय्याने तयार केले आहे." },
+  reviewed: { en: "Medically reviewed by {by} on {date}.", mr: "वैद्यकीय पडताळणी: {by}, दिनांक {date}." },
+  reviewPending: { en: "Medical review by the centre's doctors is pending.", mr: "केंद्राच्या डॉक्टरांकडून वैद्यकीय पडताळणी बाकी आहे." },
   disclaimer: {
     en: "Information on this website is for general education only. It is not medical advice and does not replace consultation with a qualified doctor. Results differ from person to person.",
     mr: "या संकेतस्थळावरील माहिती केवळ सर्वसाधारण जनजागृतीसाठी आहे. हा वैद्यकीय सल्ला नाही व पात्र डॉक्टरांच्या सल्ल्याला पर्याय नाही. प्रत्येक व्यक्तीत निष्कर्ष वेगळे असू शकतात.",

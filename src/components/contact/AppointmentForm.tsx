@@ -13,6 +13,7 @@ const f = contactPage.form;
 export function AppointmentForm({ locale }: { locale: Locale }) {
   const [error, setError] = useState(false);
   const [sent, setSent] = useState(false);
+  const [sunday, setSunday] = useState(false);
 
   function submit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
@@ -23,13 +24,17 @@ export function AppointmentForm({ locale }: { locale: Locale }) {
     const bad = !/^[6-9]\d{9}$/.test(phone);
     setError(bad);
     setSent(false);
-    if (bad) return;
+    const closed = get("date") !== "" && new Date(`${get("date")}T00:00:00`).getDay() === 0;
+    setSunday(closed);
+    if (bad || closed) return;
 
     const body = [
       `${t(f.name, locale)}: ${get("name")}`,
       `${t(f.phone, locale)}: ${phone}`,
       `${t(f.service, locale)}: ${get("service")}`,
+      `${t(f.mode, locale)}: ${get("mode")}`,
       get("date") && `${t(f.date, locale)}: ${get("date")}`,
+      `${t(f.time, locale)}: ${get("time")}`,
     ].filter(Boolean).join("\n");
 
     window.location.href =
@@ -55,7 +60,20 @@ export function AppointmentForm({ locale }: { locale: Locale }) {
             {services.map((s) => <option key={s.slug}>{t(s.title, locale)}</option>)}
           </select>
         </label>
-        <label className="font-bold">{t(f.date, locale)}<input className="field font-normal" name="date" type="date" /></label>
+        <label className="font-bold">{t(f.date, locale)}<input className="field font-normal" name="date" type="date" aria-invalid={sunday} />
+          {sunday && <span role="alert" className="mt-1 block text-sm text-rose">{t(f.sunday, locale)}</span>}
+        </label>
+        <label className="font-bold">{t(f.time, locale)}
+          <select className="field font-normal" name="time">
+            <option>{t(f.anyTime, locale)}</option>
+            {f.slots.map((s) => <option key={s.id}>{t(s.label, locale)}</option>)}
+          </select>
+        </label>
+        <label className="font-bold">{t(f.mode, locale)}
+          <select className="field font-normal" name="mode">
+            {f.modes.map((m) => <option key={m.id}>{t(m.label, locale)}</option>)}
+          </select>
+        </label>
       </div>
       <div className="mt-7 flex flex-wrap gap-3">
         <button type="submit" value="email" className="btn btn-primary">{t(f.send, locale)}</button>

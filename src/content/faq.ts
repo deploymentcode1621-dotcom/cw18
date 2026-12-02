@@ -25,4 +25,28 @@ export const faqs: { q: L; a: L }[] = [
     q: { en: "Will you tell the sex of the baby?", mr: "बाळाचे लिंग सांगाल का?" },
     a: { en: "No. Sex determination and disclosure are prohibited by law and are never done here.", mr: "नाही. गर्भलिंग निदान व ते सांगणे कायद्याने प्रतिबंधित आहे आणि येथे कधीही केले जात नाही." },
   },
+  {
+    q: { en: "What are the centre's timings?", mr: "केंद्राची वेळ काय आहे?" },
+    a: { en: "Monday to Saturday, 10:00 AM to 6:00 PM. The centre is closed on Sunday.", mr: "सोमवार ते शनिवार, सकाळी १०:०० ते सायं. ६:००. रविवारी केंद्र बंद असते." },
+  },
+  {
+    q: { en: "Can I consult online for genetic counselling?", mr: "जनुकीय समुपदेशन ऑनलाइन घेता येते का?" },
+    a: { en: "Online genetic counselling can be arranged. Scans and procedures need a visit.", mr: "ऑनलाइन जनुकीय समुपदेशन ठरवता येते. स्कॅन व प्रक्रियांसाठी प्रत्यक्ष भेट आवश्यक आहे." },
+  },
+  {
+    q: { en: "Is ultrasound used throughout pregnancy?", mr: "गर्भावस्थेत सोनोग्राफी वारंवार केली जाते का?" },
+    a: { en: "Scans are done at particular stages for particular questions. Your doctor advises how many you need.", mr: "विशिष्ट टप्प्यांवर विशिष्ट माहितीसाठी स्कॅन केले जातात. किती स्कॅन हवेत हे डॉक्टर सांगतात." },
+  },
+  {
+    q: { en: "What is the difference between screening and diagnosis?", mr: "स्क्रीनिंग व निदान यात काय फरक आहे?" },
+    a: { en: "Screening estimates how likely a condition is. A diagnostic test checks whether the tested condition is present.", mr: "स्क्रीनिंगमध्ये विकाराची शक्यता वर्तवली जाते. निदान तपासणीत तो विकार आहे का हे तपासले जाते." },
+  },
+  {
+    q: { en: "When should a twin pregnancy be assessed?", mr: "जुळ्या गर्भावस्थेची तपासणी केव्हा करावी?" },
+    a: { en: "As early as possible, because the arrangement of the placenta and sacs is clearest early in pregnancy.", mr: "शक्य तितक्या लवकर; कारण वार व पिशव्यांची रचना सुरुवातीला सर्वाधिक स्पष्ट दिसते." },
+  },
+  {
+    q: { en: "Which documents should I carry?", mr: "कोणती कागदपत्रे आणावीत?" },
+    a: { en: "The referral note, earlier scan and blood reports, and photo identity proof.", mr: "डॉक्टरांची चिठ्ठी, आधीचे सोनोग्राफी व रक्त अहवाल आणि फोटो ओळखपत्र." },
+  },
 ];

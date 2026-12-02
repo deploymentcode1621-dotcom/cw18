@@ -1,0 +1,8 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 10, "column": 0}, "map": {"version":3,"sources":["file:///home/palak/Code%20Projects/cw18/src/app/[locale]/[...rest]/page.tsx"],"sourcesContent":["import { notFound } from \"next/navigation\";\n\n/** Sends unknown addresses to the localised 404 page. */\nexport default function CatchAll() {\n  notFound();\n}\n"],"names":["CatchAll"],"mappings":";;;;AAAA;AAAA;;AAGe,SAASA;IACtB,IAAA,iMAAQ;AACV"}},
+    {"offset": {"line": 31, "column": 0}, "map": {"version":3,"sources":["file:///home/palak/Code%20Projects/cw18/src/app/apple-icon.png.mjs%20(structured%20image%20object)"],"sourcesContent":["import src from \"IMAGE\";\nexport default { src, width: 180, height: 180 }\n"],"names":["src","width","height"],"mappings":";;;;AAAA;;uCACe;IAAEA,KAAAA,gJAAG;IAAEC,OAAO;IAAKC,QAAQ;AAAI"}},
+    {"offset": {"line": 49, "column": 0}, "map": {"version":3,"sources":["file:///home/palak/Code%20Projects/cw18/src/app/icon.png.mjs%20(structured%20image%20object)"],"sourcesContent":["import src from \"IMAGE\";\nexport default { src, width: 64, height: 64 }\n"],"names":["src","width","height"],"mappings":";;;;AAAA;;uCACe;IAAEA,KAAAA,uIAAG;IAAEC,OAAO;IAAIC,QAAQ;AAAG"}}]
+}

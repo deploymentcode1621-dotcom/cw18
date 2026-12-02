@@ -4,7 +4,8 @@
   "private": true,
   "scripts": {
     "dev": "npm run i18n:check && next dev",
-    "build": "npm run i18n:check && next build",
+    "build": "npm run i18n:check && npm run nmc:check && next build",
+    "nmc:check": "node scripts/check-nmc.mjs",
     "start": "next start",
     "typecheck": "tsc --noEmit",
     "i18n:check": "node scripts/check-translations.mjs",

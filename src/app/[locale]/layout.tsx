@@ -4,7 +4,7 @@ import { notFound } from "next/navigation";
 import type { ReactNode } from "react";
 import { Footer } from "@/components/layout/Footer";
 import { Header } from "@/components/layout/Header";
-import { MobileBar } from "@/components/layout/MobileBar";
+import { FloatingActions } from "@/components/layout/FloatingActions";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { site } from "@/content/site";
 import { ui } from "@/content/ui";
@@ -45,7 +45,7 @@ export default async function LocaleLayout({ children, params }: Props) {
         <Header locale={locale} />
         <main id="main">{children}</main>
         <Footer locale={locale} />
-        <MobileBar locale={locale} />
+        <FloatingActions locale={locale} />
       </body>
     </html>
   );

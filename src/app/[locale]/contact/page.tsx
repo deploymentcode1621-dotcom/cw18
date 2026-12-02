@@ -1,3 +1,7 @@
+import { VisitPlanner } from "@/components/home/VisitPlanner";
+import { QaList } from "@/components/ui/QaList";
+import { doctorsExtra } from "@/content/sections";
+import { contactExtra } from "@/content/sections";
 import { AppointmentForm } from "@/components/contact/AppointmentForm";
 import { Icon, type IconName } from "@/components/ui/Icon";
 import { PageHeader } from "@/components/ui/PageHeader";
@@ -26,7 +30,6 @@ function Tile({ icon, label, tone, children }: { icon: IconName; label: string; 
 export default async function ContactPage({ params }: LocaleParams) {
   const locale = await getLocale(params);
   const title = t(page.title, locale);
-  const query = encodeURIComponent(site.mapQuery);
   return (
     <>
       <PageHeader locale={locale} title={title} intro={t(page.intro, locale)} crumbs={[{ name: title, path: "/contact" }]} />
@@ -48,12 +51,17 @@ export default async function ContactPage({ params }: LocaleParams) {
         <div className="mt-10 grid gap-6 lg:grid-cols-2">
           <div id="appointment"><AppointmentForm locale={locale} /></div>
           <div className="card flex min-h-96 flex-col overflow-hidden">
-            <iframe title={t(page.map, locale)} src={`https://maps.google.com/maps?q=${query}&hl=${locale}&z=15&output=embed`} className="w-full grow border-0" loading="lazy" referrerPolicy="no-referrer-when-downgrade" />
-            <a className="btn btn-primary m-4" target="_blank" rel="noopener noreferrer" href={`https://www.google.com/maps/search/?api=1&query=${query}`}><Icon name="pin" />{t(ui.actions.directions, locale)}</a>
+            <iframe title={t(page.map, locale)} src={site.mapEmbed} className="w-full grow border-0" loading="lazy" referrerPolicy="no-referrer-when-downgrade" />
+            <a className="btn btn-primary m-4" target="_blank" rel="noopener noreferrer" href={site.mapLink}><Icon name="pin" />{t(ui.actions.directions, locale)}</a>
           </div>
         </div>
         <p className="mt-8 rounded-2xl border-l-4 border-rose bg-white p-5 text-sm font-semibold">{t(ui.emergency, locale)}</p>
       </div>
+      <VisitPlanner locale={locale} />
+      <section className="shell grid gap-8 pb-20 lg:grid-cols-[1fr_1.6fr]">
+        <h2 className="h2">{t(contactExtra.faqTitle, locale)}</h2>
+        <QaList locale={locale} items={doctorsExtra.questions} />
+      </section>
     </>
   );
 }

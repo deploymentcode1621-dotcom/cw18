@@ -1,4 +1,8 @@
-import { DoctorCards } from "@/components/home/DoctorCards";
+import { DoctorSpotlight } from "@/components/home/DoctorSpotlight";
+import { FindUs } from "@/components/home/FindUs";
+import { QaList } from "@/components/ui/QaList";
+import { doctorsExtra as extra } from "@/content/sections";
+import { num } from "@/i18n/config";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { CtaBand } from "@/components/ui/CtaBand";
 import { PageHeader } from "@/components/ui/PageHeader";
@@ -19,7 +23,27 @@ export default async function DoctorsPage({ params }: LocaleParams) {
     <>
       <JsonLd data={doctorSchema(locale)} />
       <PageHeader locale={locale} title={title} intro={t(page.intro, locale)} crumbs={[{ name: title, path: "/doctors" }]} />
-      <div className="shell py-12"><DoctorCards locale={locale} detailed /></div>
+      <DoctorSpotlight locale={locale} linkToProfiles={false} />
+      <section className="bg-lilac py-16">
+        <div className="shell">
+          <h2 className="h2 max-w-3xl">{t(extra.togetherTitle, locale)}</h2>
+          <p className="mt-3 max-w-2xl text-lg text-ink/70">{t(extra.togetherBody, locale)}</p>
+          <ol className="mt-10 grid gap-4 md:grid-cols-3">
+            {extra.steps.map((s, i) => (
+              <li key={s.title.en} className="reveal relative rounded-3xl bg-white p-7">
+                <span aria-hidden="true" className="font-display text-6xl font-bold text-plum/20">{num(i + 1, locale)}</span>
+                <h3 className="mt-2 text-2xl font-semibold">{t(s.title, locale)}</h3>
+                <p className="mt-3 text-ink/75">{t(s.body, locale)}</p>
+              </li>
+            ))}
+          </ol>
+        </div>
+      </section>
+      <section className="shell grid gap-8 py-16 lg:grid-cols-[1fr_1.6fr]">
+        <h2 className="h2">{t(extra.questionsTitle, locale)}</h2>
+        <QaList locale={locale} items={extra.questions} />
+      </section>
+      <FindUs locale={locale} />
       <CtaBand locale={locale} />
     </>
   );

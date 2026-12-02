@@ -1,0 +1,9 @@
+{
+  "/[locale]/[...rest]/page": "app/[locale]/[...rest]/page.js",
+  "/[locale]/about/page": "app/[locale]/about/page.js",
+  "/[locale]/doctors/page": "app/[locale]/doctors/page.js",
+  "/[locale]/page": "app/[locale]/page.js",
+  "/[locale]/pregnancy-timeline/page": "app/[locale]/pregnancy-timeline/page.js",
+  "/[locale]/services/page": "app/[locale]/services/page.js",
+  "/manifest.webmanifest/route": "app/manifest.webmanifest/route.js"
+}

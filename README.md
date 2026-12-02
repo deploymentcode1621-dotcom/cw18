@@ -24,7 +24,9 @@ src/
       page.tsx                 Home
       services/                Directory + one page per service ([slug])
       pregnancy-timeline/      40-week chart and week selector
-      doctors/ about/ contact/ faq/ privacy/
+      genetics/                Genetic conditions and counselling
+      health-library/          Articles ([slug])
+      doctors/ about/ contact/ faq/ privacy/ terms/
       layout.tsx  not-found.tsx
     sitemap.ts  robots.ts  manifest.ts  globals.css  icon.png
   components/   layout/ home/ services/ timeline/ contact/ seo/ ui/
@@ -32,6 +34,7 @@ src/
   i18n/         language settings and helpers
   lib/          SEO metadata and structured data
 scripts/check-translations.mjs
+scripts/check-nmc.mjs          wording check and missing legal details
 translations.lock.json         keep in git
 public/images/                 logo, share image, app icons
 ```
@@ -46,6 +49,9 @@ public/images/                 logo, share image, app icons
 | Page text and SEO titles | `src/content/pages.ts` |
 | Menu, buttons, legal notices | `src/content/ui.ts` |
 | FAQs | `src/content/faq.ts` |
+| Genetics page | `src/content/genetics.ts` |
+| Health library articles | `src/content/articles.ts` |
+| "What usually happens" steps | `src/content/process.ts` |
 
 Phone numbers also appear in the Contact page's SEO description in `pages.ts`.
 
@@ -78,19 +84,47 @@ sitemap, robots.txt, Open Graph image, web manifest, and structured data
 After going live: add the domain to Google Search Console, submit `/sitemap.xml`,
 and make the Google Business Profile name, address and phone match the site.
 
+## NMC notice (06 Oct 2026, ref R-13014/01/2024-Ethics)
+
+| Rule (clause) | How this site handles it |
+|---|---|
+| Names, qualifications, registration number (3.2, 9.1) | Fields provided; **numbers still to be filled** |
+| No personal achievements, success rates, patient numbers (8.1 iii) | None included |
+| No outcome stories or before/after (8.1 v) | Removed |
+| No testimonials or reviews (3.2, 8.1 ii) | No videos or review widget |
+| No superiority or "first" claims (8.1 iii, ix; 8.3) | Removed; `npm run nmc:check` looks for common phrases |
+| No patient images (6, 7.4) | No patient photos or gallery |
+| No promotional doctor photos (9.2) | Initials shown instead |
+| Education must not solicit (5.1) | Library pages have no appointment banner or mobile booking bar; the site header and footer remain |
+| AI disclosure (7.2) | Footer states text and translation were AI-assisted |
+
+The wording check is a basic safeguard, not a legal review. Also review the centre's
+Facebook, Instagram and YouTube content, which the footer links to, against the same rules.
+
+## Replacing the old website
+
+`next.config.ts` redirects the previous addresses (`/about`, `/services/...`, `/blogs/...`,
+`/booking`, `/privacypolicy`, `/terms&conditions`) to the new pages.
+The old site loads Google Tag Manager; this one has no analytics or tracking.
+
 ## Confirm with the centre before launch
 
-- [ ] Clinic timings
-- [ ] Medical council registration numbers of both doctors
-- [ ] PC-PNDT registration number
-- [ ] WhatsApp number (if any)
-- [ ] Doctor names, qualifications and spellings in English and Marathi
-- [ ] Medical text, week windows and FAQs reviewed and approved by the doctors
+- [ ] Both doctors' medical council registration numbers (`doctors.ts`)
+- [ ] PC-PNDT registration number (`site.ts`)
+- [ ] Medical review of all text, then fill `review` in `site.ts`
+- [ ] Qualifications are recognised ones; check how the diploma and FMF / ICOG / UKSH certificates may be shown
+- [ ] Hospital name spelling "Jehangir Hospital, Pune" (old site: "Jangire")
+- [ ] Dr. Pramod's graduation degree title (old site gives only the college)
+- [ ] Week windows: genetic sonogram set to 18–22 (old site); CVS shown as 11–14 (old blog says 10–13)
+- [ ] Online counselling is still offered; timings are current
+- [ ] The privacy and terms text matches how the centre actually handles data
 - [ ] Marathi proofread by a native reader
-- [ ] Original logo file (the current one is cut from a photo and is soft)
-- [ ] Map pin points to the correct building
-- [ ] Legal/ethics review: PC-PNDT Act, and the NMC notice dated 06 Oct 2026
+- [ ] Original logo file (current layers are cut from a photo)
 
-Spelling changes from the printed folder: "High Risk Pregnacy" → "High-Risk Pregnancy",
-"Chorion Villous Biopsy" → "Chorionic Villus Biopsy",
-"Dr. Toshniwal Pramod" → "Dr. Pramod Toshniwal".
+## Added in the latest update
+
+- **Doctor photos**: save the photos as `public/images/doctors/dr-padmavati.jpg` and `public/images/doctors/dr-pramod.jpg` (see the README.txt in that folder). Until then the initials are shown.
+- **WhatsApp button**: uses `site.whatsapp` in `src/content/site.ts`; if that is empty, the first phone number (74986 11324) is used. Confirm this is the centre's WhatsApp number.
+- **Floating buttons** (WhatsApp, call, map) are hidden on Health Library pages, which carry no contact prompts under the NMC guidelines.
+- **Footer credit**: Designed and developed by CodeWinX IT Solution, linked to https://codewinxitsolution.com (edit `DEV_URL` in `src/components/layout/Footer.tsx`).
+- New home sections: care pathway, tests explained (flip cards), visit planner, doctor profiles, find-us with live timings. New texts live in `src/content/sections.ts`.

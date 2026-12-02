@@ -17,6 +17,14 @@ export const clinicSchema = (locale: Locale) => ({
   logo: `${site.url}/images/logo.png`,
   image: `${site.url}/images/og.png`,
   email: site.email,
+  foundingDate: String(site.established),
+  hasMap: site.mapLink,
+  sameAs: site.social.map((s) => s.url),
+  openingHoursSpecification: {
+    "@type": "OpeningHoursSpecification",
+    dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+    ...site.openingHours,
+  },
   telephone: site.phones.map((p) => p.tel),
   address: {
     "@type": "PostalAddress",

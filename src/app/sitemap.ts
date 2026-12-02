@@ -1,12 +1,13 @@
 import type { MetadataRoute } from "next";
+import { articles } from "@/content/articles";
 import { services } from "@/content/services";
 import { locales } from "@/i18n/config";
 import { absolute } from "@/lib/seo";
 
-const pages = ["", "/services", "/pregnancy-timeline", "/doctors", "/about", "/faq", "/contact", "/privacy"];
+const pages = ["", "/services", "/pregnancy-timeline", "/doctors", "/about", "/faq", "/contact", "/privacy", "/terms", "/genetics", "/health-library"];
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const paths = [...pages, ...services.map((s) => `/services/${s.slug}`)];
+  const paths = [...pages, ...services.map((s) => `/services/${s.slug}`), ...articles.map((a) => `/health-library/${a.slug}`)];
   return paths.flatMap((path) =>
     locales.map((locale) => ({
       url: absolute(locale, path),

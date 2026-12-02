@@ -1,3 +1,5 @@
+import { CarePathway } from "@/components/home/CarePathway";
+import { VisitPlanner } from "@/components/home/VisitPlanner";
 import { ServiceDirectory } from "@/components/services/ServiceDirectory";
 import { CtaBand } from "@/components/ui/CtaBand";
 import { PageHeader } from "@/components/ui/PageHeader";
@@ -20,6 +22,8 @@ export default async function ServicesPage({ params }: LocaleParams) {
         <h2 className="sr-only">{title}</h2>
         <ServiceDirectory locale={locale} />
       </section>
+      <CarePathway locale={locale} tinted />
+      <VisitPlanner locale={locale} />
       <CtaBand locale={locale} />
     </>
   );

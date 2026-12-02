@@ -38,6 +38,8 @@ export type Service = {
   summary: L;
   about: L;
   points: L[];
+  /** When a doctor may advise it. */
+  when: L;
   /** Usual pregnancy-week window [from, to]. General guidance; the doctor decides actual timing. */
   weeks?: [number, number];
 };
@@ -55,6 +57,7 @@ export const services: Service[] = [
       en: "Advanced ultrasound uses sound waves to study the pregnancy in detail. 3D and 4D modes add surface and moving views, while colour mode shows blood flow.",
       mr: "प्रगत सोनोग्राफीमध्ये ध्वनिलहरींच्या साहाय्याने गर्भावस्थेचा सविस्तर अभ्यास केला जातो. ३डी व ४डी पद्धतीने पृष्ठभाग व हालचालींची दृश्ये दिसतात, तर कलर पद्धतीने रक्तप्रवाह समजतो.",
     },
+    when: { en: "When your doctor needs more detail than a routine scan gives.", mr: "नियमित स्कॅनपेक्षा अधिक सविस्तर माहिती डॉक्टरांना आवश्यक असल्यास." },
     points: [
       { en: "Used when a closer look at a particular structure is needed", mr: "एखाद्या विशिष्ट अवयवाचे अधिक बारकाईने निरीक्षण आवश्यक असल्यास उपयोगी" },
       { en: "Colour imaging shows the direction of blood flow", mr: "कलर इमेजिंगमुळे रक्तप्रवाहाची दिशा समजते" },
@@ -73,6 +76,7 @@ export const services: Service[] = [
       en: "The nuchal translucency (NT) scan measures a fluid space behind the baby's neck. Together with the dual marker blood test and the mother's age, it estimates the chance of certain chromosomal conditions.",
       mr: "एनटी (न्युकल ट्रान्सल्युसन्सी) स्कॅनमध्ये बाळाच्या मानेमागील द्रवाच्या जागेचे मोजमाप केले जाते. ड्युअल मार्कर रक्त तपासणी व आईचे वय यांच्यासह काही गुणसूत्रीय विकारांची शक्यता वर्तवली जाते.",
     },
+    when: { en: "Offered in the first trimester to pregnant women who wish to have screening after counselling.", mr: "समुपदेशनानंतर स्क्रीनिंग करू इच्छिणाऱ्या गर्भवतींसाठी पहिल्या तिमाहीत उपलब्ध." },
     points: [
       { en: "This is a screening test; it estimates risk and does not confirm a diagnosis", mr: "ही स्क्रीनिंग तपासणी आहे; यातून जोखमीचा अंदाज येतो, निदान निश्चित होत नाही" },
       { en: "Usually done between 11 weeks and 13 weeks 6 days", mr: "साधारणपणे ११ आठवडे ते १३ आठवडे ६ दिवस या काळात केली जाते" },
@@ -92,12 +96,13 @@ export const services: Service[] = [
       en: "A genetic sonogram looks for specific signs on ultrasound that can change the estimated chance of chromosomal conditions. Findings are read together with earlier screening results.",
       mr: "जेनेटिक सोनोग्राममध्ये गुणसूत्रीय विकारांच्या अंदाजित शक्यतेत बदल करू शकणाऱ्या विशिष्ट खुणा पाहिल्या जातात. निष्कर्ष आधीच्या स्क्रीनिंग अहवालांसह विचारात घेतले जातात.",
     },
+    when: { en: "Advanced maternal age, a higher-risk blood test or NIPT result, or a family history of genetic conditions.", mr: "आईचे वय जास्त असणे, रक्त तपासणी किंवा एनआयपीटीमध्ये जास्त जोखीम, किंवा कुटुंबात जनुकीय विकारांचा इतिहास." },
     points: [
       { en: "Helps refine a risk estimate", mr: "जोखमीचा अंदाज अधिक नेमका करण्यास मदत" },
       { en: "Cannot by itself confirm or rule out a genetic condition", mr: "केवळ या तपासणीने जनुकीय विकार निश्चित करता किंवा नाकारता येत नाही" },
       { en: "Genetic counselling is advised where needed", mr: "गरज असल्यास जनुकीय समुपदेशनाचा सल्ला दिला जातो" },
     ],
-    weeks: [15, 20],
+    weeks: [18, 22],
   },
   {
     slug: "early-anomaly-scan",
@@ -111,6 +116,7 @@ export const services: Service[] = [
       en: "This scan reviews the baby's developing organs earlier than the routine anomaly scan. It is often advised when there is a previous history or a screening finding.",
       mr: "या स्कॅनमध्ये नियमित अ‍ॅनोमली स्कॅनपेक्षा लवकर बाळाच्या विकसित होणाऱ्या अवयवांची पाहणी केली जाते. पूर्वइतिहास किंवा स्क्रीनिंगमधील निष्कर्ष असल्यास याचा सल्ला दिला जातो.",
     },
+    when: { en: "A previous baby with a structural condition, a raised NT measurement, or diabetes before pregnancy.", mr: "आधीच्या बाळाला रचनात्मक विकार, एनटी माप वाढलेले, किंवा गर्भावस्थेपूर्वीचा मधुमेह." },
     points: [
       { en: "Early review of major structures", mr: "मुख्य अवयवरचनेची प्राथमिक पाहणी" },
       { en: "Does not replace the later anomaly scan", mr: "नंतरच्या अ‍ॅनोमली स्कॅनला हा पर्याय नाही" },
@@ -130,6 +136,7 @@ export const services: Service[] = [
       en: "The anomaly scan systematically examines the baby's head, spine, heart, abdomen and limbs, and also checks the placenta and amniotic fluid.",
       mr: "अ‍ॅनोमली स्कॅनमध्ये बाळाचे डोके, पाठीचा कणा, हृदय, पोट व हातपाय यांची क्रमवार तपासणी होते; तसेच वार (प्लेसेंटा) व गर्भजल तपासले जाते.",
     },
+    when: { en: "Commonly advised for every pregnancy around the middle of the second trimester.", mr: "दुसऱ्या तिमाहीच्या मध्यावर साधारणपणे प्रत्येक गर्भावस्थेत सल्ला दिला जातो." },
     points: [
       { en: "Commonly advised between 18 and 20 weeks", mr: "साधारणपणे १८ ते २० आठवड्यांत सल्ला दिला जातो" },
       { en: "Not every condition can be seen on ultrasound", mr: "प्रत्येक विकार सोनोग्राफीत दिसतोच असे नाही" },
@@ -149,6 +156,7 @@ export const services: Service[] = [
       en: "Fetal echocardiography studies the structure, rhythm and blood flow of the baby's heart in greater detail than a routine scan.",
       mr: "फिटल इकोकार्डिओग्राफीमध्ये नियमित स्कॅनपेक्षा अधिक सविस्तरपणे बाळाच्या हृदयाची रचना, ठोक्यांची लय व रक्तप्रवाह तपासला जातो.",
     },
+    when: { en: "Diabetes in the mother, a family history of heart conditions, IVF pregnancy, or an unclear heart view.", mr: "आईला मधुमेह, कुटुंबात हृदयविकार, आयव्हीएफ गर्भधारणा, किंवा हृदयाचे अस्पष्ट दृश्य." },
     points: [
       { en: "Often advised with diabetes in the mother or a family history of heart conditions", mr: "आईला मधुमेह किंवा कुटुंबात हृदयविकाराचा इतिहास असल्यास अनेकदा सल्ला दिला जातो" },
       { en: "Advised when an earlier scan needs a closer cardiac review", mr: "आधीच्या स्कॅननंतर हृदयाची अधिक तपासणी आवश्यक असल्यास" },
@@ -168,6 +176,7 @@ export const services: Service[] = [
       en: "Neurosonography examines the developing brain and spine using additional views. It is usually advised when a routine scan or history suggests the need.",
       mr: "न्यूरोसोनोग्राफीमध्ये अतिरिक्त दृश्यांच्या साहाय्याने विकसित होणारा मेंदू व पाठीचा कणा तपासला जातो. नियमित स्कॅन किंवा पूर्वइतिहासावरून गरज वाटल्यास सल्ला दिला जातो.",
     },
+    when: { en: "A brain or spine finding on an earlier scan, certain infections, or a relevant family history.", mr: "आधीच्या स्कॅनमध्ये मेंदू किंवा पाठीच्या कण्याबाबत निष्कर्ष, काही संसर्ग, किंवा संबंधित कौटुंबिक इतिहास." },
     points: [
       { en: "Additional planes of the brain are studied", mr: "मेंदूच्या अतिरिक्त छेद-दृश्यांचा अभ्यास" },
       { en: "May be repeated as the brain continues to develop", mr: "मेंदूचा विकास सुरू असल्याने पुन्हा तपासणी लागू शकते" },
@@ -187,6 +196,7 @@ export const services: Service[] = [
       en: "Growth scans measure the baby's head, abdomen and thigh bone to estimate size and follow the growth pattern over time.",
       mr: "ग्रोथ स्कॅनमध्ये बाळाचे डोके, पोट व मांडीचे हाड मोजून आकाराचा अंदाज घेतला जातो आणि काळानुसार वाढीचा आलेख पाहिला जातो.",
     },
+    when: { en: "When the baby measures small or large, or the mother has high blood pressure or diabetes.", mr: "बाळाचे माप कमी किंवा जास्त असल्यास, किंवा आईला उच्च रक्तदाब किंवा मधुमेह असल्यास." },
     points: [
       { en: "Weight shown is an estimate", mr: "दाखवलेले वजन हा अंदाज असतो" },
       { en: "Comparing scans over time is more useful than a single reading", mr: "एका मोजमापापेक्षा कालांतराने केलेली तुलना अधिक उपयुक्त" },
@@ -206,6 +216,7 @@ export const services: Service[] = [
       en: "A Doppler study checks blood flow in selected vessels such as the umbilical artery. It helps the doctor judge how well the baby is being supplied.",
       mr: "डॉप्लर तपासणीत नाळेतील धमनीसारख्या निवडक रक्तवाहिन्यांमधील प्रवाह तपासला जातो. बाळाला पुरवठा कसा होत आहे हे समजण्यास डॉक्टरांना मदत होते.",
     },
+    when: { en: "Suspected growth restriction, high blood pressure, reduced fluid, or some twin pregnancies.", mr: "वाढ खुंटल्याची शंका, उच्च रक्तदाब, गर्भजल कमी असणे, किंवा काही जुळ्या गर्भावस्था." },
     points: [
       { en: "Often combined with a growth scan", mr: "अनेकदा ग्रोथ स्कॅनसोबत केली जाते" },
       { en: "Useful in high blood pressure and restricted growth", mr: "उच्च रक्तदाब व वाढ खुंटल्यास उपयुक्त" },
@@ -225,6 +236,7 @@ export const services: Service[] = [
       en: "Screening may combine history, blood pressure, Doppler readings, blood tests and cervical length measurement to identify pregnancies that need preventive care and closer follow-up.",
       mr: "प्रतिबंधात्मक काळजी व अधिक पाठपुरावा आवश्यक असलेल्या गर्भावस्था ओळखण्यासाठी पूर्वइतिहास, रक्तदाब, डॉप्लर, रक्त तपासण्या व गर्भाशयमुखाच्या लांबीचे मोजमाप एकत्रितपणे पाहिले जाऊ शकते.",
     },
+    when: { en: "A first pregnancy, earlier preeclampsia or preterm birth, high blood pressure, or twins.", mr: "पहिली गर्भावस्था, पूर्वी प्री-एक्लॅम्पशिया किंवा मुदतपूर्व प्रसूती, उच्च रक्तदाब, किंवा जुळे." },
     points: [
       { en: "Preeclampsia screening is usually done at 11–14 weeks", mr: "प्री-एक्लॅम्पशिया स्क्रीनिंग साधारणपणे ११–१४ आठवड्यांत होते" },
       { en: "Cervical length is commonly checked in mid-pregnancy", mr: "गर्भाशयमुखाची लांबी सहसा गर्भावस्थेच्या मध्यावर तपासली जाते" },
@@ -244,6 +256,7 @@ export const services: Service[] = [
       en: "A gynaecological ultrasound examines the uterus and ovaries, for example when there are menstrual complaints or pelvic pain.",
       mr: "स्त्रीरोग सोनोग्राफीमध्ये गर्भाशय व अंडाशय तपासले जातात; उदाहरणार्थ मासिक पाळीच्या तक्रारी किंवा ओटीपोटात दुखत असल्यास.",
     },
+    when: { en: "Irregular or heavy periods, pelvic pain, difficulty conceiving, or a suspected fibroid or cyst.", mr: "अनियमित किंवा जास्त पाळी, ओटीपोटात दुखणे, गर्भधारणेत अडचण, किंवा गाठ अथवा सिस्टची शंका." },
     points: [
       { en: "May be done over the abdomen or internally, as advised", mr: "सल्ल्यानुसार पोटावरून किंवा अंतर्गत पद्धतीने केली जाते" },
       { en: "Preparation instructions are given at booking", mr: "तपासणीपूर्व सूचना वेळ घेताना दिल्या जातात" },
@@ -262,6 +275,7 @@ export const services: Service[] = [
       en: "Under continuous ultrasound guidance, a fine needle is used to collect a small amount of amniotic fluid. The sample is sent for testing advised during counselling.",
       mr: "सतत सोनोग्राफीच्या मार्गदर्शनाखाली बारीक सुईने थोडे गर्भजल घेतले जाते. समुपदेशनात ठरलेल्या तपासण्यांसाठी नमुना पाठवला जातो.",
     },
+    when: { en: "A higher-risk screening result, a known genetic condition in the family, or certain scan findings.", mr: "स्क्रीनिंगमध्ये जास्त जोखीम, कुटुंबातील ज्ञात जनुकीय विकार, किंवा स्कॅनमधील विशिष्ट निष्कर्ष." },
     points: [
       { en: "Generally done from 15–16 weeks onwards", mr: "साधारणपणे १५–१६ आठवड्यांनंतर केली जाते" },
       { en: "Carries a small risk, including miscarriage; this is explained beforehand", mr: "गर्भपातासह थोडी जोखीम असते; ती आधी समजावून सांगितली जाते" },
@@ -281,6 +295,7 @@ export const services: Service[] = [
       en: "CVS collects cells from the placenta under ultrasound guidance. It allows genetic testing earlier in pregnancy than amniocentesis.",
       mr: "सीव्हीएसमध्ये सोनोग्राफीच्या मार्गदर्शनाखाली वारेतील पेशी घेतल्या जातात. यामुळे अ‍ॅम्निओसेन्टेसिसपेक्षा लवकर जनुकीय तपासणी करता येते.",
     },
+    when: { en: "When both parents carry a condition such as thalassaemia, or first-trimester screening shows higher risk.", mr: "दोन्ही पालक थॅलेसेमियासारख्या विकाराचे वाहक असल्यास, किंवा पहिल्या तिमाहीच्या स्क्रीनिंगमध्ये जास्त जोखीम आल्यास." },
     points: [
       { en: "Usually done between about 11 and 14 weeks", mr: "साधारणपणे सुमारे ११ ते १४ आठवड्यांत केली जाते" },
       { en: "Carries a small risk, including miscarriage; this is explained beforehand", mr: "गर्भपातासह थोडी जोखीम असते; ती आधी समजावून सांगितली जाते" },
@@ -300,6 +315,7 @@ export const services: Service[] = [
       en: "Cordocentesis, also called fetal blood sampling, is used in selected situations where a direct blood test of the baby is needed.",
       mr: "कॉर्डोसेन्टेसिस म्हणजेच गर्भाच्या रक्ताचा नमुना घेणे. बाळाच्या रक्ताची थेट तपासणी आवश्यक असलेल्या निवडक परिस्थितींमध्ये ही केली जाते.",
     },
+    when: { en: "Suspected fetal anaemia, or when a rapid blood-based test of the baby is needed.", mr: "गर्भाला रक्तक्षय असल्याची शंका, किंवा बाळाची रक्तावर आधारित जलद तपासणी आवश्यक असल्यास." },
     points: [
       { en: "Generally considered after about 18 weeks", mr: "साधारणपणे सुमारे १८ आठवड्यांनंतर विचार केला जातो" },
       { en: "Used for specific blood-related or genetic questions", mr: "रक्तासंबंधी किंवा जनुकीय विशिष्ट प्रश्नांसाठी उपयोग" },
@@ -319,6 +335,7 @@ export const services: Service[] = [
       en: "Fetal reduction may be discussed in higher-order multiple pregnancies or specific medical situations, to reduce health risks. It is offered only for medical reasons and within applicable law. Sex selection is strictly prohibited.",
       mr: "तीन किंवा अधिक गर्भ असल्यास किंवा विशिष्ट वैद्यकीय परिस्थितीत आरोग्याचे धोके कमी करण्यासाठी फिटल रिडक्शनवर चर्चा होऊ शकते. ही प्रक्रिया केवळ वैद्यकीय कारणांसाठी व लागू कायद्यानुसारच केली जाते. लिंग निवड पूर्णपणे प्रतिबंधित आहे.",
     },
+    when: { en: "Only for medical indications permitted by law, after detailed counselling.", mr: "केवळ कायद्याने परवानगी असलेल्या वैद्यकीय कारणांसाठी, सविस्तर समुपदेशनानंतर." },
     points: [
       { en: "Detailed counselling comes first", mr: "सर्वप्रथम सविस्तर समुपदेशन" },
       { en: "Legal documentation and informed consent are mandatory", mr: "कायदेशीर कागदपत्रे व माहितीपूर्ण संमती अनिवार्य" },
@@ -337,6 +354,7 @@ export const services: Service[] = [
       en: "When the baby is significantly anaemic, for example due to Rh incompatibility, matched blood can be transfused under ultrasound guidance.",
       mr: "बाळाला तीव्र रक्तक्षय असल्यास, उदाहरणार्थ आरएच विसंगतीमुळे, सोनोग्राफीच्या मार्गदर्शनाखाली जुळणारे रक्त दिले जाऊ शकते.",
     },
+    when: { en: "Significant fetal anaemia, for example from Rh disease or certain infections.", mr: "गर्भाचा तीव्र रक्तक्षय, उदाहरणार्थ आरएच आजार किंवा काही संसर्गांमुळे." },
     points: [
       { en: "May need to be repeated during the pregnancy", mr: "गर्भावस्थेत पुन्हा करावे लागू शकते" },
       { en: "Close monitoring continues afterwards", mr: "त्यानंतरही बारकाईने देखरेख सुरू राहते" },
@@ -355,6 +373,7 @@ export const services: Service[] = [
       en: "Amnioinfusion introduces sterile fluid into the amniotic sac. It can help improve ultrasound views or may be used for specific medical reasons.",
       mr: "अ‍ॅम्निओइन्फ्युजनमध्ये गर्भजलाच्या पिशवीत निर्जंतुक द्रव सोडला जातो. यामुळे सोनोग्राफीत अधिक स्पष्ट दिसण्यास मदत होऊ शकते किंवा विशिष्ट वैद्यकीय कारणांसाठी उपयोग होतो.",
     },
+    when: { en: "Very low fluid that limits scanning, or other specific reasons decided by the specialist.", mr: "गर्भजल खूप कमी असल्याने स्कॅन करणे कठीण असल्यास, किंवा तज्ज्ञांनी ठरवलेली इतर विशिष्ट कारणे." },
     points: [
       { en: "Advised only in selected situations", mr: "केवळ निवडक परिस्थितीत सल्ला" },
       { en: "The cause of low fluid is evaluated", mr: "गर्भजल कमी होण्याचे कारण तपासले जाते" },
@@ -373,6 +392,7 @@ export const services: Service[] = [
       en: "The fetal clinic brings together findings, explains what they may mean, and plans further tests, monitoring and care around delivery.",
       mr: "फिटल क्लिनिकमध्ये सर्व निष्कर्ष एकत्र पाहून त्यांचा अर्थ समजावला जातो आणि पुढील तपासण्या, देखरेख व प्रसूतीच्या काळातील काळजीचे नियोजन केले जाते.",
     },
+    when: { en: "An unexpected scan or test result, or a previous pregnancy with complications.", mr: "स्कॅन किंवा तपासणीत अनपेक्षित निष्कर्ष, किंवा पूर्वीच्या गर्भावस्थेतील गुंतागुंत." },
     points: [
       { en: "Time for questions from you and your family", mr: "तुमच्या व कुटुंबाच्या प्रश्नांसाठी वेळ" },
       { en: "Coordination with your obstetrician", mr: "तुमच्या प्रसूती तज्ज्ञांशी समन्वय" },
@@ -391,6 +411,7 @@ export const services: Service[] = [
       en: "Twin pregnancies need a different follow-up schedule. The type of twinning is identified early and growth and wellbeing are tracked for each baby.",
       mr: "जुळ्या गर्भावस्थेसाठी वेगळे पाठपुरावा वेळापत्रक लागते. जुळ्यांचा प्रकार लवकर ओळखला जातो आणि प्रत्येक बाळाची वाढ व प्रकृती तपासली जाते.",
     },
+    when: { en: "As soon as a twin or triplet pregnancy is identified.", mr: "जुळी किंवा तिळी गर्भधारणा लक्षात येताच." },
     points: [
       { en: "Early check of placenta and sac arrangement", mr: "वार व पिशव्यांच्या रचनेची लवकर तपासणी" },
       { en: "More frequent scans when babies share a placenta", mr: "बाळांची वार एकच असल्यास अधिक वेळा स्कॅन" },
@@ -409,6 +430,7 @@ export const services: Service[] = [
       en: "The genetic clinic reviews family and pregnancy history, explains inherited conditions, and discusses which genetic tests may be useful.",
       mr: "जेनेटिक क्लिनिकमध्ये कौटुंबिक व गर्भावस्थेचा इतिहास पाहिला जातो, आनुवंशिक विकार समजावले जातात आणि कोणत्या जनुकीय तपासण्या उपयुक्त ठरतील यावर चर्चा होते.",
     },
+    when: { en: "Before pregnancy or during it, when a genetic condition is known or suspected. Online consultation can be arranged.", mr: "जनुकीय विकार ज्ञात किंवा संशयित असल्यास गर्भधारणेपूर्वी किंवा गर्भावस्थेत. ऑनलाइन सल्लाही ठरवता येतो." },
     points: [
       { en: "Previous child or relative with a genetic condition", mr: "आधीच्या अपत्याला किंवा नातेवाईकाला जनुकीय विकार असल्यास" },
       { en: "Repeated pregnancy loss", mr: "वारंवार गर्भपात होत असल्यास" },
@@ -427,6 +449,7 @@ export const services: Service[] = [
       en: "The paediatric clinic provides consultations for newborns and children, including follow-up of babies who were monitored before birth.",
       mr: "बालरोग क्लिनिकमध्ये नवजात शिशू व मुलांसाठी सल्ला सेवा दिली जाते; जन्मापूर्वी देखरेखीत असलेल्या बाळांचा पाठपुरावाही केला जातो.",
     },
+    when: { en: "Routine newborn review, growth concerns, or follow-up of findings seen before birth.", mr: "नवजात शिशूची नियमित तपासणी, वाढीबाबत चिंता, किंवा जन्मापूर्वी आढळलेल्या निष्कर्षांचा पाठपुरावा." },
     points: [
       { en: "Newborn assessment and follow-up", mr: "नवजात शिशूचे मूल्यांकन व पाठपुरावा" },
       { en: "Growth and development review", mr: "वाढ व विकासाचा आढावा" },
