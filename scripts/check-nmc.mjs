@@ -17,6 +17,7 @@ const banned = [
   [/testimonial|google review|patient review/i, "testimonial or review"],
   [/discount|limited[- ]time|free (consultation|check|scan)|cashback/i, "inducement"],
   [/सर्वोत्तम|सर्वोत्कृष्ट|क्रमांक एक|वेदनारहित|खात्रीशीर|मोफत|सवलत|यशाचे प्रमाण/, "restricted Marathi claim"],
+  [/ಅತ್ಯುತ್ತಮ|ಶ್ರೇಷ್ಠ|ನಂಬರ್ ಒನ್|ನಂ\. ?೧|ನೋವಿಲ್ಲದ|ನೋವುರಹಿತ|ಖಾತರಿ|ಗ್ಯಾರಂಟಿ|ಉಚಿತ|ರಿಯಾಯಿತಿ|ಯಶಸ್ಸಿನ ಪ್ರಮಾಣ|ಯಶಸ್ವಿ ಪ್ರಮಾಣ/, "restricted Kannada claim"],
 ];
 
 const errors = [];

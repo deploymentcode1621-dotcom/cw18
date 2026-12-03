@@ -3,7 +3,7 @@ import { notFoundPage } from "@/content/pages";
 import { ui } from "@/content/ui";
 import { locales, localePath } from "@/i18n/config";
 
-/** not-found receives no params, so it shows both languages. */
+/** not-found receives no params, so it shows every language. */
 export default function NotFound() {
   return (
     <div className="shell grid min-h-[60vh] place-content-center gap-8 py-20 text-center">

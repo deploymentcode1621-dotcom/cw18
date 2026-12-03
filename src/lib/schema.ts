@@ -1,7 +1,7 @@
 import { doctors } from "@/content/doctors";
 import { site } from "@/content/site";
 import { services } from "@/content/services";
-import { t, type Locale } from "@/i18n/config";
+import { locales, t, type Locale } from "@/i18n/config";
 import { absolute } from "./seo";
 
 const clinicId = `${site.url}/#clinic`;
@@ -11,7 +11,7 @@ export const clinicSchema = (locale: Locale) => ({
   "@type": "MedicalClinic",
   "@id": clinicId,
   name: t(site.name, locale),
-  alternateName: t(site.name, locale === "en" ? "mr" : "en"),
+  alternateName: locales.filter((l) => l !== locale).map((l) => t(site.name, l)),
   slogan: t(site.tagline, locale),
   url: absolute(locale),
   logo: `${site.url}/images/logo.png`,

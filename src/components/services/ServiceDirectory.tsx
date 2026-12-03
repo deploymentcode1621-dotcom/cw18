@@ -16,9 +16,9 @@ const look: Record<CategoryId, { badge: string; icon: IconName }> = {
 };
 
 const matches = (s: Service, q: string) =>
-  [s.title.en, s.title.mr, s.summary.en, s.summary.mr].join(" ").toLowerCase().includes(q);
+  [s.title.en, s.title.mr, s.title.kn, s.summary.en, s.summary.mr, s.summary.kn].join(" ").toLowerCase().includes(q);
 
-/** All services, filterable by category and searchable in either language. */
+/** All services, filterable by category and searchable in any of the three languages. */
 export function ServiceDirectory({ locale }: { locale: Locale }) {
   const [active, setActive] = useState<CategoryId | "all">("all");
   const [query, setQuery] = useState("");

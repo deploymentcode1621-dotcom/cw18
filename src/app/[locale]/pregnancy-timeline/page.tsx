@@ -1,7 +1,7 @@
 import { WeekExplorer } from "@/components/home/WeekExplorer";
 import { TimelineChart } from "@/components/timeline/TimelineChart";
+import { TimelineHero } from "@/components/timeline/TimelineHero";
 import { CtaBand } from "@/components/ui/CtaBand";
-import { PageHeader } from "@/components/ui/PageHeader";
 import { timelinePage as page } from "@/content/pages";
 import { ui } from "@/content/ui";
 import { t } from "@/i18n/config";
@@ -16,12 +16,11 @@ export async function generateMetadata({ params }: LocaleParams) {
 
 export default async function TimelinePage({ params }: LocaleParams) {
   const locale = await getLocale(params);
-  const title = t(page.title, locale);
   return (
     <>
-      <PageHeader locale={locale} title={title} intro={t(page.intro, locale)} crumbs={[{ name: t(ui.nav.timeline, locale), path }]} />
+      <TimelineHero locale={locale} />
       <div className="shell space-y-12 py-12">
-        <section>
+        <section id="chart" className="scroll-mt-28">
           <h2 className="mb-6 text-3xl font-semibold">{t(page.chart, locale)}</h2>
           <TimelineChart locale={locale} />
         </section>

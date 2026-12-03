@@ -6,11 +6,12 @@ import type { L } from "@/i18n/config";
  */
 export const site = {
   url: (process.env.NEXT_PUBLIC_SITE_URL ?? "https://laturfetalmedicinecentre.in").replace(/\/$/, ""),
-  name: { en: "Latur Fetal Medicine Centre", mr: "लातूर फिटल मेडिसिन सेन्टर" } as L,
-  tagline: { en: "Care begins before birth", mr: "काळजी जन्माआधीपासून सुरू होते" } as L,
+  name: { en: "Latur Fetal Medicine Centre", mr: "लातूर फिटल मेडिसिन सेन्टर", kn: "ಲಾತೂರ್ ಫೀಟಲ್ ಮೆಡಿಸಿನ್ ಸೆಂಟರ್" } as L,
+  tagline: { en: "Care begins before birth", mr: "काळजी जन्माआधीपासून सुरू होते", kn: "ಹುಟ್ಟುವ ಮೊದಲೇ ಆರೈಕೆ ಆರಂಭ" } as L,
   address: {
     en: "Near Mitra Nagar Post Office, next to Shamrao Patil Vidyalay, Mitra Nagar, Khori Galli, Latur 413512",
     mr: "मित्र नगर पोस्ट ऑफिसजवळ, शामराव पाटील विद्यालयाशेजारी, मित्र नगर, खोरी गल्ली, लातूर ४१३५१२",
+    kn: "ಮಿತ್ರ ನಗರ ಅಂಚೆ ಕಚೇರಿಯ ಹತ್ತಿರ, ಶ್ಯಾಮರಾವ್ ಪಾಟೀಲ್ ವಿದ್ಯಾಲಯದ ಪಕ್ಕದಲ್ಲಿ, ಮಿತ್ರ ನಗರ, ಖೋರಿ ಗಲ್ಲಿ, ಲಾತೂರ್ ೪೧೩೫೧೨",
   } as L,
   postalCode: "413512",
   phones: [
@@ -33,6 +34,7 @@ export const site = {
   hours: {
     en: "Monday to Saturday, 10:00 AM – 6:00 PM. Sunday closed.",
     mr: "सोमवार ते शनिवार, सकाळी १०:०० ते सायं. ६:००. रविवारी बंद.",
+    kn: "ಸೋಮವಾರದಿಂದ ಶನಿವಾರ, ಬೆಳಿಗ್ಗೆ ೧೦:೦೦ – ಸಂಜೆ ೬:೦೦. ಭಾನುವಾರ ರಜೆ.",
   } as L,
   /** Used by search engines. Keep in step with the line above. */
   openingHours: { opens: "10:00", closes: "18:00" },

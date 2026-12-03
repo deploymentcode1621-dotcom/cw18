@@ -10,12 +10,12 @@ const OPEN_MIN = 600;
 const CLOSE_MIN = 1080;
 
 const text = {
-  open: { en: "Open now · until {time}", mr: "आता सुरू · {time} पर्यंत" },
-  closed: { en: "Closed now · opens {day}", mr: "आता बंद · {day} रोजी सुरू" },
-  times: { en: "10:00 AM", mr: "सकाळी १०:००" },
-  close: { en: "6:00 PM", mr: "सायं. ६:००" },
-  today: { en: "today at 10:00 AM", mr: "आज सकाळी १०:०० ला" },
-  next: { en: "{day} at 10:00 AM", mr: "{day} सकाळी १०:०० ला" },
+  open: { en: "Open now · until {time}", mr: "आता सुरू · {time} पर्यंत", kn: "ಈಗ ತೆರೆದಿದೆ · {time} ವರೆಗೆ" },
+  closed: { en: "Closed now · opens {day}", mr: "आता बंद · {day} रोजी सुरू", kn: "ಈಗ ಮುಚ್ಚಿದೆ · {day} ತೆರೆಯುತ್ತದೆ" },
+  times: { en: "10:00 AM", mr: "सकाळी १०:००", kn: "ಬೆಳಿಗ್ಗೆ ೧೦:೦೦" },
+  close: { en: "6:00 PM", mr: "सायं. ६:००", kn: "ಸಂಜೆ ೬:೦೦" },
+  today: { en: "today at 10:00 AM", mr: "आज सकाळी १०:०० ला", kn: "ಇಂದು ಬೆಳಿಗ್ಗೆ ೧೦:೦೦ಕ್ಕೆ" },
+  next: { en: "{day} at 10:00 AM", mr: "{day} सकाळी १०:०० ला", kn: "{day} ಬೆಳಿಗ್ಗೆ ೧೦:೦೦ಕ್ಕೆ" },
 };
 
 /** Current day (0 = Monday) and open state in India time. */

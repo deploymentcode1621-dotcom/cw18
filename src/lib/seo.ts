@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { site } from "@/content/site";
-import { locales, localePath, t, type L, type Locale } from "@/i18n/config";
+import { locales, localeInfo, localePath, t, type L, type Locale } from "@/i18n/config";
 
 export const absolute = (locale: Locale, path = "") => `${site.url}${localePath(locale, path)}`;
 
@@ -16,14 +16,15 @@ export function pageMetadata(locale: Locale, path: string, title: L, description
     alternates: {
       canonical: absolute(locale, path),
       languages: {
-        ...Object.fromEntries(locales.map((l) => [`${l}-IN`, absolute(l, path)])),
+        ...Object.fromEntries(locales.map((l) => [`${localeInfo[l].htmlLang}-IN`, absolute(l, path)])),
         "x-default": absolute("en", path),
       },
     },
     openGraph: {
       type: "website",
       siteName: t(site.name, locale),
-      locale: `${locale}_IN`,
+      locale: localeInfo[locale].ogLocale,
+      alternateLocale: locales.filter((l) => l !== locale).map((l) => localeInfo[l].ogLocale),
       title: pageTitle,
       description: text,
       url: absolute(locale, path),

@@ -1,5 +1,5 @@
 import type { Metadata, Viewport } from "next";
-import { Fraunces, Manrope, Noto_Sans_Devanagari } from "next/font/google";
+import { Fraunces, Manrope, Noto_Sans_Devanagari, Noto_Sans_Kannada } from "next/font/google";
 import { notFound } from "next/navigation";
 import type { ReactNode } from "react";
 import { Footer } from "@/components/layout/Footer";
@@ -15,6 +15,7 @@ import "../globals.css";
 const head = Fraunces({ subsets: ["latin"], variable: "--font-head", display: "swap" });
 const body = Manrope({ subsets: ["latin"], variable: "--font-body", display: "swap" });
 const deva = Noto_Sans_Devanagari({ subsets: ["devanagari"], variable: "--font-deva", display: "swap" });
+const kannada = Noto_Sans_Kannada({ subsets: ["kannada"], variable: "--font-kn", display: "swap" });
 
 type Props = { children: ReactNode; params: Promise<{ locale: string }> };
 
@@ -38,7 +39,7 @@ export default async function LocaleLayout({ children, params }: Props) {
   const { locale } = await params;
   if (!isLocale(locale)) notFound();
   return (
-    <html lang={locale} className={`${head.variable} ${body.variable} ${deva.variable}`} data-scroll-behavior="smooth">
+    <html lang={locale} className={`${head.variable} ${body.variable} ${deva.variable} ${kannada.variable}`} data-scroll-behavior="smooth">
       <body>
         <a href="#main" className="sr-only z-50 rounded-full bg-ink px-5 py-3 text-white focus:not-sr-only focus:fixed focus:left-4 focus:top-4">{t(ui.skip, locale)}</a>
         <JsonLd data={clinicSchema(locale)} />

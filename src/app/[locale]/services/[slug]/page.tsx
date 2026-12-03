@@ -25,6 +25,7 @@ export async function generateMetadata({ params }: Props) {
   const title: L = {
     en: `${service.title.en} ${copy.titleSuffix.en}`,
     mr: `${service.title.mr} ${copy.titleSuffix.mr}`,
+    kn: `${service.title.kn} ${copy.titleSuffix.kn}`,
   };
   return pageMetadata(locale, `/services/${service.slug}`, title, service.summary);
 }

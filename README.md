@@ -1,6 +1,6 @@
 # Latur Fetal Medicine Centre — website
 
-Next.js (App Router) · TypeScript · Tailwind CSS 4 · English + Marathi
+Next.js (App Router) · TypeScript · Tailwind CSS 4 · English + Marathi + Kannada
 
 ## Run
 
@@ -20,7 +20,7 @@ Vercel: import the project and add the variable `NEXT_PUBLIC_SITE_URL`.
 ```
 src/
   app/
-    [locale]/                  /en and /mr
+    [locale]/                  /en, /mr and /kn
       page.tsx                 Home
       services/                Directory + one page per service ([slug])
       pregnancy-timeline/      40-week chart and week selector
@@ -57,21 +57,33 @@ Phone numbers also appear in the Contact page's SEO description in `pages.ts`.
 
 ## Translation rule
 
-Every text is a pair:
+Every text is a set of three (English, Marathi, Kannada):
 
 ```ts
-title: { en: "Services", mr: "सेवा" },
+title: { en: "Services", mr: "सेवा", kn: "ಸೇವೆಗಳು" },
 ```
 
-The text is **not** machine-translated. You write both, and `npm run i18n:check`
+The text is **not** machine-translated at run time. You write all three, and `npm run i18n:check`
 (run automatically before `dev` and `build`) stops with the file and line when:
 
 - a language is missing or empty
-- Marathi text has no Devanagari characters
+- Marathi text has no Devanagari characters, or Kannada text has no Kannada characters
 - `{placeholders}` differ
-- English changed but Marathi did not
+- English changed but Marathi or Kannada did not
 
-If an English edit needs no Marathi change (a typo fix), run `npm run i18n:accept`.
+If an English edit needs no change in the other languages (a typo fix), run `npm run i18n:accept`.
+
+### Adding Kannada: what was changed
+
+- `src/i18n/config.ts`: `kn` added to `locales`, the `L` type and `num()` (Kannada digits ೦–೯); `localeInfo` holds the label, `<html lang>`, Open Graph locale and digits of each language.
+- Every `{ en, mr }` text in `src/content/` and the hero/live-status components now has a `kn` line.
+- Header language switcher shows EN · मराठी · ಕನ್ನಡ.
+- `Noto Sans Kannada` font and Kannada line-height rules (`layout.tsx`, `globals.css`).
+- SEO: `kn-IN` hreflang, canonical and sitemap entries, `kn_IN` Open Graph locale, structured data names.
+- `scripts/check-translations.mjs` checks all three languages; `scripts/check-nmc.mjs` also scans Kannada for restricted claims.
+- **Please have a native Kannada reader proofread** before going live (also add this to the checklist below).
+
+To add a fourth language later, repeat the same steps: add it to `locales`, `L`, `localeInfo`, the font and the check script, then write the text.
 After editing text while `dev` is already running, run `npm run i18n:check` again.
 Commit `translations.lock.json` with your changes.
 
@@ -118,7 +130,7 @@ The old site loads Google Tag Manager; this one has no analytics or tracking.
 - [ ] Week windows: genetic sonogram set to 18–22 (old site); CVS shown as 11–14 (old blog says 10–13)
 - [ ] Online counselling is still offered; timings are current
 - [ ] The privacy and terms text matches how the centre actually handles data
-- [ ] Marathi proofread by a native reader
+- [ ] Marathi and Kannada proofread by native readers
 - [ ] Original logo file (current layers are cut from a photo)
 
 ## Added in the latest update
@@ -128,3 +140,6 @@ The old site loads Google Tag Manager; this one has no analytics or tracking.
 - **Floating buttons** (WhatsApp, call, map) are hidden on Health Library pages, which carry no contact prompts under the NMC guidelines.
 - **Footer credit**: Designed and developed by CodeWinX IT Solution, linked to https://codewinxitsolution.com (edit `DEV_URL` in `src/components/layout/Footer.tsx`).
 - New home sections: care pathway, tests explained (flip cards), visit planner, doctor profiles, find-us with live timings. New texts live in `src/content/sections.ts`.
+
+- **Home hero**: full-width video background (`public/videos/hero-video.mp4`, poster `hero-poster.jpg`), mirrored so the mother sits on the right; paths are set at the top of `Hero.tsx`. The video has a pause button and shows only the still poster when the visitor prefers reduced motion.
+- **Kannada** added as the third language (see "Adding Kannada" above).

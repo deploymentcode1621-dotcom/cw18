@@ -5,7 +5,7 @@ import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
 import { site } from "@/content/site";
 import { ui } from "@/content/ui";
-import { locales, localePath, t, type Locale } from "@/i18n/config";
+import { locales, localeInfo, localePath, t, type L, type Locale } from "@/i18n/config";
 import { AnimatedLogo } from "../ui/AnimatedLogo";
 import { Icon } from "../ui/Icon";
 
@@ -19,15 +19,20 @@ const items = [
   { path: "/contact", label: ui.nav.contact },
 ];
 
+const brand: { top: L; bottom: L } = {
+  top: { en: "Latur", mr: "लातूर", kn: "ಲಾತೂರ್" },
+  bottom: { en: "Fetal Medicine Centre", mr: "फिटल मेडिसिन सेन्टर", kn: "ಫೀಟಲ್ ಮೆಡಿಸಿನ್ ಸೆಂಟರ್" },
+};
+
 /** Plain links: a full load keeps <html lang> and metadata correct for the new language. */
 function LanguageSwitch({ locale, pathname }: { locale: Locale; pathname: string }) {
-  const rest = pathname.replace(/^\/(en|mr)(?=\/|$)/, "");
+  const rest = pathname.replace(new RegExp(`^/(${locales.join("|")})(?=/|$)`), "");
   return (
     <div role="group" aria-label={t(ui.switchLabel, locale)} className="flex rounded-full bg-lilac p-1 text-sm font-bold">
       {locales.map((l) => (
         <a key={l} href={localePath(l, rest)} lang={l} hrefLang={l} aria-current={l === locale ? "true" : undefined}
-          className={`rounded-full px-3 py-1.5 ${l === locale ? "bg-ink text-white" : "text-ink hover:bg-white"}`}>
-          {l === "en" ? "EN" : "मराठी"}
+          className={`rounded-full px-2.5 py-1.5 sm:px-3 ${l === locale ? "bg-ink text-white" : "text-ink hover:bg-white"}`}>
+          {localeInfo[l].label}
         </a>
       ))}
     </div>
@@ -73,9 +78,9 @@ export function Header({ locale }: { locale: Locale }) {
         <Link href={localePath(locale)} className="group flex min-w-0 items-center gap-2.5">
           <AnimatedLogo className="size-14 shrink-0 sm:size-16" priority sparkle />
           <span className="min-w-0 leading-tight">
-            <span className="block font-display text-base font-bold sm:text-lg">{locale === "en" ? "Latur" : "लातूर"}</span>
+            <span className="block font-display text-base font-bold sm:text-lg">{t(brand.top, locale)}</span>
             <span className="block text-[0.7rem] font-semibold uppercase tracking-wide text-plum sm:text-xs">
-              {locale === "en" ? "Fetal Medicine Centre" : "फिटल मेडिसिन सेन्टर"}
+              {t(brand.bottom, locale)}
             </span>
           </span>
         </Link>

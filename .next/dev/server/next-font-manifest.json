@@ -1,34 +1,28 @@
 {
   "app": {
-    "[project]/src/app/[locale]/[...rest]/page": [
-      "static/media/edb99fec956915f8-s.p.32sris142tqlb.woff2",
-      "static/media/82450a180bcad83c-s.p.0p-wng2nn8o-p.woff2",
-      "static/media/a582cd8757547b1f-s.p.2oqonvbxcl6a7.woff2"
-    ],
     "[project]/src/app/[locale]/about/page": [
       "static/media/edb99fec956915f8-s.p.32sris142tqlb.woff2",
       "static/media/82450a180bcad83c-s.p.0p-wng2nn8o-p.woff2",
-      "static/media/a582cd8757547b1f-s.p.2oqonvbxcl6a7.woff2"
+      "static/media/a582cd8757547b1f-s.p.2oqonvbxcl6a7.woff2",
+      "static/media/bb8ae6d2bd9a9307-s.p.1akzovbhwop63.woff2"
     ],
-    "[project]/src/app/[locale]/doctors/page": [
+    "[project]/src/app/[locale]/health-library/page": [
       "static/media/edb99fec956915f8-s.p.32sris142tqlb.woff2",
       "static/media/82450a180bcad83c-s.p.0p-wng2nn8o-p.woff2",
-      "static/media/a582cd8757547b1f-s.p.2oqonvbxcl6a7.woff2"
+      "static/media/a582cd8757547b1f-s.p.2oqonvbxcl6a7.woff2",
+      "static/media/bb8ae6d2bd9a9307-s.p.1akzovbhwop63.woff2"
     ],
     "[project]/src/app/[locale]/page": [
       "static/media/edb99fec956915f8-s.p.32sris142tqlb.woff2",
       "static/media/82450a180bcad83c-s.p.0p-wng2nn8o-p.woff2",
-      "static/media/a582cd8757547b1f-s.p.2oqonvbxcl6a7.woff2"
+      "static/media/a582cd8757547b1f-s.p.2oqonvbxcl6a7.woff2",
+      "static/media/bb8ae6d2bd9a9307-s.p.1akzovbhwop63.woff2"
     ],
     "[project]/src/app/[locale]/pregnancy-timeline/page": [
       "static/media/edb99fec956915f8-s.p.32sris142tqlb.woff2",
       "static/media/82450a180bcad83c-s.p.0p-wng2nn8o-p.woff2",
-      "static/media/a582cd8757547b1f-s.p.2oqonvbxcl6a7.woff2"
-    ],
-    "[project]/src/app/[locale]/services/page": [
-      "static/media/edb99fec956915f8-s.p.32sris142tqlb.woff2",
-      "static/media/82450a180bcad83c-s.p.0p-wng2nn8o-p.woff2",
-      "static/media/a582cd8757547b1f-s.p.2oqonvbxcl6a7.woff2"
+      "static/media/a582cd8757547b1f-s.p.2oqonvbxcl6a7.woff2",
+      "static/media/bb8ae6d2bd9a9307-s.p.1akzovbhwop63.woff2"
     ]
   },
   "appUsingSizeAdjust": true,
