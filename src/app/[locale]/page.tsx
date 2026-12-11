@@ -3,6 +3,7 @@ import { ConditionGrid } from "@/components/genetics/ConditionGrid";
 import { ArticleGrid } from "@/components/library/ArticleGrid";
 import { FaqList } from "@/components/home/FaqList";
 import { FocusBento } from "@/components/home/FocusBento";
+import { GalleryPreview } from "@/components/gallery/GalleryPreview";
 import { Hero } from "@/components/home/Hero";
 import { Journey } from "@/components/home/Journey";
 import { HomeServices } from "@/components/home/HomeServices";
@@ -58,6 +59,7 @@ export default async function HomePage({ params }: LocaleParams) {
       </section>
       <Journey locale={locale} />
       <VisitPlanner locale={locale} />
+      <GalleryPreview locale={locale} />
       <DoctorSpotlight locale={locale} />
       <FindUs locale={locale} />
       <section className="shell grid gap-8 py-8 lg:grid-cols-[1fr_2fr]">

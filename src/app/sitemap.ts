@@ -4,7 +4,7 @@ import { services } from "@/content/services";
 import { locales } from "@/i18n/config";
 import { absolute } from "@/lib/seo";
 
-const pages = ["", "/services", "/pregnancy-timeline", "/doctors", "/about", "/faq", "/contact", "/privacy", "/terms", "/genetics", "/health-library"];
+const pages = ["", "/services", "/pregnancy-timeline", "/doctors", "/about", "/faq", "/contact", "/privacy", "/terms", "/genetics", "/health-library", "/gallery"];
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const paths = [...pages, ...services.map((s) => `/services/${s.slug}`), ...articles.map((a) => `/health-library/${a.slug}`)];

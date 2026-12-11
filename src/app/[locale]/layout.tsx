@@ -5,6 +5,7 @@ import type { ReactNode } from "react";
 import { Footer } from "@/components/layout/Footer";
 import { Header } from "@/components/layout/Header";
 import { FloatingActions } from "@/components/layout/FloatingActions";
+import { Preloader } from "@/components/layout/Preloader";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { site } from "@/content/site";
 import { ui } from "@/content/ui";
@@ -41,6 +42,7 @@ export default async function LocaleLayout({ children, params }: Props) {
   return (
     <html lang={locale} className={`${head.variable} ${body.variable} ${deva.variable} ${kannada.variable}`} data-scroll-behavior="smooth">
       <body>
+        <Preloader locale={locale} />
         <a href="#main" className="sr-only z-50 rounded-full bg-ink px-5 py-3 text-white focus:not-sr-only focus:fixed focus:left-4 focus:top-4">{t(ui.skip, locale)}</a>
         <JsonLd data={clinicSchema(locale)} />
         <Header locale={locale} />

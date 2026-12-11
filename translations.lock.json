@@ -74,6 +74,16 @@
   "mr": "a1ec8290430f",
   "kn": "3f1658984b24"
  },
+ "src/components/home/Hero.tsx#copy.pledgeBody": {
+  "en": "3f904f518c18",
+  "mr": "712985c817fd",
+  "kn": "c769b891dc09"
+ },
+ "src/components/home/Hero.tsx#copy.pledgeTitle": {
+  "en": "960125a627d2",
+  "mr": "9ed7dd5f4a8e",
+  "kn": "40a24ca6d4de"
+ },
  "src/components/home/Hero.tsx#copy.pm": {
   "en": "0c95dc6163ff",
   "mr": "031d046f485f",
@@ -93,6 +103,11 @@
   "en": "5ac3979b1889",
   "mr": "4155616086ee",
   "kn": "463772d69b2c"
+ },
+ "src/components/layout/Preloader.tsx#copy.loading": {
+  "en": "b9e804701701",
+  "mr": "c961b32788fa",
+  "kn": "f5453b07446e"
  },
  "src/components/ui/LiveStatus.tsx#text.close": {
   "en": "f5dba62a0d63",
@@ -928,6 +943,311 @@
   "en": "eb765a78d1b2",
   "mr": "73d39e19615d",
   "kn": "b47ac8b48c30"
+ },
+ "src/content/gallery.ts#gallery.building-entrance.caption": {
+  "en": "84e13e14d6c2",
+  "mr": "d5fd9e22007a",
+  "kn": "283245a461cf"
+ },
+ "src/content/gallery.ts#gallery.building-front.caption": {
+  "en": "c1d6991565a2",
+  "mr": "10ad87f7d6af",
+  "kn": "4583e0f4f6b4"
+ },
+ "src/content/gallery.ts#gallery.building-signboard.caption": {
+  "en": "51eef57ce952",
+  "mr": "c844ce617d4f",
+  "kn": "be5594dee255"
+ },
+ "src/content/gallery.ts#gallery.building-street.caption": {
+  "en": "5f1bdf0dd0b4",
+  "mr": "8948eaaf3ebb",
+  "kn": "b39942e54cb9"
+ },
+ "src/content/gallery.ts#gallery.certificates-wall.caption": {
+  "en": "fb76bf950885",
+  "mr": "fddbf739f5b2",
+  "kn": "040e7b18e8e2"
+ },
+ "src/content/gallery.ts#gallery.clinic-entry.caption": {
+  "en": "13061b3e0c21",
+  "mr": "58fa175afa10",
+  "kn": "9afdd53642a0"
+ },
+ "src/content/gallery.ts#gallery.corridor-long.caption": {
+  "en": "1ab4e8147295",
+  "mr": "06c60fd0e13a",
+  "kn": "90ca71252f9e"
+ },
+ "src/content/gallery.ts#gallery.corridor.caption": {
+  "en": "797ac3a6c530",
+  "mr": "4ab1bae435cd",
+  "kn": "8203df465850"
+ },
+ "src/content/gallery.ts#gallery.counselling-desk.caption": {
+  "en": "5fc33b2e05ab",
+  "mr": "f0c738aec975",
+  "kn": "2f64304946fe"
+ },
+ "src/content/gallery.ts#gallery.counselling-lounge.caption": {
+  "en": "c840b3214b7d",
+  "mr": "cd023ac0a229",
+  "kn": "e4437fbcd260"
+ },
+ "src/content/gallery.ts#gallery.counselling-room.caption": {
+  "en": "a496d694d29f",
+  "mr": "4f4c6a2951cf",
+  "kn": "43a3491cb115"
+ },
+ "src/content/gallery.ts#gallery.counselling-seating.caption": {
+  "en": "8ce67bf9d4cc",
+  "mr": "dbdc5d283e5c",
+  "kn": "3f489b7c6274"
+ },
+ "src/content/gallery.ts#gallery.counselling-view.caption": {
+  "en": "feb0ac5278c1",
+  "mr": "6144571ae870",
+  "kn": "491196bfbc17"
+ },
+ "src/content/gallery.ts#gallery.diploma-fetal-medicine.caption": {
+  "en": "345bf8160fe2",
+  "mr": "40704536494c",
+  "kn": "6ae0e7b4227b"
+ },
+ "src/content/gallery.ts#gallery.doctor-cabin.caption": {
+  "en": "612b2c050756",
+  "mr": "2acae010a5f3",
+  "kn": "0717cf993962"
+ },
+ "src/content/gallery.ts#gallery.doctor-nameplate.caption": {
+  "en": "9bf88e6f8710",
+  "mr": "5333932364a9",
+  "kn": "76a2c1a67d2b"
+ },
+ "src/content/gallery.ts#gallery.doctor-room-door.caption": {
+  "en": "7b0fde27783d",
+  "mr": "c9fb408956ae",
+  "kn": "e484f19e7d78"
+ },
+ "src/content/gallery.ts#gallery.entrance-staircase.caption": {
+  "en": "93a41f2c7321",
+  "mr": "416342a68a58",
+  "kn": "a61fd603295f"
+ },
+ "src/content/gallery.ts#gallery.examination-bed.caption": {
+  "en": "98b4cf25b635",
+  "mr": "315e7905be9b",
+  "kn": "db20e8913dee"
+ },
+ "src/content/gallery.ts#gallery.examination-room.caption": {
+  "en": "acd83fd41a77",
+  "mr": "b966d3270020",
+  "kn": "a7cf95308d6c"
+ },
+ "src/content/gallery.ts#gallery.front-desk.caption": {
+  "en": "6ccf15ec817d",
+  "mr": "a16d4c98e496",
+  "kn": "39c338217c6a"
+ },
+ "src/content/gallery.ts#gallery.logo-glass.caption": {
+  "en": "e0555777ca00",
+  "mr": "0e5a110f1f55",
+  "kn": "5c10cc2dfd36"
+ },
+ "src/content/gallery.ts#gallery.pharmacy-counter.caption": {
+  "en": "24463e91980f",
+  "mr": "aac496333d73",
+  "kn": "c0313a6f1cc6"
+ },
+ "src/content/gallery.ts#gallery.pharmacy-desk.caption": {
+  "en": "2d79799aea63",
+  "mr": "06265cca06ca",
+  "kn": "d2b567716500"
+ },
+ "src/content/gallery.ts#gallery.pharmacy-door.caption": {
+  "en": "f9822ed99c36",
+  "mr": "1dc60779d1e1",
+  "kn": "430c3f747c90"
+ },
+ "src/content/gallery.ts#gallery.procedure-room.caption": {
+  "en": "eeb4009529d6",
+  "mr": "6028aea7bd01",
+  "kn": "d127449ed70d"
+ },
+ "src/content/gallery.ts#gallery.reception-desk.caption": {
+  "en": "24391e11a28b",
+  "mr": "36417c8c86eb",
+  "kn": "4f4e8da9c45d"
+ },
+ "src/content/gallery.ts#gallery.reception-wide.caption": {
+  "en": "77734d654ba7",
+  "mr": "b57d0b42185c",
+  "kn": "cab32b1e51d3"
+ },
+ "src/content/gallery.ts#gallery.records-desk.caption": {
+  "en": "612ebf6803ab",
+  "mr": "65ea62d098fe",
+  "kn": "0602830a44b4"
+ },
+ "src/content/gallery.ts#gallery.recovery-room.caption": {
+  "en": "6a5a2748f12d",
+  "mr": "1ebf9c569a0f",
+  "kn": "f96c74a90d42"
+ },
+ "src/content/gallery.ts#gallery.scan-room-wide.caption": {
+  "en": "f5101317a953",
+  "mr": "d5f6dc14d800",
+  "kn": "d3fc206c8469"
+ },
+ "src/content/gallery.ts#gallery.scan-workstation.caption": {
+  "en": "263e5b533181",
+  "mr": "6734b98e1792",
+  "kn": "1f78e461e0bc"
+ },
+ "src/content/gallery.ts#gallery.shrine-niche.caption": {
+  "en": "8fe1025ee79d",
+  "mr": "ef7dbaa0eaa3",
+  "kn": "7198241bdf3e"
+ },
+ "src/content/gallery.ts#gallery.team-front-office.caption": {
+  "en": "814003adab6f",
+  "mr": "e743d71f9c99",
+  "kn": "7c7e28a625ac"
+ },
+ "src/content/gallery.ts#gallery.team-records.caption": {
+  "en": "df836c3b5d94",
+  "mr": "b7a13f3a76a0",
+  "kn": "929c4ce94779"
+ },
+ "src/content/gallery.ts#gallery.ultrasound-room-door.caption": {
+  "en": "2ddf0ff49053",
+  "mr": "b8544f131411",
+  "kn": "5eb456964777"
+ },
+ "src/content/gallery.ts#gallery.ultrasound-room.caption": {
+  "en": "c496b96f4e3f",
+  "mr": "5b96d50ccb0b",
+  "kn": "596d161c3c1d"
+ },
+ "src/content/gallery.ts#gallery.waiting-area.caption": {
+  "en": "a9b3efe2c816",
+  "mr": "3dbc6388f61e",
+  "kn": "8b9f9818c2fa"
+ },
+ "src/content/gallery.ts#gallery.waiting-bench.caption": {
+  "en": "1d00ef8d43d1",
+  "mr": "acf206289db3",
+  "kn": "16a7e2e05ea8"
+ },
+ "src/content/gallery.ts#gallery.waiting-lounge.caption": {
+  "en": "4709a4e00f34",
+  "mr": "b6e765a6e99b",
+  "kn": "cf7487607fcf"
+ },
+ "src/content/gallery.ts#galleryCategories.building.title": {
+  "en": "0079c4bcaaa7",
+  "mr": "49ca9abcb934",
+  "kn": "b4e24533e043"
+ },
+ "src/content/gallery.ts#galleryCategories.care.title": {
+  "en": "13610162341a",
+  "mr": "0442f4c5d81c",
+  "kn": "226032e22de3"
+ },
+ "src/content/gallery.ts#galleryCategories.consult.title": {
+  "en": "6b739ec42dae",
+  "mr": "8838562ff686",
+  "kn": "130bf552640c"
+ },
+ "src/content/gallery.ts#galleryCategories.reception.title": {
+  "en": "af312dd2ddd6",
+  "mr": "bd0b58a97475",
+  "kn": "fd52dbdcbc93"
+ },
+ "src/content/gallery.ts#galleryCategories.scan.title": {
+  "en": "59ea5bbc57db",
+  "mr": "e40cf0caa70e",
+  "kn": "d2a9e8ec3c7f"
+ },
+ "src/content/gallery.ts#galleryText.aboutBody": {
+  "en": "d3057d1efa3f",
+  "mr": "d9046e8606d3",
+  "kn": "0b755ec1f378"
+ },
+ "src/content/gallery.ts#galleryText.aboutTitle": {
+  "en": "44503bb0f7f9",
+  "mr": "47b179571595",
+  "kn": "bf19e37aa1e0"
+ },
+ "src/content/gallery.ts#galleryText.all": {
+  "en": "6a72085653e4",
+  "mr": "180cbad5f5fa",
+  "kn": "ae2f3d0725fe"
+ },
+ "src/content/gallery.ts#galleryText.close": {
+  "en": "bbfa773e5a63",
+  "mr": "476349261622",
+  "kn": "1fc33ede2a33"
+ },
+ "src/content/gallery.ts#galleryText.filter": {
+  "en": "f3bfb1e93a54",
+  "mr": "dd3a41bf3026",
+  "kn": "6fe175eb61ba"
+ },
+ "src/content/gallery.ts#galleryText.findUsPhoto": {
+  "en": "79c848f48838",
+  "mr": "361d48b2f7a9",
+  "kn": "e61776931944"
+ },
+ "src/content/gallery.ts#galleryText.homeBody": {
+  "en": "b33ed5cfe27d",
+  "mr": "4224c46b805e",
+  "kn": "2358f2b738d4"
+ },
+ "src/content/gallery.ts#galleryText.homeTitle": {
+  "en": "b8fb7242207a",
+  "mr": "b63198a907a0",
+  "kn": "b3b7ab12dc58"
+ },
+ "src/content/gallery.ts#galleryText.intro": {
+  "en": "d22b102753db",
+  "mr": "b6915b74c6ad",
+  "kn": "535ff12f03f0"
+ },
+ "src/content/gallery.ts#galleryText.next": {
+  "en": "fe6687820101",
+  "mr": "e6dcdf042117",
+  "kn": "b5a996788795"
+ },
+ "src/content/gallery.ts#galleryText.open": {
+  "en": "7ae2a9b75c3a",
+  "mr": "5bfd50eb6556",
+  "kn": "23036eb633b1"
+ },
+ "src/content/gallery.ts#galleryText.photos": {
+  "en": "8525f94068e4",
+  "mr": "c68d1a8b85e2",
+  "kn": "7ff715bf3f9e"
+ },
+ "src/content/gallery.ts#galleryText.prev": {
+  "en": "09972524c11e",
+  "mr": "b242bccf37a8",
+  "kn": "3a91551e85f5"
+ },
+ "src/content/gallery.ts#galleryText.seoTitle": {
+  "en": "5c6a4e949f03",
+  "mr": "b74e9655dd98",
+  "kn": "c829f5409a4a"
+ },
+ "src/content/gallery.ts#galleryText.title": {
+  "en": "9c30a3485a58",
+  "mr": "594f4d013269",
+  "kn": "0f1043facd67"
+ },
+ "src/content/gallery.ts#galleryText.viewAll": {
+  "en": "afbdf09ed26d",
+  "mr": "afbf485c7346",
+  "kn": "39bb0ff0a5d4"
  },
  "src/content/genetics.ts#genetics.columns.0": {
   "en": "002ff598115d",
@@ -3998,6 +4318,11 @@
   "en": "03688ba6aa34",
   "mr": "dc222f9df81d",
   "kn": "c15169c3ebdb"
+ },
+ "src/content/ui.ts#ui.nav.gallery": {
+  "en": "9c30a3485a58",
+  "mr": "594f4d013269",
+  "kn": "0f1043facd67"
  },
  "src/content/ui.ts#ui.nav.genetics": {
   "en": "6c13b35cf42d",

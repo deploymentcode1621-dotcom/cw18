@@ -1,7 +1,5 @@
 {
-  "/[locale]/about/page": "app/[locale]/about/page.js",
-  "/[locale]/health-library/page": "app/[locale]/health-library/page.js",
+  "/[locale]/gallery/page": "app/[locale]/gallery/page.js",
   "/[locale]/page": "app/[locale]/page.js",
-  "/[locale]/pregnancy-timeline/page": "app/[locale]/pregnancy-timeline/page.js",
   "/manifest.webmanifest/route": "app/manifest.webmanifest/route.js"
 }

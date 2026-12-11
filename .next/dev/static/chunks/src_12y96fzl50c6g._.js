@@ -1766,6 +1766,56 @@ const timelinePage = {
         en: "Swipe sideways to see all weeks.",
         mr: "सर्व आठवडे पाहण्यासाठी बाजूला सरकवा.",
         kn: "ಎಲ್ಲ ವಾರಗಳನ್ನು ನೋಡಲು ಪಕ್ಕಕ್ಕೆ ಸ್ವೈಪ್ ಮಾಡಿ."
+    },
+    eyebrow: {
+        en: "Week by week",
+        mr: "आठवडा-दर-आठवडा",
+        kn: "ವಾರದಿಂದ ವಾರಕ್ಕೆ"
+    },
+    jump: {
+        en: "See all timings",
+        mr: "सर्व वेळा पहा",
+        kn: "ಎಲ್ಲಾ ಸಮಯಗಳನ್ನು ನೋಡಿ"
+    },
+    factTests: {
+        en: "{n} timed tests",
+        mr: "{n} वेळेनुसार तपासण्या",
+        kn: "{n} ಸಮಯಬದ್ಧ ಪರೀಕ್ಷೆಗಳು"
+    },
+    factWeeks: {
+        en: "{n} weeks",
+        mr: "{n} आठवडे",
+        kn: "{n} ವಾರಗಳು"
+    },
+    factTrimesters: {
+        en: "{n} trimesters",
+        mr: "{n} तिमाही",
+        kn: "{n} ತ್ರೈಮಾಸಿಕಗಳು"
+    },
+    illustration: {
+        en: "Animated illustration, not a real scan",
+        mr: "अ‍ॅनिमेटेड चित्रण, प्रत्यक्ष स्कॅन नाही",
+        kn: "ಅನಿಮೇಟೆಡ್ ಚಿತ್ರಣ, ನಿಜವಾದ ಸ್ಕ್ಯಾನ್ ಅಲ್ಲ"
+    },
+    pause: {
+        en: "Pause animation",
+        mr: "अ‍ॅनिमेशन थांबवा",
+        kn: "ಅನಿಮೇಷನ್ ನಿಲ್ಲಿಸಿ"
+    },
+    play: {
+        en: "Play animation",
+        mr: "अ‍ॅनिमेशन सुरू करा",
+        kn: "ಅನಿಮೇಷನ್ ಪ್ರಾರಂಭಿಸಿ"
+    },
+    more: {
+        en: "+{n} more",
+        mr: "+{n} आणखी",
+        kn: "+{n} ಇನ್ನಷ್ಟು"
+    },
+    size: {
+        en: "Size shown is illustrative only",
+        mr: "दाखवलेला आकार केवळ चित्रणासाठी आहे",
+        kn: "ತೋರಿಸಿದ ಗಾತ್ರ ಕೇವಲ ಚಿತ್ರಣಕ್ಕಾಗಿ"
     }
 };
 const doctorsPage = {

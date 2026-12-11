@@ -32,7 +32,7 @@ export default async function ContactPage({ params }: LocaleParams) {
   const title = t(page.title, locale);
   return (
     <>
-      <PageHeader locale={locale} title={title} intro={t(page.intro, locale)} crumbs={[{ name: title, path: "/contact" }]} />
+      <PageHeader locale={locale} title={title} intro={t(page.intro, locale)} crumbs={[{ name: title, path: "/contact" }]} image="reception-desk" />
       <div className="shell py-12">
         <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
           <Tile icon="phone" label={t(ui.labels.phone, locale)} tone="bg-ink text-white">

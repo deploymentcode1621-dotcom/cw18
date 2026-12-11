@@ -1,6 +1,5 @@
-module.exports = [
-"[project]/src/components/ui/DoctorPhoto.tsx [app-ssr] (ecmascript)", ((__turbopack_context__) => {
-"use strict";
+(()=>{"use strict";module.exports=["[project]/src/components/ui/DoctorPhoto.tsx [app-ssr] (ecmascript)",((__turbopack_context__) => {
+
 
 __turbopack_context__.s([
     "DoctorPhoto",
@@ -51,9 +50,8 @@ function DoctorPhoto({ src, alt, initials, className = "", mono = "text-3xl" }) 
         columnNumber: 5
     }, this);
 }
-}),
-"[project]/src/components/ui/LiveStatus.tsx [app-ssr] (ecmascript)", ((__turbopack_context__) => {
-"use strict";
+}),"[project]/src/components/ui/LiveStatus.tsx [app-ssr] (ecmascript)",((__turbopack_context__) => {
+
 
 __turbopack_context__.s([
     "HoursTable",
@@ -87,27 +85,33 @@ const CLOSE_MIN = 1080;
 const text = {
     open: {
         en: "Open now · until {time}",
-        mr: "आता सुरू · {time} पर्यंत"
+        mr: "आता सुरू · {time} पर्यंत",
+        kn: "ಈಗ ತೆರೆದಿದೆ · {time} ವರೆಗೆ"
     },
     closed: {
         en: "Closed now · opens {day}",
-        mr: "आता बंद · {day} रोजी सुरू"
+        mr: "आता बंद · {day} रोजी सुरू",
+        kn: "ಈಗ ಮುಚ್ಚಿದೆ · {day} ತೆರೆಯುತ್ತದೆ"
     },
     times: {
         en: "10:00 AM",
-        mr: "सकाळी १०:००"
+        mr: "सकाळी १०:००",
+        kn: "ಬೆಳಿಗ್ಗೆ ೧೦:೦೦"
     },
     close: {
         en: "6:00 PM",
-        mr: "सायं. ६:००"
+        mr: "सायं. ६:००",
+        kn: "ಸಂಜೆ ೬:೦೦"
     },
     today: {
         en: "today at 10:00 AM",
-        mr: "आज सकाळी १०:०० ला"
+        mr: "आज सकाळी १०:०० ला",
+        kn: "ಇಂದು ಬೆಳಿಗ್ಗೆ ೧೦:೦೦ಕ್ಕೆ"
     },
     next: {
         en: "{day} at 10:00 AM",
-        mr: "{day} सकाळी १०:०० ला"
+        mr: "{day} सकाळी १०:०० ला",
+        kn: "{day} ಬೆಳಿಗ್ಗೆ ೧೦:೦೦ಕ್ಕೆ"
     }
 };
 function useOpenStatus() {
@@ -266,7 +270,6 @@ function HoursTable({ locale }) {
         columnNumber: 5
     }, this);
 }
-}),
-];
+})];})()
 
 //# sourceMappingURL=src_components_ui_1mx97mhj0hn45._.js.map

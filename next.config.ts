@@ -11,7 +11,7 @@ const nextConfig: NextConfig = {
       ["/services/genetics-study", "/en/genetics"],
       ["/services/procedure", "/en/services#procedures"],
       ["/services/:path+", "/en/services"],
-      ["/gallery", "/en/about"],
+      ["/gallery", "/en/gallery"],
       ["/blogs", "/en/health-library"],
       ["/blogs/amniocentesis", "/en/health-library/amniocentesis-and-cvs"],
       ["/blogs/thalassemia-blog", "/en/health-library/thalassaemia-and-sickle-cell"],

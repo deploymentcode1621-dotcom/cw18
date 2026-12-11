@@ -4,15 +4,9 @@
     "/en": {},
     "/mr": {},
     "/kn": {},
-    "/en/pregnancy-timeline": {},
-    "/mr/pregnancy-timeline": {},
-    "/kn/pregnancy-timeline": {},
-    "/en/health-library": {},
-    "/mr/health-library": {},
-    "/kn/health-library": {},
-    "/en/about": {},
-    "/mr/about": {},
-    "/kn/about": {}
+    "/en/gallery": {},
+    "/mr/gallery": {},
+    "/kn/gallery": {}
   },
   "dynamicRoutes": {
     "/[locale]": {
@@ -24,31 +18,13 @@
       "routeRegex": "^\\/([^/]+?)(?:\\/)?$",
       "allowHeader": []
     },
-    "/[locale]/pregnancy-timeline": {
+    "/[locale]/gallery": {
       "dataRoute": null,
       "dataRouteRegex": null,
       "fallback": null,
       "fallbackRevalidate": false,
-      "fallbackSourceRoute": "/[locale]/pregnancy-timeline",
-      "routeRegex": "^\\/([^/]+?)\\/pregnancy\\-timeline(?:\\/)?$",
-      "allowHeader": []
-    },
-    "/[locale]/health-library": {
-      "dataRoute": null,
-      "dataRouteRegex": null,
-      "fallback": null,
-      "fallbackRevalidate": false,
-      "fallbackSourceRoute": "/[locale]/health-library",
-      "routeRegex": "^\\/([^/]+?)\\/health\\-library(?:\\/)?$",
-      "allowHeader": []
-    },
-    "/[locale]/about": {
-      "dataRoute": null,
-      "dataRouteRegex": null,
-      "fallback": null,
-      "fallbackRevalidate": false,
-      "fallbackSourceRoute": "/[locale]/about",
-      "routeRegex": "^\\/([^/]+?)\\/about(?:\\/)?$",
+      "fallbackSourceRoute": "/[locale]/gallery",
+      "routeRegex": "^\\/([^/]+?)\\/gallery(?:\\/)?$",
       "allowHeader": []
     }
   },

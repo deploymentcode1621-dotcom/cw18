@@ -22,7 +22,7 @@ export default async function DoctorsPage({ params }: LocaleParams) {
   return (
     <>
       <JsonLd data={doctorSchema(locale)} />
-      <PageHeader locale={locale} title={title} intro={t(page.intro, locale)} crumbs={[{ name: title, path: "/doctors" }]} />
+      <PageHeader locale={locale} title={title} intro={t(page.intro, locale)} crumbs={[{ name: title, path: "/doctors" }]} image="doctor-cabin" />
       <DoctorSpotlight locale={locale} linkToProfiles={false} />
       <section className="bg-lilac py-16">
         <div className="shell">

@@ -14,6 +14,9 @@ import { localePath, num, t, type L } from "@/i18n/config";
 import { getLocale } from "@/lib/locale";
 import { absolute, pageMetadata } from "@/lib/seo";
 
+/** Photo of the room where each kind of service happens (ids from src/content/gallery.ts). */
+const categoryPhoto: Record<string, string> = { scans: "ultrasound-room", procedures: "procedure-room", clinics: "counselling-room" };
+
 type Props = { params: Promise<{ locale: string; slug: string }> };
 
 export const generateStaticParams = () => services.map(({ slug }) => ({ slug }));
@@ -53,7 +56,8 @@ export default async function ServicePage({ params }: Props) {
         inLanguage: `${locale}-IN`,
       }} />
       <PageHeader locale={locale} title={title} intro={t(service.summary, locale)}
-        crumbs={[{ name: t(servicesPage.title, locale), path: "/services" }, { name: title, path }]} />
+        crumbs={[{ name: t(servicesPage.title, locale), path: "/services" }, { name: title, path }]}
+        image={categoryPhoto[service.category]} />
       <div className="shell grid gap-8 py-12 lg:grid-cols-[1.7fr_1fr]">
         <div className="space-y-8">
           <section>

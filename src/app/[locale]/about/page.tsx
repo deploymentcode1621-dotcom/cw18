@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { CentrePhotos } from "@/components/gallery/CentrePhotos";
 import { DoctorSpotlight } from "@/components/home/DoctorSpotlight";
 import { FindUs } from "@/components/home/FindUs";
 import { Journey } from "@/components/home/Journey";
@@ -26,16 +27,17 @@ export default async function AboutPage({ params }: LocaleParams) {
   const title = t(page.title, locale);
   return (
     <>
-      <PageHeader locale={locale} title={title} intro={t(page.intro, locale)} crumbs={[{ name: t(ui.nav.about, locale), path: "/about" }]} />
+      <PageHeader locale={locale} title={title} intro={t(page.intro, locale)} crumbs={[{ name: t(ui.nav.about, locale), path: "/about" }]} image="building-front" />
       <section className="shell grid items-center gap-10 py-14 lg:grid-cols-[1.4fr_1fr]">
         <div className="space-y-5 text-xl leading-relaxed">
           {page.story.map((p) => <p key={p.en}>{t(p, locale)}</p>)}
         </div>
         <figure className="card mx-auto w-full max-w-sm p-8 text-center">
-          <AnimatedLogo className="mx-auto size-64" label={t(site.name, locale)} halo />
+          <AnimatedLogo className="mx-auto size-72" label={t(site.name, locale)} halo />
           <figcaption className="mt-4 font-display text-2xl font-semibold text-rose">{t(site.tagline, locale)}</figcaption>
         </figure>
       </section>
+      <CentrePhotos locale={locale} />
       <section className="bg-ink py-16 text-white">
         <div className="shell">
           <h2 className="h2">{t(extra.milestonesTitle, locale)}</h2>

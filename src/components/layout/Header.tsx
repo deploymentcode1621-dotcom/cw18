@@ -14,6 +14,7 @@ const items = [
   { path: "/about", label: ui.nav.about },
   { path: "/services", label: ui.nav.services },
   { path: "/doctors", label: ui.nav.doctors },
+  { path: "/gallery", label: ui.nav.gallery },
   { path: "/pregnancy-timeline", label: ui.nav.timeline },
   { path: "/health-library", label: ui.nav.library },
   { path: "/contact", label: ui.nav.contact },

@@ -14,6 +14,7 @@ export const ui = {
     about: { en: "About", mr: "आमच्याविषयी", kn: "ನಮ್ಮ ಬಗ್ಗೆ" },
     faq: { en: "FAQ", mr: "प्रश्नोत्तरे", kn: "ಪ್ರಶ್ನೋತ್ತರ" },
     contact: { en: "Contact", mr: "संपर्क", kn: "ಸಂಪರ್ಕ" },
+    gallery: { en: "Gallery", mr: "छायाचित्रे", kn: "ಚಿತ್ರಸಂಪುಟ" },
     privacy: { en: "Privacy", mr: "गोपनीयता", kn: "ಗೌಪ್ಯತೆ" },
   },
   actions: {

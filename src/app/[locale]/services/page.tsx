@@ -17,7 +17,7 @@ export default async function ServicesPage({ params }: LocaleParams) {
   const title = t(page.title, locale);
   return (
     <>
-      <PageHeader locale={locale} title={title} intro={t(page.intro, locale)} crumbs={[{ name: title, path: "/services" }]} />
+      <PageHeader locale={locale} title={title} intro={t(page.intro, locale)} crumbs={[{ name: title, path: "/services" }]} image="ultrasound-room" />
       <section className="shell py-12">
         <h2 className="sr-only">{title}</h2>
         <ServiceDirectory locale={locale} />

@@ -1,3 +1,5 @@
+import Image from "next/image";
+import { galleryText, photoSrc } from "@/content/gallery";
 import { findUs } from "@/content/sections";
 import { site } from "@/content/site";
 import { ui } from "@/content/ui";
@@ -19,6 +21,12 @@ export function FindUs({ locale }: { locale: Locale }) {
           </div>
         </div>
         <div className="grid gap-6">
+          <figure className="card relative h-56 overflow-hidden sm:h-64">
+            <Image src={photoSrc("building-entrance")} alt={t(galleryText.findUsPhoto, locale)} fill sizes="(min-width: 1024px) 40vw, 100vw" className="object-cover object-[center_60%]" />
+            <figcaption className="absolute inset-x-0 bottom-0 flex items-center gap-2 bg-gradient-to-t from-ink/85 to-transparent p-4 pt-10 text-sm font-bold text-white">
+              <Icon name="pin" className="size-5 shrink-0 text-[#ff8fb8]" />{t(galleryText.findUsPhoto, locale)}
+            </figcaption>
+          </figure>
           <div className="card p-6">
             <div className="flex flex-wrap items-center justify-between gap-3">
               <h3 className="text-xl font-semibold">{t(findUs.hoursTitle, locale)}</h3>

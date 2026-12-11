@@ -15,7 +15,7 @@ const DEV_URL = "https://codewinxitsolution.com";
 export function Footer({ locale }: { locale: Locale }) {
   const nav = [
     ["/services", ui.nav.services], ["/genetics", ui.nav.genetics], ["/pregnancy-timeline", ui.nav.timeline],
-    ["/health-library", ui.nav.library], ["/doctors", ui.nav.doctors], ["/about", ui.nav.about], ["/faq", ui.nav.faq], ["/contact", ui.nav.contact],
+    ["/health-library", ui.nav.library], ["/doctors", ui.nav.doctors], ["/about", ui.nav.about], ["/gallery", ui.nav.gallery], ["/faq", ui.nav.faq], ["/contact", ui.nav.contact],
   ] as const;
   const legal = [["/privacy", ui.nav.privacy], ["/terms", ui.nav.terms]] as const;
   const year = num(new Date().getFullYear(), locale);

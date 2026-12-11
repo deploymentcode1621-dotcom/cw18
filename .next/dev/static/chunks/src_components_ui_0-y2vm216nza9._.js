@@ -1,6 +1,5 @@
-(globalThis["TURBOPACK"] || (globalThis["TURBOPACK"] = [])).push([typeof document === "object" ? document.currentScript : undefined,
-"[project]/src/components/ui/DoctorPhoto.tsx [app-client] (ecmascript)", ((__turbopack_context__) => {
-"use strict";
+(()=>{"use strict";(globalThis.TURBOPACK||(globalThis.TURBOPACK=[])).push(["object"==typeof document?document.currentScript:void 0,"[project]/src/components/ui/DoctorPhoto.tsx [app-client] (ecmascript)",((__turbopack_context__) => {
+
 
 __turbopack_context__.s([
     "DoctorPhoto",
@@ -62,9 +61,8 @@ __turbopack_context__.k.register(_c, "DoctorPhoto");
 if (typeof globalThis.$RefreshHelpers$ === 'object' && globalThis.$RefreshHelpers !== null) {
     __turbopack_context__.k.registerExports(__turbopack_context__.m, globalThis.$RefreshHelpers$);
 }
-}),
-"[project]/src/components/ui/LiveStatus.tsx [app-client] (ecmascript)", ((__turbopack_context__) => {
-"use strict";
+}),"[project]/src/components/ui/LiveStatus.tsx [app-client] (ecmascript)",((__turbopack_context__) => {
+
 
 __turbopack_context__.s([
     "HoursTable",
@@ -99,27 +97,33 @@ const CLOSE_MIN = 1080;
 const text = {
     open: {
         en: "Open now · until {time}",
-        mr: "आता सुरू · {time} पर्यंत"
+        mr: "आता सुरू · {time} पर्यंत",
+        kn: "ಈಗ ತೆರೆದಿದೆ · {time} ವರೆಗೆ"
     },
     closed: {
         en: "Closed now · opens {day}",
-        mr: "आता बंद · {day} रोजी सुरू"
+        mr: "आता बंद · {day} रोजी सुरू",
+        kn: "ಈಗ ಮುಚ್ಚಿದೆ · {day} ತೆರೆಯುತ್ತದೆ"
     },
     times: {
         en: "10:00 AM",
-        mr: "सकाळी १०:००"
+        mr: "सकाळी १०:००",
+        kn: "ಬೆಳಿಗ್ಗೆ ೧೦:೦೦"
     },
     close: {
         en: "6:00 PM",
-        mr: "सायं. ६:००"
+        mr: "सायं. ६:००",
+        kn: "ಸಂಜೆ ೬:೦೦"
     },
     today: {
         en: "today at 10:00 AM",
-        mr: "आज सकाळी १०:०० ला"
+        mr: "आज सकाळी १०:०० ला",
+        kn: "ಇಂದು ಬೆಳಿಗ್ಗೆ ೧೦:೦೦ಕ್ಕೆ"
     },
     next: {
         en: "{day} at 10:00 AM",
-        mr: "{day} सकाळी १०:०० ला"
+        mr: "{day} सकाळी १०:०० ला",
+        kn: "{day} ಬೆಳಿಗ್ಗೆ ೧೦:೦೦ಕ್ಕೆ"
     }
 };
 function useOpenStatus() {
@@ -310,7 +314,6 @@ __turbopack_context__.k.register(_c1, "HoursTable");
 if (typeof globalThis.$RefreshHelpers$ === 'object' && globalThis.$RefreshHelpers !== null) {
     __turbopack_context__.k.registerExports(__turbopack_context__.m, globalThis.$RefreshHelpers$);
 }
-}),
-]);
+})]);})()
 
 //# sourceMappingURL=src_components_ui_0-y2vm216nza9._.js.map

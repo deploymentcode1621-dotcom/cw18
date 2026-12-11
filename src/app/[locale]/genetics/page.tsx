@@ -17,7 +17,7 @@ export default async function GeneticsPage({ params }: LocaleParams) {
   const locale = await getLocale(params);
   return (
     <>
-      <PageHeader locale={locale} title={t(page.title, locale)} intro={t(page.intro, locale)} crumbs={[{ name: t(ui.nav.genetics, locale), path: "/genetics" }]} />
+      <PageHeader locale={locale} title={t(page.title, locale)} intro={t(page.intro, locale)} crumbs={[{ name: t(ui.nav.genetics, locale), path: "/genetics" }]} image="counselling-lounge" />
       <div className="shell space-y-16 py-14">
         <section>
           <h2 className="mb-6 text-3xl font-semibold">{t(page.conditionsTitle, locale)}</h2>
